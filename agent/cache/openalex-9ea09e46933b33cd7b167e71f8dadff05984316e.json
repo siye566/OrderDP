@@ -1,0 +1,115 @@
+[
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7133296497",
+    "title": "Exploring 3D Dataset Pruning",
+    "abstract": "Dataset pruning has been widely studied for 2D images to remove redundancy and accelerate training, while particular pruning methods for 3D data remain largely unexplored. In this work, we study dataset pruning for 3D data, where its observed common long-tail class distribution nature make optimization under conventional evaluation metrics Overall Accuracy (OA) and Mean Accuracy (mAcc) inherently conflicting, and further make pruning particularly challenging. To address this, we formulate pruning as approximating the full-data expected risk with a weighted subset, which reveals two key errors: coverage error from insufficient representativeness and prior-mismatch bias from inconsistency between subset-induced class weights and target metrics. We propose representation-aware subset selection with per-class retention quotas for long-tail coverage, and prior-invariant teacher supervision using calibrated soft labels and embedding-geometry distillation. The retention quota also serves as a switch to control the OA-mAcc trade-off. Extensive experiments on 3D datasets show that our method can improve both metrics across multiple settings while adapting to different downstream preferences. Our code is available at https://github.com/XiaohanZhao123/3D-Dataset-Pruning.",
+    "date": "2026",
+    "venue": "International Conference on Machine Learning",
+    "url": "https://doi.org/10.48550/arxiv.2603.00651",
+    "extra": {
+      "cited_by_count": 0,
+      "type": "conference-paper",
+      "authors": [
+        "Xiaohan Zhao",
+        "Xinyi Shang",
+        "Jiacheng Liu",
+        "Zhiqiang Shen"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7241605715",
+    "title": "Boundary-aware latent-space pruning for deep learning under class imbalance in medical image classification",
+    "abstract": "Background: Class imbalance in medical image classification frequently coexists with majorityclass redundancy, as many samples from dominant classes contain highly similar visual patterns. This redundancy biases deep classifiers toward major classes and reduces sensitivity to clinically critical minority conditions. Methods: We propose a boundary-aware latent-space pruning framework that removes redundant majority samples while preserving informative images. The method encodes images via VQ-VAE, decomposes latent representations using class-wise K-means clustering, and applies local OC-SVM scoring to prioritize support vectors and near-boundary samples. Remaining retention quota is completed via stratified sampling from deeper cluster regions. Evaluation was performed on COVID-19 chest X-rays, OASIS brain MRI, and HAM10000 dermoscopy datasets using multiple architectures including ResNet50 and ViT-B/16. Results: Pruning tolerance was strongly dataset-dependent. OASIS tolerated substantial reduction, with ResNet50 achieving 99.89 ± 0.01% F-score at 75% retention. COVID-19 benefited from moderate-to-conservative pruning (96.39 ± 1.60%), while HAM10000 required a higher retention ratio, attaining 86.10 ± 1.02% due to its fine-grained lesion variability. Ablation studies confirmed that removing any component: VQ-VAE, K-means, or OC-SVM degraded performance, and the complete pipeline outperformed random selection and NearMiss baselines. Conclusion: Effective pruning depends not on class frequency alone but on latent-space redundancy, boundary informativeness, and intra-class diversity. The framework constructs compact, balanced subsets that preserve discriminative information, with optimal retention policies varying by imaging modality.",
+    "date": "2026",
+    "venue": "Medical Data Science",
+    "url": "https://doi.org/10.53388/mds202710003",
+    "extra": {
+      "cited_by_count": 0,
+      "type": "article",
+      "authors": [
+        "Nor-Elhouda Laribi",
+        "Fayçal Touazi",
+        "Djamel Gaceb",
+        "Abdellah Rezoug"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7117694150",
+    "title": "RS-Prune: Training-Free Data Pruning at High Ratios for Efficient Remote Sensing Diffusion Foundation Models",
+    "abstract": "Diffusion-based remote sensing (RS) generative foundation models are cruial for downstream tasks. However, these models rely on large amounts of globally representative data, which often contain redundancy, noise, and class imbalance, reducing training efficiency and preventing convergence. Existing RS diffusion foundation models typically aggregate multiple classification datasets or apply simplistic deduplication, overlooking the distributional requirements of generation modeling and the heterogeneity of RS imagery. To address these limitations, we propose a training-free, two-stage data pruning approach that quickly select a high-quality subset under high pruning ratios, enabling a preliminary foundation model to converge rapidly and serve as a versatile backbone for generation, downstream fine-tuning, and other applications. Our method jointly considers local information content with global scene-level diversity and representativeness. First, an entropy-based criterion efficiently removes low-information samples. Next, leveraging RS scene classification datasets as reference benchmarks, we perform scene-aware clustering with stratified sampling to improve clustering effectiveness while reducing computational costs on large-scale unlabeled data. Finally, by balancing cluster-level uniformity and sample representativeness, the method enables fine-grained selection under high pruning ratios while preserving overall diversity and representativeness. Experiments show that, even after pruning 85\\% of the training data, our method significantly improves convergence and generation quality. Furthermore, diffusion foundation models trained with our method consistently achieve state-of-the-art performance across downstream tasks, including super-resolution and semantic image synthesis. This data pruning paradigm offers practical guidance for developing RS generative foundation models.",
+    "date": "2025",
+    "venue": "arXiv",
+    "url": "https://doi.org/10.48550/arxiv.2512.23239",
+    "extra": {
+      "cited_by_count": 5,
+      "type": "preprint",
+      "authors": [
+        "Fan Wei",
+        "Runmin Dong",
+        "Yushan Lai",
+        "Yixiang Yang",
+        "Zhaoyang Luo",
+        "Jinxiao Zhang",
+        "Miao Yang",
+        "Shuai Yuan"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7223793027",
+    "title": "When Does Data Value Reduce to Class Balance? A Coverage View of Per-Point Data Valuation",
+    "abstract": "Per-point data-valuation scores -- Data Shapley, influence, leverage -- are routinely used to select training data: keep the points with the top $k$ scores. We argue that top-$k$ by a fixed, mode-blind per-point score is the wrong selection rule precisely in the regime where data selection matters. The reason is that a point's value is not a fixed number but depends on what else has been selected -- a near-duplicate of an already-chosen point adds almost nothing, however high its score -- and a per-point scalar cannot express this interaction. The theory quantifies this failure exactly: in an equal latent-mode model, fixed top-$k$ selection incurs a closed-form excess risk over adaptive coverage because it repeatedly spends budget on already-covered modes. The gap is largest when the budget is tight, the learner representation is redundant, and missing a mode is costly. The practical rule is simple: use balance when the labels available at selection identify the learner's modes, and use explicit coverage when they do not. On standard classification tasks with strong pretrained features, class-balancing the same per-point scores recovers the missing coverage and matches or outperforms generic set coverage across our datasets. Without labels, label-free coverage improves accuracy by up to +0.20 while raw top-$k$ can fall below random; when labels are coarser than the modes, coverage within coarse strata performs best. We turn this distinction into a pre-specified diagnostic and validate it across both favorable and stress-test settings. The limits are part of the claim: the advantage is representation-relative. Coverage fails when the relevant modes are not expressed in the learner geometry, as with spurious subgroups, or when data quality varies independently of coverage -- exactly as the theory predicts.",
+    "date": "2026",
+    "venue": "Transactions on machine learning research",
+    "url": "https://doi.org/10.48550/arxiv.2610.34801",
+    "extra": {
+      "cited_by_count": 0,
+      "type": "article",
+      "authors": [
+        "Yingjie Bai",
+        "Weiming Zhi"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7131101679",
+    "title": "Class-Proportional Coreset Selection for Difficulty-Separable Data",
+    "abstract": "High-quality training data is essential for building reliable and efficient machine learning systems. One-shot coreset selection addresses this by pruning the dataset while maintaining or even improving model performance, often relying on training-dynamics-based data difficulty scores. However, most existing methods implicitly assume classwise homogeneity in data difficulty, overlooking variation in data difficulty across different classes. In this work, we challenge this assumption by showing that, in domains such as network intrusion detection and medical imaging, data difficulty often clusters by class. We formalize this as class-difficulty separability and introduce the Class Difficulty Separability Coefficient (CDSC) as a quantitative measure. We demonstrate that high CDSC values correlate with performance degradation in class-agnostic coreset methods, which tend to overrepresent easy majority classes while neglecting rare but informative ones. To address this, we introduce class-proportional variants of multiple sampling strategies. Evaluated on five diverse datasets spanning security and medical domains, our methods consistently achieve state-of-the-art performance. For instance, on CTU-13, at an extreme 99% pruning rate, a class-proportional variant of Coverage-centric Coreset Selection (CCS-CP) shows remarkable stability, with accuracy dropping only 2.58%, precision 0.49%, and recall 0.19%. In contrast, the class-agnostic CCS baseline, the next best method, suffers sharper declines of 7.59% in accuracy, 4.57% in precision, and 4.11 % in recall. We further show that aggressive pruning enhances generalization in noisy, imbalanced, and large-scale datasets. Our results underscore that explicitly modeling class-difficulty separability leads to more effective, robust, and generalizable data pruning, particularly in high-stakes scenarios such as security and medical imaging.",
+    "date": "2025",
+    "venue": "IEEE International Conference on Computer Vision Workshops",
+    "url": "https://doi.org/10.1109/iccvw69036.2025.00716",
+    "extra": {
+      "cited_by_count": 9,
+      "type": "conference-paper",
+      "authors": [
+        "Elisa Tsai",
+        "Haizhong Zheng",
+        "Atul Prakash"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7220994239",
+    "title": "Dataset Pruning from First Principles: A Label-Free Linear Programming Approach",
+    "abstract": "Dataset pruning reduces a large training set to a representative subset while preserving model performance. Existing geometry-based methods typically assume that nearby points in embedding space share similar properties. Rather than imposing this assumption, we derive geometric selection criteria by reformulating unbiased subset selection as a variance minimization problem. Unbiasedness ensures that unweighted subset averages recover full-dataset averages in expectation, including losses and gradients at fixed model parameters. Specifically, we characterize a family of unbiased subset selection algorithms as a high-dimensional polytope. In this context, minimizing the expected sampling variance is a linear objective. Differences in sampling variance, averaged over rigid motions, admit closed-form pairwise expressions. Because the polytope has high dimension, directly applying standard linear programming is impractical. We instead use these expressions to construct an efficient vertex walk that optimizes an approximation of the variance objective while preserving unbiasedness, yielding a method that requires neither labels nor model training during selection. Across CIFAR-10, MNIST, and CelebA benchmarks, our method matches or exceeds uniform sampling in mean test accuracy at every evaluated budget and outperforms competing geometric methods in several settings, particularly at small selection budgets. Beyond dataset pruning, the same framework reduces stochastic-gradient variance by increasing diversity within mini-batches while keeping the batch size unchanged.",
+    "date": "2026",
+    "venue": "arXiv",
+    "url": "https://doi.org/10.48550/arxiv.2610.10347",
+    "extra": {
+      "cited_by_count": 0,
+      "type": "preprint",
+      "authors": [
+        "Rodrigo Schuller",
+        "Francisco Ganacim"
+      ]
+    }
+  }
+]

@@ -1,0 +1,27 @@
+$ python examples/run_orderdp_cpu.py --dataset cifar10 --method full --epochs 10 --train-size 2000 --test-size 500 --seed 0
+[info] method=full dataset=cifar10 params=94986 train=2000 test=500 epochs=10 batch=128
+[epoch 0] seen=2000 acc=0.2740 worst=0.0000 loss=2.0900 grad_norm=0.982 time=2.3s
+[epoch 9] seen=2000 acc=0.5340 worst=0.3400 loss=1.3686 grad_norm=1.300 time=2.3s
+saved: results/pytorch/cifar10_full_s0.json
+FINAL method=full dataset=cifar10 acc=0.5340 worst=0.3400 elapsed=26.7s
+
+$ python examples/run_orderdp_cpu.py --dataset cifar10 --method orderdp --random-len-ratio 0.5 --top-q-ratio 0.6 --epochs 10 --train-size 2000 --test-size 500 --seed 0
+[info] method=orderdp dataset=cifar10 params=94986 train=2000 test=500 epochs=10 batch=128
+[epoch 0] seen=600 acc=0.1700 worst=0.0000 loss=2.2152 grad_norm=1.006 time=0.8s
+[epoch 9] seen=600 acc=0.3520 worst=0.0200 loss=1.9581 grad_norm=1.224 time=0.9s
+saved: results/pytorch/cifar10_orderdp_s0.json
+FINAL method=orderdp dataset=cifar10 acc=0.3520 worst=0.0200 elapsed=12.2s
+
+$ python examples/run_orderdp_cpu.py --dataset cifar10 --method sc_orderdp --random-len-ratio 0.5 --top-q-ratio 0.6 --adaptive --epochs 10 --train-size 2000 --test-size 500 --seed 0
+[info] method=sc_orderdp dataset=cifar10 params=94986 train=2000 test=500 epochs=10 batch=128
+[epoch 0] seen=600 acc=0.1540 worst=0.0000 loss=2.2565 grad_norm=1.048 time=0.8s
+[epoch 9] seen=553 acc=0.2420 worst=0.0000 loss=2.0424 grad_norm=1.089 time=0.9s
+saved: results/pytorch/cifar10_sc_orderdp_s0.json
+FINAL method=sc_orderdp dataset=cifar10 acc=0.2420 worst=0.0000 elapsed=12.9s
+
+3-seed summary (seeds 0,1,2; 10 epochs; CIFAR-10 subset train=2000 test=500):
+  full      : acc = 48.87% +- 3.93%   per-seed=[53.4, 46.8, 46.4]  total_seen=20000
+  orderdp   : acc = 33.27% +- 1.68%   per-seed=[35.2, 32.2, 32.4]  total_seen=6000
+  sc_orderdp: acc = 30.60% +- 5.57%   per-seed=[24.2, 33.2, 34.4]  total_seen=5600
+Equal-forward-budget check: full-data 3 epochs (6000 seen) acc=35.00% vs OrderDP 10 epochs (6000 seen) acc=35.20%
+NOTE: short CPU demo (small CNN, 10 epochs), not the paper 200-epoch ResNet-18/50 setting.

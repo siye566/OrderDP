@@ -1,0 +1,82 @@
+{
+  "method": "orderdp",
+  "dataset": "imbalanced",
+  "args": {
+    "dataset": "imbalanced",
+    "data_dir": "C:\\Users\\43874\\.zcode\\workspace\\draft-1dc41641-0b1a-4ed6-89f9-1e20fe202688\\course-work\\OrderDP-fork\\..\\data",
+    "method": "orderdp",
+    "train_size": 800,
+    "test_size": 1000,
+    "epochs": 3,
+    "batch_size": 64,
+    "lr": 0.05,
+    "random_len_ratio": 0.5,
+    "top_q_ratio": 0.6,
+    "delta": 0.875,
+    "seed": 0,
+    "stale_window": 3,
+    "staleness_beta": 0.5,
+    "adaptive": false,
+    "no_class": false,
+    "no_staleness": false,
+    "out": "results/pytorch/smoke_orderdp.json"
+  },
+  "params": 21252,
+  "elapsed_sec": 1.3948917388916016,
+  "total_samples_processed": 603,
+  "history": [
+    {
+      "epoch": 0,
+      "train_seen": 201,
+      "train_loss": 1.3165058656711484,
+      "grad_norm": 1.2722496359597502,
+      "test_acc": 0.6845238095238095,
+      "worst_class_acc": 0.0,
+      "per_class_acc": {
+        "0": 1.0,
+        "1": 0.5714285714285714,
+        "2": 0.0,
+        "3": 0.0
+      },
+      "refreshed_stale_samples": 0,
+      "time_sec": 0.013003349304199219
+    },
+    {
+      "epoch": 1,
+      "train_seen": 201,
+      "train_loss": 0.8529023145561787,
+      "grad_norm": 0.895373750394056,
+      "test_acc": 0.7738095238095238,
+      "worst_class_acc": 0.0,
+      "per_class_acc": {
+        "0": 1.0,
+        "1": 1.0,
+        "2": 0.0,
+        "3": 0.0
+      },
+      "refreshed_stale_samples": 0,
+      "time_sec": 0.009062767028808594
+    },
+    {
+      "epoch": 2,
+      "train_seen": 201,
+      "train_loss": 0.7920296269269725,
+      "grad_norm": 1.1332061394684976,
+      "test_acc": 0.7738095238095238,
+      "worst_class_acc": 0.0,
+      "per_class_acc": {
+        "0": 1.0,
+        "1": 1.0,
+        "2": 0.0,
+        "3": 0.0
+      },
+      "refreshed_stale_samples": 0,
+      "time_sec": 0.00900125503540039
+    }
+  ],
+  "final_test_acc": 0.7738095238095238,
+  "final_worst_class_acc": 0.0,
+  "best_worst_class_acc": 0.0,
+  "pruned_forwards": 1884,
+  "mean_surrogate_weight_sum": 0.004975124378109453
+}

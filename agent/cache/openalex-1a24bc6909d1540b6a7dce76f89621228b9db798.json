@@ -1,0 +1,113 @@
+[
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7222813385",
+    "title": "CGRW-Boost: Class-Conditional Graph Reliability Weighting for Robust Chronic Disease Prediction under Outliers and Class Imbalance",
+    "abstract": "Chronic-disease prediction from clinical tabular data is often affected by atypical observations and class imbalance, while hard outlier removal can discard rare but valid patient profiles. This study proposes CGRW-Boost, a Class-Conditional Graph ReliabilityWeighted Boosting framework that replaces binary sample deletion with continuous reliability weighting. For each outcome class, CGRW-Boost constructs a mutual k-nearestneighbour graph with self-tuning affinities, combines local graph-density evidence with robust Mahalanobis deviation, and converts their consensus into a bounded reliability score. The reliability score is integrated with inverse-frequency class weighting and used directly in the XGBoost objective, avoiding both patient deletion and synthetic resampling. The framework was evaluated on five public chronic-disease datasets covering diabetes, hypertension, chronic kidney disease, Cleveland heart disease, and Stat-log heart disease using leakage-free repeated nested stratified cross-validation with 50 outer evaluations per dataset. CGRW-Boost achieved the highest mean macro-F1, balanced accuracy, AUPRC, and MCC on all five datasets, with an average macro-F1 of 0.827 compared with 0.793 for the YadroSeg baseline, an improvement of 3.38 percentage points. Controlled contamination experiments at 5%, 10%, and 15% further showed improved robustness. At 15% contamination, CGRW-Boost achieved an outlier F1 of 0.626 and a downstream macro-F1 of 0.793, compared with 0.522 and 0.750 for YadroSeg, while retaining all original training observations. These results show that class-conditional soft reliability weighting can provide a robust alternative to irreversible outlier filtering for small and imbalanced clinical tabular datasets.",
+    "date": "2026",
+    "venue": "Computer and Decision Making: An International Journal",
+    "url": "https://doi.org/10.1922/comdem.v3i5s.18740",
+    "extra": {
+      "cited_by_count": 0,
+      "type": "article",
+      "authors": [
+        "Suman",
+        "Yudhvir Singh",
+        "Neha Gulati"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W4389513437",
+    "title": "A review of ensemble learning and data augmentation models for class imbalanced problems: Combination, implementation and evaluation",
+    "abstract": "Class imbalance (CI) in classification problems arises when the number of observations belonging to one class is lower than the other. Ensemble learning combines multiple models to obtain a robust model and has been prominently used with data augmentation methods to address class imbalance problems. In the last decade, a number of strategies have been added to enhance ensemble learning and data augmentation methods, along with new methods such as generative adversarial networks (GANs). A combination of these has been applied in many studies, and the evaluation of different combinations would enable a better understanding and guidance for different application domains. In this paper, we present a computational study to evaluate data augmentation and ensemble learning methods used to address prominent benchmark CI problems. We present a general framework that evaluates 9 data augmentation and 9 ensemble learning methods for CI problems. Our objective is to identify the most effective combination for improving classification performance on imbalanced datasets. The results indicate that combinations of data augmentation methods with ensemble learning can significantly improve classification performance on imbalanced datasets. We find that traditional data augmentation methods such as the synthetic minority oversampling technique (SMOTE) and random oversampling (ROS) are not only better in performance for selected CI problems, but also computationally less expensive than GANs. Our study is vital for the development of novel models for handling imbalanced datasets.",
+    "date": "2023",
+    "venue": "Expert Systems with Applications",
+    "url": "https://doi.org/10.1016/j.eswa.2023.122778",
+    "extra": {
+      "cited_by_count": 853,
+      "type": "article",
+      "authors": [
+        "Azal Ahmad Khan",
+        "Omkar Chaudhari",
+        "Rohitash Chandra"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7171770481",
+    "title": "Steal the Knowledge, Inherit the Mark: TwinMark for Distillation Watermarking via Second Moments and Class Multiplexing",
+    "abstract": "Knowledge distillation can copy a deployed model by training a student on its logits or features. The student inherits a watermark only through the output it imitates. Both outputs therefore need a mark, yet most distillation watermarks cover only one. TwinMark instead writes one secret payload into what each distillation objective preserves, the second moment of normalized features and the class-mean logits. Both marks use linear readouts that give sufficient conditions for bit recovery on fixed audit inputs, while detection is tested separately under a declared null. In a ten-seed CIFAR-100 study, each mark is detected in every student that imitates its output and stays at chance otherwise. Marking costs the teacher 1.3 accuracy points and the audited embedding of feature-distilled students 4.4 nearest-neighbor points. Second-moment bounds certify 50 to 60 of 64 bits in every feature-distilled student, whereas pointwise bounds and the evaluated logit bounds certify none. Class multiplexing, which signs the payload per class, raises the logit decoder's rank ceiling and lowers bit errors at equal energy, and even at 10x over-encoding, 1,024 bits on 100 classes stay detectable in every student. Detection extends to 39 of 40 students of four other architectures and to segmentation, object detection and satellite-navigation jammer detection and classification. These results establish output-matched inheritance under the evaluated protocols, not resistance to all utility-preserving transformations.",
+    "date": "2026",
+    "venue": "arXiv",
+    "url": "https://doi.org/10.48550/arxiv.2609.19011",
+    "extra": {
+      "cited_by_count": 1,
+      "type": "preprint",
+      "authors": [
+        "Redwanul Karim",
+        "Tobias Feigl",
+        "Christopher Mutschler",
+        "Felix Ott"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7250737058",
+    "title": "Graph-Aware Multi-Task Contrastive Transformer Network for Precise Multi-Class Neurological Disease Diagnosis and Severity Prediction",
+    "abstract": ": Neurodegenerative disorders involve progressive structural and functional brain changes, where early detection and accurate severity classification are crucial, yet modeling disease progression remains challenging. Hence, a novel Graph-Aware Multi-Task Contrastive Transformer Network is proposed to address the challenges of multi-disease diagnosis and severity classification. Initially, extraction of cortical thinning from the cingulate cortex is challenging due to co-morbidities, which introduce confounding factors that obscure disease-specific biomarkers. Thus, a 3D Graph-Aware Multi-task Domain Augmentation Network is introduced to effectively extract disease-specific cortical features and structural patterns from MRI while mitigating the influence of co-morbidities and domain variations. Furthermore, Neurovascular–microstructural dissociation disrupts functional networks, triggering compensatory plasticity and dynamic connectivity reconfiguration. To address this issue, a Graph-Attention Coupling with Light Network is designed to capture complex structural–functional interactions and model dynamic connectivity changes associated with neurological disorders. Moreover, traditional severity classification methods fail to represent hidden compensatory mechanisms and transitional disease stages that arise from structural–functional dissociation. Therefore, a Contrastive Transformer with Conditional Ordinal Regression is presented to model nonlinear disease progression dynamics and accurately rank disease severity levels. Further, an integrated Grad-CAM-based explainability module is incorporated to visualize the image regions contributing to the model's predictions. The novelty of the proposed framework lies in its unified integration of graph-aware structural learning, contrastive ordinal progression modeling and structural-functional coupling. Experimental results shows improved diagnostic accuracy by effectively addressing co-morbidities, structural–functional dissociation and dynamic disease progression for accurate multi-class disease diagnosis and severity prediction.",
+    "date": "2026",
+    "venue": "Intelligence-Based Medicine",
+    "url": "https://doi.org/10.1016/j.ibmed.2026.100555",
+    "extra": {
+      "cited_by_count": 0,
+      "type": "article",
+      "authors": [
+        "M.R. Binu Rajan",
+        "K. Kavitha",
+        "J. S. Jayasudha"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7215130898",
+    "title": "Meta-Probabilistic Stacking for Eco-Driving Behavior Profiling",
+    "abstract": "Automated driver behavior profiling is a strategically important problem within intelligent transportation systems, road safety engineering, and fleet-based emissions governance. This study presents a Heterogeneous Out-of-Fold (OOF) Stacking Ensemble augmented with inter-model probabilistic disagreement as a first-class meta-feature. Five architecturally diverse base learners — Gradient Boosting, LightGBM, Random Forest, AdaBoost, and ResNet-Dense — are each optimized via Bayesian hyperparameter search (Optuna) before integration within a 5-fold stratified OOF stacking protocol. At the meta-classification layer, an XGBoost meta-learner ingests both the 15-dimensional base-learner probability matrix and three probability-dispersion features computed as the per-class standard deviation of base-learner outputs, enabling uncertainty-conditioned arbitration at classification boundaries. Experiments on a publicly available eco-driving benchmark dataset comprising 30,000 generated trip-level records with variables representative of telematics/OBD-related driving metrics demonstrate 87.77 % accuracy, weighted F1-score of 0.8771, and macro AUC-ROC of 0.9722. These results surpass the strongest individual baseline (Gradient Boosting, 87.32 % post-tuning) and both preceding stacking generations (Generation 1: 87.28 %; Generation 2: 87.48 %). SHapley Additive exPlanations (SHAP) analysis confirms that the engineered probability-dispersion features have relatively modest global importance (ranked 13th–18th) but provide directionally informative contributions for high-disagreement, boundary-adjacent samples, validating the theoretical motivation for uncertainty-conditioned arbitration. McNemar’s test yields p = 0.023 (χ2(1) = 5.14), confirming statistical significance; the 95 % Wilson interval is [86.91%, 88.57%] (N = 6,000). The Expected Calibration Error (ECE) of the proposed ensemble (0.0107) is 45.8 % lower than the best individual model (0.0198), demonstrating superior probability calibration alongside improved discriminative accuracy. These findings support applicability to fleet telematics, pay-how-you-drive insurance scoring, and near-real-time periodic coaching platforms, pending cross-population validation.",
+    "date": "2026",
+    "venue": "International Journal of Advanced Computer Science and Applications",
+    "url": "https://doi.org/10.14569/ijacsa.2026.0170979",
+    "extra": {
+      "cited_by_count": 1,
+      "type": "article",
+      "authors": [
+        "Md Mohibul Alam",
+        "Abdullateef Oluwagbemiga Balogun",
+        "Noreen Izza Arshad",
+        "Hussaini Mamman",
+        "Duc Minh Le",
+        "Van Dai Pham",
+        "Manh Toan Nguyen"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7236885424",
+    "title": "Machine Learning for Injury Risk Prediction in Professional Football",
+    "abstract": "Injuries are a recurring and costly challenge in professional football, affecting player welfare, team performance, and club finances. This thesis develops and evaluates a machine learning pipeline for predicting individual-level injury risk over a 7-day prediction horizon using GPS-based training-load data from the Catapult Sports platform, collected from a professional Norwegian football club across four seasons (2021--2026). The pipeline addresses three recurring methodological challenges in the sports-injury-prediction literature: temporal data leakage through improper cross-validation, severe class imbalance, and high-dimensional feature redundancy. Two model families are compared head-to-head on three dataset representations -- daily player-days, 14-day non-overlapping exposure windows, and 28-day non-overlapping exposure windows. The two model families are XGBoost (gradient-boosted trees with within-fold SMOTE oversampling) and a Temporal Convolutional Network (TCN). Each representation is evaluated under both random stratified $k$-fold cross-validation and forward-chaining (time-aware) cross-validation (10 folds on the 14-day and 28-day window representations; 5-fold random and 4-fold forward-chaining on the daily representation), against a single 2025 prospective temporal holdout that no model saw at any stage of development. The 28-day exposure-window representation produced the strongest prospective performance for both model families: XGBoost reached test \\roc{} = 0.798 with test \\pr{} = 0.450, and the TCN, averaged over four random initialisation seeds, reached test \\roc{} = 0.805 with test \\pr{} = 0.397 (PR lifts of $\\approx 4.4\\times$ and $\\approx 3.9\\times$ respectively over the 28-day test-set positive-class prevalence baseline). On the daily representation, a diagnostic confirmed the magnitude of within-sample inflation: random stratified 5-fold CV reported XGBoost ROC-AUC = 0.910, whereas the corresponding final model achieved only ROC-AUC = 0.626 on the 2025 holdout; stratified forward- chaining CV (4 folds) reported ROC-AUC = 0.608, closely tracking the prospective number. The same diagnostic on the 28-day window dataset showed a much smaller inflation, indicating that random-CV inflation is real but scales with dataset density. A SHAP analysis of the daily XGBoost model identifies Acute:Chronic Workload Ratio (ACWR) features -- particularly cardiovascular strain and high-intensity load metrics -- as the dominant predictors, consistent with the workload-management hypothesis. The results indicate that (i) temporally sound evaluation is essential for an honest assessment of injury-prediction models, (ii) the dataset representation is a more consequential lever for prospective performance than the choice between tree-based and sequence-based architectures at the scale of a single-club multi-season dataset, and (iii) the TCN matches a carefully configured XGBoost baseline on a future-season holdout, sitting at the upper end of what temporally sound published studies report.",
+    "date": "2026",
+    "venue": "NVA (Nasjonalt vitenarkiv)",
+    "url": "https://openalex.org/W7236885424",
+    "extra": {
+      "cited_by_count": 0,
+      "type": "dissertation",
+      "authors": [
+        "Magnus Fikse Forbord"
+      ]
+    }
+  }
+]

@@ -1,0 +1,126 @@
+[
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7221543485",
+    "title": "Context-Aware Dynamic Pruning (CADP): An Approach for Accelerating Model Training in Website Fingerprinting Attacks",
+    "abstract": "Website Fingerprinting (WF) attacks analyse encrypted network traffic metadata to identify webpages browsed over anonymity networks such as Tor. State-of-the-art WF attacks rely on deep learning (DL) models to extract complex traffic patterns. However, fitting these deep neural networks requires iterative training across numerous epochs, creating a computational bottleneck during experimentation and retraining under traffic drift. While existing research focuses on input sequence truncation and model parameter pruning, the number of traces processed in each training epoch remains largely unaddressed. As WF datasets contain repeated visits to the same monitored webpages, processing every well-learned trace in every epoch introduces unnecessary computational repetition, creating a computational bottleneck. To resolve this computational bottleneck, this study proposes Context-Aware Dynamic Pruning (CADP), a training-loop enhancement designed for WF models. CADP dynamically selects the traces processed in each epoch based on their recorded training loss, rescales the gradients of kept traces to preserve unbiased optimisation and enforces a per-webpage coverage floor to prevent minority class degradation. Across seven diverse WF attacks evaluated over six seed values, CADP reduces training time by 10.8% to 30.5% (mean reduction of 21.4% and speedups of 1.12x to 1.44x), with all reductions statistically confirmed under Holm-Bonferroni adjusted tests (p < 0.001). Classification accuracy differences remain within 0.70 percentage points across six evaluated architectures and 1.96 percentage points on HiFi-WF (benchmark mean difference of -0.57 percentage points). By accelerating model fitting without altering neural architectures, CADP provides a drop-in solution that shortens the experimental cycle in WF research.",
+    "date": "2026",
+    "venue": "IEEE Access",
+    "url": "https://doi.org/10.1109/access.2026.3742123",
+    "extra": {
+      "cited_by_count": 0,
+      "type": "article",
+      "authors": [
+        "Mohamad Amar Irsyad Mohd Aminuddin",
+        "Zarul Fitri Zaaba",
+        "Shuhaili Talib",
+        "Mohd Ridzuan M Shariff"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7166837375",
+    "title": "Universally Empowering Zeroth-Order Optimization via Adaptive Layer-wise Sampling",
+    "abstract": "Zeroth-Order optimization presents a promising memory-efficient paradigm for fine-tuning Large Language Models by relying solely on forward passes. However, its practical adoption is severely constrained by slow wall-clock convergence and high estimation variance. In this work, we dissect the runtime characteristics of ZO algorithms and identify a critical system bottleneck where the generation of perturbations and parameter updates accounts for over 40% of the training latency. We argue that the standard uniform exploration strategy is fundamentally flawed as it fails to account for the heterogeneous sensitivity of layers in deep networks, resulting in computationally wasteful blind searches. To address this structural mismatch, we propose **AdaLeZO**, an **Ada**ptive **L**ayer-wis**e** **ZO** optimization framework. By formulating the layer selection process as a non-stationary Multi-Armed Bandit problem, AdaLeZO dynamically allocates the limited perturbation budget to the most sensitive parameters. We further introduce an Inverse Probability Weighting mechanism based on sampling with replacement, which guarantees unbiased gradient estimation while effectively acting as a temporal denoiser to reduce variance. Extensive experiments on LLaMA and OPT models ranging from 6.7B to 30B parameters demonstrate that AdaLeZO achieves 1.7× to 3.0× wall-clock acceleration compared to state-of-the-art methods. Crucially, AdaLeZO functions as a universal plug-and-play module that seamlessly enhances the efficiency of existing ZO optimizers without incurring additional memory overhead.",
+    "date": "2026",
+    "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+    "url": "https://doi.org/10.18653/v1/2026.findings-acl.1999",
+    "extra": {
+      "cited_by_count": 4,
+      "type": "conference-paper",
+      "authors": [
+        "Fei Wang",
+        "Li Shen",
+        "Liang Ding",
+        "Chao Xue",
+        "Ye Liu",
+        "Changxing Ding"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7135037231",
+    "title": "Breaching the immune-cold barrier in pMMR/MSS metastatic colorectal cancer: emerging strategies beyond standard care",
+    "abstract": "Mismatch repair-proficient (pMMR) or microsatellite stable (MSS) metastatic colorectal cancer (mCRC) remains largely refractory to immunotherapy due to its intrinsically immunologically cold tumor microenvironment. Although frontline chemotherapy combined with immune-induction strategies can improve progression-free survival, these benefits have not translated into overall survival gains. Importantly, late-line trials such as LEAP-017 suggest that biologically meaningful immune activity may be masked by dilution effects in unselected populations. This review advocates a shift from empirical treatment approaches toward mechanism-driven precision stratification in refractory pMMR/MSS mCRC. We highlight two complementary immune activation strategies: tumor microenvironment remodeling via tyrosine kinase inhibitor-mediated vascular normalization, and intensified immune priming through cytotoxic T-lymphocyte-associated protein 4 blockade. To address persistently low response rates, we propose an integrated precision framework incorporating genomic repurposing, anatomical filtering, and multimodal synergy, aiming to translate transient immune activation into durable survival benefit.",
+    "date": "2026",
+    "venue": "Frontiers in Immunology",
+    "url": "https://doi.org/10.3389/fimmu.2026.1773002",
+    "extra": {
+      "cited_by_count": 6,
+      "type": "review",
+      "authors": [
+        "Wenkai Kang",
+        "Zhiqiang Zhang",
+        "Wentao Li",
+        "Qingyuan Zhang",
+        "Ningning Li",
+        "Youheng Jiang",
+        "Junjing Zhang",
+        "Yulong He"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7154483853",
+    "title": "Ride the Wave: Precision-Allocated Sparse Attention for Smooth Video Generation",
+    "abstract": "Video Diffusion Transformers have revolutionized high-fidelity video generation but suffer from the massive computational burden of self-attention. While sparse attention provides a promising acceleration solution, existing methods frequently provoke severe visual flickering caused by static sparsity patterns and deterministic block routing. To resolve these limitations, we propose Precision-Allocated Sparse Attention (PASA), a training-free framework designed for highly efficient and temporally smooth video generation. First, we implement a curvature-aware dynamic budgeting mechanism. By profiling the generation trajectory acceleration across timesteps, we elastically allocate the exact-computation budget to secure high-precision processing strictly during critical semantic transitions. Second, we replace global homogenizing estimations with hardware-aligned grouped approximations, successfully capturing fine-grained local variations while maintaining peak compute throughput. Finally, we incorporate a stochastic selection bias into the attention routing mechanism. This probabilistic approach softens rigid selection boundaries and eliminates selection oscillation, effectively eradicating the localized computational starvation that drives temporal flickering. Extensive evaluations on leading video diffusion models demonstrate that PASA achieves substantial inference acceleration while consistently producing remarkably fluid and structurally stable video sequences.",
+    "date": "2026",
+    "venue": "arXiv",
+    "url": "https://doi.org/10.48550/arxiv.2604.12219",
+    "extra": {
+      "cited_by_count": 8,
+      "type": "preprint",
+      "authors": [
+        "Wentai Zhang",
+        "习蓉晖",
+        "Shiyao Peng",
+        "Jiayu Huang",
+        "Haoran Luo",
+        "Zichen Tang",
+        "Haihong E"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7251523035",
+    "title": "Starved by Attention: Mitigating Silent Expert Death in Sparse MoEs via Transient Language-Modeling Auxiliary Loss",
+    "abstract": "Sparse mixture-of-experts (MoE) language models can lose functional use of entire lower-layer routed-expert banks during pretraining behind smooth loss curves and balanced steady-state routing---a failure mode we call silent expert death. Observing that these collapsed early layers receive severely weakened learning signals after a brief initial window, we introduce Language Modeling Loss as an Auxiliary Loss (LLAL), which attaches a temporary next-token prediction loss---reusing the primary output head---to the first MoE layer at the start of training and removes it entirely thereafter. Adding less than 0.4% extra training FLOPs at scale and zero permanent parameters or inference cost, LLAL yields a $1.20\\times$ improvement in computation efficiency according to our fitted scaling law, consistently improves downstream accuracy up to 180B parameters, and also significantly improves router load balance without targeting routing directly. We trace both silent expert death and LLAL's effectiveness to attention starvation coupled with Pre-Norm gradient dilution---a mechanism confirmed by sublayer gradient dissections and temporary narrow sliding-window attention probes.",
+    "date": "2026",
+    "venue": "arXiv",
+    "url": "https://doi.org/10.48550/arxiv.2612.17604",
+    "extra": {
+      "cited_by_count": 0,
+      "type": "preprint",
+      "authors": [
+        "Hongye Jin",
+        "Linwei Li",
+        "Xiaotian Han",
+        "Xin Liu",
+        "Haoyang Wen",
+        "Sha Li",
+        "Chia-Yuan Chang",
+        "Qingyu Yin"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7165489473",
+    "title": "Cross-Abstraction Equality Saturation for Idiom Recognition and Hardware Sharing",
+    "abstract": "Optimizing compilers face a long-standing challenge known as the phase-ordering problem: the effectiveness of compiler passes depends on their ordering, yet no universal sequence works for all programs. This problem is especially acute in compilers that work across abstractions, as transformations at one level enable or inhibit optimizations at another. This thesis addresses that challenge using equality saturation, a rewriting-based technique that explores all valid transformation sequences simultaneously using a compact data structure called an e-graph. The work makes three main contributions. First, it introduces Latent Idiom Recognition (LIAR), a methodology based on equality saturation applied to a minimalist functional array Intermediate Representation (IR). Programs are first encoded in the minimalist IR, which captures the fundamental semantics of the domain. In this IR, LIAR automatically recognizes high-level computational idioms, enabling their replacement with optimized library calls. On the PolyBench benchmark suite, LIAR robustly identifies BLAS and PyTorch idioms, resulting in a 1.5x geometric speedup for C programs using BLAS.Second, this work presents SkeleShare, a methodology that simultaneously represents programs at different levels of abstraction using algorithmic skeletons. These skeletons are paired with equality saturation to non-destructively explore changes across abstractions. The exploration allows SkeleShare to assess the non-local impact of hardware resource allocation and sharing on Field-Programmable Gate Arrays (FPGAs) and make decisions that maximize throughput within the resource constraints of the FPGA. Applied to neural network and image processing pipelines, SkeleShare demonstrates throughput on par with hand-tuned implementations and even exceeds them on TinyYolo (by 6%) and on self-attention (by 11%). Finally, this thesis introduces Foresight, a parallel and extensible approach to equality saturation. Foresight introduces the key ideas of parallel e-matching and deferred rewriting, saturation strategies, and generalized metadata. Benchmarks show competitive performance while implementations of two scalability strategies and incremental equality saturation show strong extensibility over existing libraries. A reimplementation in Foresight of LIAR establishes Foresight as a basis for cross-abstraction rewriting of functional IRs.Together, these contributions advance equality saturation for optimization across levels of abstraction, from high-level idiom recognition to hardware resource sharing.",
+    "date": "2026",
+    "venue": "",
+    "url": "https://doi.org/10.82308/55853",
+    "extra": {
+      "cited_by_count": 0,
+      "type": "dissertation",
+      "authors": [
+        "Jonathan Van der Cruysse"
+      ]
+    }
+  }
+]

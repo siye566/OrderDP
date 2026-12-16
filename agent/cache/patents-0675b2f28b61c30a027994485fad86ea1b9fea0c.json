@@ -1,0 +1,152 @@
+[
+  {
+    "source": "patent",
+    "id": "CN106878677A",
+    "title": "Student classroom Grasping level assessment system and method based on …",
+    "abstract": "The invention discloses a multi-sensor-based system and method for assessing students&#39; classroom mastery. The implementation includes: student data collection; student facial image sequence and voice sequence preprocessing respectively; facial expression and voice feature extraction; facial &hellip;",
+    "date": "2017-01-23",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/CN106878677A/en",
+    "extra": {
+      "assignee": "西安电子科技大学",
+      "inventor": "那彦",
+      "grant_date": "",
+      "publication_date": "2017-06-20"
+    }
+  },
+  {
+    "source": "patent",
+    "id": "CN116993004A",
+    "title": "A teaching evaluation method and equipment based on a two-layer indicator …",
+    "abstract": "The invention relates to a teaching evaluation method and device based on a double-layer index system, comprising the following steps: acquiring characteristics of a plurality of students in a classroom teaching process under a plurality of learning links to form learning behavior data under a &hellip;",
+    "date": "2023-07-04",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/CN116993004A/en",
+    "extra": {
+      "assignee": "上海师范大学",
+      "inventor": "王龚",
+      "grant_date": "",
+      "publication_date": "2023-11-03"
+    }
+  },
+  {
+    "source": "patent",
+    "id": "CN119831407A",
+    "title": "Teaching quality evaluation method based on AI",
+    "abstract": "The invention discloses an AI-based teaching quality evaluation method, which relates to the technical field of teaching quality management and comprises the steps of collecting and preprocessing historical data, establishing a sound model, establishing a content model, establishing a knowledge &hellip;",
+    "date": "2024-12-14",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/CN119831407A/en",
+    "extra": {
+      "assignee": "安庆师范大学",
+      "inventor": "陈卓",
+      "grant_date": "",
+      "publication_date": "2025-04-15"
+    }
+  },
+  {
+    "source": "patent",
+    "id": "CN108281068A",
+    "title": "A kind of middle school student english reading ability training system",
+    "abstract": "The present invention relates to computer software technical fields, and in particular to a kind of middle school student english reading ability training system.The system includes mainly isolated training chest, diversity module, the several part compositions of simulation teacher, student can &hellip;",
+    "date": "2018-03-27",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/CN108281068A/en",
+    "extra": {
+      "assignee": "贵州西西沃教育科技股份有限公司",
+      "inventor": "不公告发明人",
+      "grant_date": "",
+      "publication_date": "2018-07-13"
+    }
+  },
+  {
+    "source": "patent",
+    "id": "CN111429317A",
+    "title": "A graphical representation method for the recommendation update of …",
+    "abstract": "A graphical representation method for recommending and updating extracurricular teaching resources and students&#39; learning progress. This method uses image recognition and speech recognition technology to track students&#39; classroom performance throughout the whole process by arranging students&#39; &hellip;",
+    "date": "2020-03-23",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/CN111429317A/en",
+    "extra": {
+      "assignee": "何振宇",
+      "inventor": "何振宇",
+      "grant_date": "",
+      "publication_date": "2020-07-17"
+    }
+  },
+  {
+    "source": "patent",
+    "id": "CN111369411A",
+    "title": "Individual-based extraclass teaching resource recommendation and learning …",
+    "abstract": "A method based on individualized extracurricular teaching resources recommendation and learning effect prediction method. This method uses image recognition and speech recognition technology to track students&#39; attention and answers throughout the whole process by arranging students to try out the &hellip;",
+    "date": "2020-03-23",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/CN111369411A/en",
+    "extra": {
+      "assignee": "张筱辰",
+      "inventor": "张筱辰",
+      "grant_date": "",
+      "publication_date": "2020-07-03"
+    }
+  },
+  {
+    "source": "patent",
+    "id": "CN116451171A",
+    "title": "College student portrait generation method based on self-adaptive feature …",
+    "abstract": "The invention discloses a college student portrait generation method based on self-adaptive feature intersection, which comprises the steps of firstly collecting various feature data related to college students in a college behavior, and preprocessing the collected feature data; then, carrying out &hellip;",
+    "date": "2023-03-10",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/CN116451171A/en",
+    "extra": {
+      "assignee": "南开大学",
+      "inventor": "张海威",
+      "grant_date": "",
+      "publication_date": "2023-07-18"
+    }
+  },
+  {
+    "source": "patent",
+    "id": "CN118628304A",
+    "title": "Classroom Analysis System",
+    "abstract": "The present invention provides a classroom analysis system, the system comprising: a plurality of classroom analysis modules, each classroom analysis module comprises a plurality of sub-modules; the at least one classroom analysis module is used for carrying out classroom analysis on the classroom &hellip;",
+    "date": "2024-04-18",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/CN118628304A/en",
+    "extra": {
+      "assignee": "科大讯飞股份有限公司",
+      "inventor": "王士进",
+      "grant_date": "",
+      "publication_date": "2024-09-10"
+    }
+  },
+  {
+    "source": "patent",
+    "id": "CN122264639A",
+    "title": "Teacher leader feature modeling method and system based on behavior sequence …",
+    "abstract": "This invention provides a method and system for modeling teacher leadership characteristics based on behavioral sequence analysis, relating to the field of computer technology. The method includes: acquiring multi-dimensional classroom behavior data under a preset teaching scenario; labeling the &hellip;",
+    "date": "2026-05-26",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/CN122264639A/en",
+    "extra": {
+      "assignee": "西昌学院",
+      "inventor": "刘有为",
+      "grant_date": "",
+      "publication_date": "2026-06-23"
+    }
+  },
+  {
+    "source": "patent",
+    "id": "NL2028510B1",
+    "title": "Method and system for knowledge tracing based on hierarchical memory network",
+    "abstract": "A system for knowledge tracing based on a hierarchical memory network, including a controller assembly, a hierarchical memory matrix assembly and a reading head and writing head assembly. The controller assembly includes an encoding module for encoding input knowledge information. The reading head &hellip;",
+    "date": "2021-06-22",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/NL2028510B1/en",
+    "extra": {
+      "assignee": "Univ Central China Normal",
+      "inventor": "Zhang Kai",
+      "grant_date": "2022-11-22",
+      "publication_date": "2022-11-22"
+    }
+  }
+]

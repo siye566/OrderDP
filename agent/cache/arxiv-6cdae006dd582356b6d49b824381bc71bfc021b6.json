@@ -1,0 +1,128 @@
+[
+  {
+    "source": "arxiv",
+    "id": "2610.09757v1",
+    "title": "EntroPrefill: Renyi-Guided Context Pruning with Conditional Stability Guarantees for Retrieval-Augmented Generation",
+    "abstract": "Mid-prefill pruning can reduce the sequence processed by deeper transformer layers, but attention concentration alone does not certify that discarded context is dispensable. We formulate EntroPrefill as a Renyi-guided proposal mechanism coupled to explicit constraints on discarded attention mass. Sink-isolated, regularized head pooling respects grouped-query attention while exposing a quantitative trade-off between specialization and worst-head coverage. We derive a mixture-to-head deletion envelope, a computable upper bound on feasible token removal, and a finite-sample observer guarantee that remains valid when the pruning layer is selected adaptively. We then establish a conditional transformer perturbation bound with explicit sufficient Lipschitz constants and a first-token decision-margin corollary. A counterexample shows why shallow observations alone cannot imply an unconditional future-output guarantee. The systems analysis distinguishes query-head unions, physical page allocation, and KV-transfer payload, and gives an arithmetic break-even condition for pruning. This manuscript is theoretical in scope: it defines the procedure, its assumptions, and its formal limits, but does not report measured acceleration or task-accuracy preservation. Experiments are reserved for subsequent validation of the assumptions, approximation tightness, and end-to-end resource trade-offs.",
+    "date": "2026-10-07",
+    "venue": "",
+    "url": "https://arxiv.org/abs/2610.09757v1",
+    "extra": {
+      "comment": "16 pages, 0 figures. Theoretical framework and conditional stability guarantees for context pruning; no empirical evaluation or benchmarks are included",
+      "authors": [
+        "Inbasekaran S"
+      ],
+      "categories": [
+        "cs.LG",
+        "stat.ML"
+      ]
+    }
+  },
+  {
+    "source": "arxiv",
+    "id": "2603.00651v1",
+    "title": "Exploring 3D Dataset Pruning",
+    "abstract": "Dataset pruning has been widely studied for 2D images to remove redundancy and accelerate training, while particular pruning methods for 3D data remain largely unexplored. In this work, we study dataset pruning for 3D data, where its observed common long-tail class distribution nature make optimization under conventional evaluation metrics Overall Accuracy (OA) and Mean Accuracy (mAcc) inherently conflicting, and further make pruning particularly challenging. To address this, we formulate pruning as approximating the full-data expected risk with a weighted subset, which reveals two key errors: coverage error from insufficient representativeness and prior-mismatch bias from inconsistency between subset-induced class weights and target metrics. We propose representation-aware subset selection with per-class retention quotas for long-tail coverage, and prior-invariant teacher supervision using calibrated soft labels and embedding-geometry distillation. The retention quota also serves as a switch to control the OA-mAcc trade-off. Extensive experiments on 3D datasets show that our method can improve both metrics across multiple settings while adapting to different downstream preferences. Our code is available at https://github.com/XiaohanZhao123/3D-Dataset-Pruning.",
+    "date": "2026-02-28",
+    "venue": "",
+    "url": "https://arxiv.org/abs/2603.00651v1",
+    "extra": {
+      "comment": "Code: https://github.com/XiaohanZhao123/3D-Dataset-Pruning",
+      "authors": [
+        "Xiaohan Zhao",
+        "Xinyi Shang",
+        "Jiacheng Liu",
+        "Zhiqiang Shen"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ]
+    }
+  },
+  {
+    "source": "arxiv",
+    "id": "0101352v1",
+    "title": "The Hubble Constant from (CLASS) Gravitational Lenses",
+    "abstract": "One of the main objectives of the Cosmic Lens All-Sky Survey (CLASS) collaboration has been to find gravitational lens (GL) systems at radio wavelengths that are suitable for the determination of time delays between image pairs. The survey is now near completion and at least 18 GL systems have been found. Here, I will discuss our efforts to measure time delays from several of these systems with the ultimate aim of constraining the Hubble Constant (H0). Thus far three CLASS GL systems (i.e. B0218+357, B1600+434 and B1608+656) have yielded measurements of time delays, from which values of H0=60-70 km/s/Mpc have been estimated. Although most GL systems give similar values of H0, statistical and systematic uncertainties are still considerable. To reduce these uncertainties, I will shortly mention two monitoring programs that we are undertaking to (re)measure time delays in 15 CLASS GL systems and address several important issues for the near future.",
+    "date": "2001-01-19",
+    "venue": "",
+    "url": "https://arxiv.org/abs/astro-ph/0101352v1",
+    "extra": {
+      "comment": "4 pages, no figures; based on a talk given at the \"The OzLenz Workshop\" in Melbourne (Au), 2000 dec. 4-6; to appear in PASA",
+      "authors": [
+        "L. V. E. Koopmans",
+        "the CLASS collaboration"
+      ],
+      "categories": [
+        "astro-ph"
+      ]
+    }
+  },
+  {
+    "source": "arxiv",
+    "id": "2610.21383v1",
+    "title": "Calibration Language Shapes Block-Influence Pruning in Multilingual Language Models",
+    "abstract": "Block Influence (BI) ranks Transformer blocks for depth pruning from their input-output cosine change, but the ranking depends on the calibration distribution. We study whether English calibration transfers to Indian languages in Qwen2.5-1.5B-Instruct, Llama-3.2-1B, and Gemma-2-2B. English, Hindi, Marathi, and Tamil use disjoint Wikipedia articles for calibration and evaluation; every selector receives the same 150-chunk budget, and Tamil is excluded from multilingual aggregation to test cross-script transfer. Across all three models, late-block BI is 20.7-55.5% higher for the three Indian languages than for English, and every predeclared late-minus-middle contrast has a 95% bootstrap interval above zero. This mismatch changes the low-BI blocks selected for removal despite high global rank correlations. Averaging BI over equal English, Hindi, and Marathi budgets mitigates the resulting perplexity damage for Qwen at six removed blocks and for Gemma at all tested depths, including held-out Tamil. The mitigation is not universal: on Llama, balancing improves Hindi and Marathi at two removed blocks but severely harms Tamil, while larger pruning budgets select the same blocks and collapse perplexity regardless of calibration. Rank-mean and minimax-rank aggregators do not dominate the raw mean. These results support a diagnostic claim rather than a universal pruning rule: English-only BI systematically misses late-layer activity for Indian-language text, but multilingual calibration must still be validated per architecture and pruning budget.",
+    "date": "2026-10-15",
+    "venue": "",
+    "url": "https://arxiv.org/abs/2610.21383v1",
+    "extra": {
+      "comment": "16 pages, 3 figures. Code and results: https://github.com/VedantPandhare/Language-Balanced-Depth-Pruning-of-Small-Multilingual-LLMs.git",
+      "authors": [
+        "Vedant Pandhare",
+        "Piyush Dhoka"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ]
+    }
+  },
+  {
+    "source": "arxiv",
+    "id": "2412.00143v3",
+    "title": "Is Oracle Pruning the True Oracle?",
+    "abstract": "Oracle pruning, which selects unimportant weights by minimizing the pruned train loss, has served as the foundation for most neural network pruning methods for over thirty-five years, while few (if any) have thought about how much the foundation really holds. This paper, for the first time, attempts to systematically examine its validity on deep neural networks through empirical correlation analyses and provides meta-framework reflections on the field of neural network pruning. Specifically, this paper focuses on the pruning algorithms with three stages: training, pruning, and retraining. We analyze the correlation in model performance before and after the retraining stage. Extensive experiments (37K models are trained) across a wide spectrum of models (LeNet5, VGG, ResNets, ViT, MLLM) and datasets (MNIST, CIFAR10/CIFAR100, ImageNet-1K, MLLM data) are conducted. For large-scale experiments, we adopt approximate oracle pruning due to the prohibitive cost of exact oracle pruning. The results point to a counterintuitive conclusion: for deep learning models of nontrivial size (already at the scale of ResNet56 on CIFAR-10), pre-retraining performance is negligibly correlated with post-retraining performance. In other words, the weights identified by oracle pruning can scarcely guarantee strong performance following retraining. This further suggests that existing works that derive pruning criteria from oracle pruning may rest on a questionable foundational premise. Further studies suggest that rising task complexity is a primary factor behind the invalidity of oracle pruning nowadays. Finally, given the evidence, we argue that the retraining stage in a pruning algorithm should be accounted for when developing pruning criteria.",
+    "date": "2024-11-28",
+    "venue": "",
+    "url": "https://arxiv.org/abs/2412.00143v3",
+    "extra": {
+      "comment": "TMLR 2026, Webpage: https://fscdc.github.io/Oracle-Pruning-Sanity-Check/",
+      "authors": [
+        "Sicheng Feng",
+        "Keda Tao",
+        "Huan Wang"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.CV"
+      ]
+    }
+  },
+  {
+    "source": "arxiv",
+    "id": "2110.13981v3",
+    "title": "CHIP: CHannel Independence-based Pruning for Compact Neural Networks",
+    "abstract": "Filter pruning has been widely used for neural network compression because of its enabled practical acceleration. To date, most of the existing filter pruning works explore the importance of filters via using intra-channel information. In this paper, starting from an inter-channel perspective, we propose to perform efficient filter pruning using Channel Independence, a metric that measures the correlations among different feature maps. The less independent feature map is interpreted as containing less useful information$/$knowledge, and hence its corresponding filter can be pruned without affecting model capacity. We systematically investigate the quantification metric, measuring scheme and sensitiveness$/$reliability of channel independence in the context of filter pruning. Our evaluation results for different models on various datasets show the superior performance of our approach. Notably, on CIFAR-10 dataset our solution can bring $0.90\\%$ and $0.94\\%$ accuracy increase over baseline ResNet-56 and ResNet-110 models, respectively, and meanwhile the model size and FLOPs are reduced by $42.8\\%$ and $47.4\\%$ (for ResNet-56) and $48.3\\%$ and $52.1\\%$ (for ResNet-110), respectively. On ImageNet dataset, our approach can achieve $40.8\\%$ and $44.8\\%$ storage and computation reductions, respectively, with $0.15\\%$ accuracy increase over the baseline ResNet-50 model. The code is available at https://github.com/Eclipsess/CHIP_NeurIPS2021.",
+    "date": "2021-10-26",
+    "venue": "",
+    "url": "https://arxiv.org/abs/2110.13981v3",
+    "extra": {
+      "comment": "Accepted by NeurIPS 2021. Model Compression, Channel Pruning, Filter Pruning, Deep Learning",
+      "authors": [
+        "Yang Sui",
+        "Miao Yin",
+        "Yi Xie",
+        "Huy Phan",
+        "Saman Zonouz",
+        "Bo Yuan"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ]
+    }
+  }
+]

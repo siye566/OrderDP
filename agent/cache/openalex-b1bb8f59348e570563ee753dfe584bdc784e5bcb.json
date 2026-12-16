@@ -1,0 +1,117 @@
+[
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W4414404729",
+    "title": "Unity is Power: Semi-Asynchronous Collaborative Training of Large-Scale Models With Structured Pruning in Resource-Limited Clients",
+    "abstract": "In this work, we study to release the potential of massive heterogeneous weak computing power to collaboratively train large-scale models on dispersed datasets. In order to improve both efficiency and accuracy in resource-adaptive collaborative learning, we take the first step to consider the unstructured pruning, varying submodel architectures, knowledge loss, and straggler challenges simultaneously. We propose a novel semiasynchronous collaborative training framework, namely Co-S2P, with data distribution-aware structured pruning and cross-block knowledge transfer mechanism to address the above concerns. Furthermore, we provide theoretical proof that Co-S2P can achieve asymptotic optimal convergence rate of O(1/√ N∗EQ). Finally, we conduct extensive experiments on two types of tasks with a real-world hardware testbed including diverse IoT devices. The experimental results demonstrate that Co-S2P improves accuracy by up to 8.8% and resource utilization by up to 1.2× compared to state-of-the-art methods, while reducing memory consumption by approximately 22% and training time by about 24% on all resource-limited devices.",
+    "date": "2025",
+    "venue": "IEEE Transactions on Mobile Computing",
+    "url": "https://doi.org/10.1109/tmc.2025.3612427",
+    "extra": {
+      "cited_by_count": 6,
+      "type": "article",
+      "authors": [
+        "Yan Li",
+        "Xiao Zhang",
+        "Mingyi Li",
+        "Guangwei Xu",
+        "Feng Chen",
+        "Yuan Yuan",
+        "Yifei Zou",
+        "Mengying Zhao"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7111803827",
+    "title": "Addressing statistical and computational challenges in extreme multilabel classification with unbiased estimators, macro-averaged metrics, and hardware-aware implementations",
+    "abstract": "This thesis tackles statistical and computational challenges in extreme multilabel classification (XMC) problems, that is, in tasks where the label space is gigantic, possibly in the millions of labels. Such problems are plagued by missing labels and data scarcity, particularly in the form of tail labels, and the enormous label space turns operations that are cheap in typical machine learning problems, such as calculating the loss in the classification layer, into computationall challenging tasks. Towards addressing the missing-label problem, this thesis derives unbiased estimators for generic multilabel loss functions under the assumption that a propensity model is available. A critical look at the propensity model that is in widespread usage in the current XMC literature is provided, in particular regarding the the problematic double role of using propensities both to compensate for missing labels and as a measure for performance on infrequent tail labels. As an alternative, macro-averaged performance metrics are proposed, and prediction algorithms aiming to optimize these metrics in two different inference frameworks are presented. The thesis presents a new approach to train linear extreme classifiers, still an important baseline, significantly faster than before, owing to a new weight initialization scheme, and code that is aware of the memory layout of modern NUMA processors. Additionally, it presents a novel way to exploit weight sparsity, already at the training stage, to reduce the on-device memory consumption. This is achieved by combining dynamic sparse training algorithms with an efficient weight storage format that at the same time allows for a fast implementation of matrix multiplication.",
+    "date": "2025",
+    "venue": "Aaltodoc (Aalto University)",
+    "url": "https://openalex.org/W7111803827",
+    "extra": {
+      "cited_by_count": 0,
+      "type": "dissertation",
+      "authors": [
+        "Erik Schultheis"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7226012110",
+    "title": "CHIMERA-FL: Regime-Conditional Multi-Mode Federated Learning for Bandwidth-, Loss-, and Churn-Constrained IoT",
+    "abstract": "Federated learning (FL) over Internet of Things (IoT) links is constrained by bandwidth limits, packet loss, device churn, and energy scarcity. These constraints vary across devices and rounds, so a single update format suits only part of that range. CHIMERA-FL selects one of four update representations per client and round from packet loss, departure probability, energy state, and a pilot-based estimate of mean signal-to-noise ratio. The representations are a layered predictive residual, a semantic distillation packet, over-the-air group aggregation, and deferral. Selection is a guardrail-filtered cost minimisation, and the over-the-air mode follows a block-fading model with imperfect channel estimates. A simulation study on UCI-HAR compares the framework with an unadapted quantised control, three single-mechanism methods, a reimplemented analog-digital scheduler, and an online bandit, across five severity regimes and three transition profiles. The benefit is regime-conditional. Under extreme conditions the framework needs 70.3% fewer uplink bytes than the cheapest comparator that reaches the 92% within-subject accuracy target on every seed. Under harsh conditions the two do not differ significantly. Under benign to moderate conditions single-mechanism methods need fewer bytes. Against the unadapted control, bytes fall by 42.2% to 70.3% across the five regimes, at a cost of at most 0.5 accuracy points and 10.5 additional rounds. CHIMERA-FL is the only adaptive method attaining the target on every seed in all five regimes, and it reaches the target in the fewest rounds under every transition profile tested.",
+    "date": "2026",
+    "venue": "IEEE Access",
+    "url": "https://doi.org/10.1109/access.2026.3753719",
+    "extra": {
+      "cited_by_count": 0,
+      "type": "article",
+      "authors": [
+        "B Lokesh",
+        "Md. Rafeeq"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7148765888",
+    "title": "ZEUS: Accelerating Diffusion Models with Only Second-Order Predictor",
+    "abstract": "Denoising generative models deliver high-fidelity generation but remain bottlenecked by inference latency due to the many iterative denoiser calls required during sampling. Training-free acceleration methods reduce latency by either sparsifying the model architecture or shortening the sampling trajectory. Current training-free acceleration methods are more complex than necessary: higher-order predictors amplify error under aggressive speedups, and architectural modifications hinder deployment. Beyond 2x acceleration, step skipping creates structural scarcity-at most one fresh evaluation per local window-leaving the computed output and its backward difference as the only causally grounded information. Based on this, we propose ZEUS, an acceleration method that predicts reduced denoiser evaluations using a second-order predictor, and stabilizes aggressive consecutive skipping with an interleaved scheme that avoids back-to-back extrapolations. ZEUS adds essentially zero overhead, no feature caches, and no architectural modifications, and it is compatible with different backbones, prediction objectives, and solver choices. Across image and video generation, ZEUS consistently improves the speed--fidelity performance over recent training-free baselines, achieving up to 3.2x end-to-end speedup while maintaining perceptual quality. The code is publicly available at https://github.com/Ting-Justin-Jiang/ZEUS.",
+    "date": "2026",
+    "venue": "ACM International Conference on Multimedia (ACM MM)",
+    "url": "https://doi.org/10.1145/3767308.3836067",
+    "extra": {
+      "cited_by_count": 12,
+      "type": "conference-paper",
+      "authors": [
+        "Yixiao Wang",
+        "Ting Jiang",
+        "Zishan Shao",
+        "Hancheng Ye",
+        "Jingwei Sun",
+        "Mingyuan Ma",
+        "Qinsi Wang",
+        "Jianyi Zhang"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7223092183",
+    "title": "Spectral Cosmic Trajectories (SCT): A Hypergraph-Spectral Framework for Adaptive Scientific Discovery in Planetary and Astrophysical Data Streams",
+    "abstract": "",
+    "date": "2026",
+    "venue": "SSRN Electronic Journal",
+    "url": "https://doi.org/10.2139/ssrn.7648914",
+    "extra": {
+      "cited_by_count": 0,
+      "type": "preprint",
+      "authors": [
+        "HEMANTH Manchabale Papachappa"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W4415830362",
+    "title": "The whos, whats, and whys of issues related to personal data and data protection in open-source projects on GitHub",
+    "abstract": "Data protection regulations such as the General Data Protection Regulation (GDPR) in the European Union and the California Consumer Privacy Act (CCPA) in the US affect how software may handle the personal data of its users. Prior literature focused on how data protection regulations are discussed for software in operation, or how this topic is discussed in various channels outside of the software development process. Yet, what is missing, is a perspective on the impact of such regulations on the software development process. In our work, we address this gap, and explore how discussions during the development of software are impacted by regulations, who reports and discusses issues related to personal data and data protection, and how developers react to those issues. To that end, we used inductive coding to analyze 652 issues from Open Source GitHub projects and used the codes to quantitatively analyze the relation between the roles, resolutions, and data protection issues to understand correlations and predict resolutions of issues. Most notably we observed a significant increase in reporting when GDPR came into effect. The most common issue types were feature requests for privacy enhancement, which were mainly reported and discussed by frequent reporters and frequent committers. But especially issues regarding privacy enhancement were also frequently reported by one-time reporters. Most of the requests were solved without opposing votes. All in all, our findings indicate that data protection regulations effectively start discussions about privacy within the software development community.",
+    "date": "2025",
+    "venue": "Empirical Software Engineering",
+    "url": "https://doi.org/10.1007/s10664-025-10742-x",
+    "extra": {
+      "cited_by_count": 5,
+      "type": "article",
+      "authors": [
+        "Anne Hennig",
+        "Lukas Schulte",
+        "Steffen Herbold",
+        "Oksana Kulyk",
+        "Peter Mayer"
+      ]
+    }
+  }
+]

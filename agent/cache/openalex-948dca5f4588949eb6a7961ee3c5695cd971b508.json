@@ -1,0 +1,123 @@
+[
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7164020987",
+    "title": "OrderDP: A Theoretically Guaranteed Lossless Dynamic Data Pruning Framework",
+    "abstract": "Data pruning (DP), as an oft-stated strategy to alleviate heavy training burdens, reduces the volume of training samples according to a well-defined pruning method while striving for near-lossless performance. However, existing approaches, which commonly select highly informative samples, can lead to biased gradient estimation compared to full-dataset training. Furthermore, the analysis of this bias and its impact on final performance remains ambiguous. To address these challenges, we propose OrderDP, a plug-and-play framework that aims to obtain stable, unbiased, and near-lossless training acceleration with theoretical guarantees. Specifically, OrderDP first randomly selects a subset and then chooses the top-$q$ samples, where unbiasedness is established with respect to a surrogate loss. This ensures that OrderDP conducts unbiased training in terms of the surrogate objective. We further establish convergence and generalization analyses, elucidating how OrderDP affects optimal performance and enables well-controlled acceleration while ensuring guaranteed final performance. Empirically, we evaluate OrderDP against comprehensive baselines on CIFAR-10, CIFAR-100, and ImageNet-1K, demonstrating competitive accuracy, stable convergence, and exact control -- all with a simpler design and faster runtime, while reducing training cost by over 40%. Delivering both strong performance and computational efficiency, our method serves as a robust and easily adaptable tool for data-efficient learning. The code is publicly available at https://github.com/shengze-xu/OrderDP.",
+    "date": "2026",
+    "venue": "International Conference on Learning Representations",
+    "url": "https://doi.org/10.48550/arxiv.2606.08574",
+    "extra": {
+      "cited_by_count": 7,
+      "type": "conference-paper",
+      "authors": [
+        "Chenhan Jin",
+        "Shengze Xu",
+        "Qingsong Wang",
+        "Fan Jia",
+        "Dingshuo Chen",
+        "Tieyong Zeng"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7220900444",
+    "title": "Beyond Loss Values: Robust Dynamic Pruning via Loss Trajectory Alignment",
+    "abstract": "Existing dynamic data pruning methods often fail under noisy-label settings, as they typically rely on per-sample loss as the ranking criterion. This could mistakenly lead to preserving noisy samples due to their high loss values, resulting in significant performance drop. To address this, we propose AlignPrune, a noise-robust module designed to enhance the reliability of dynamic pruning under label noise. Specifically, AlignPrune introduces the Dynamic Alignment Score (DAS), which is a loss-trajectory-based criterion that enables more accurate identification of noisy samples, thereby improving pruning effectiveness. As a simple yet effective plug-and-play module, AlignPrune can be seamlessly integrated into state-of-the-art dynamic pruning frameworks, consistently outperforming them without modifying either the model architecture or the training pipeline. Extensive experiments on five widely-used benchmarks across various noise types and pruning ratios demonstrate the effectiveness of AlignPrune, boosting accuracy by up to 6.3\\% over state-of-the-art baselines. Our results offer a generalizable solution for pruning under noisy data, encouraging further exploration of learning in real-world scenarios. Code is available at: https://github.com/leonqin430/AlignPrune.",
+    "date": "2026",
+    "venue": "",
+    "url": "https://doi.org/10.1109/cvprf71909.2026.00295",
+    "extra": {
+      "cited_by_count": 1,
+      "type": "conference-paper",
+      "authors": [
+        "Huaiyuan Qin",
+        "Muli Yang",
+        "Gabriel James Goenawan",
+        "Kai Wang",
+        "Zheng Wang",
+        "Peng Hu",
+        "Xi Peng",
+        "Hongyuan Zhu"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7162670443",
+    "title": "Beyond Surrogate Gradients: Fully Differentiable Token Pruning for Vision-Language Models",
+    "abstract": "Visual token pruning reduces the computational cost of Vision-Language Models (VLMs) by removing redundant visual tokens. Existing methods typically rely on Gumbel-Softmax to approximate discrete selection during training. However, the optimization is driven by surrogate gradients rather than the true selection process, leading to unreliable learning of token importance. In this paper, we propose DiffPrune, which reformulates pruning as continuous control of token information instead of discrete selection learning. Specifically, we introduce an Information Throttler that modulates each token using variance-preserving noise conditioned on importance scores, where higher scores induce less information suppression during training. This design directly operates on token representations, naturally providing a fully differentiable optimization path for learning token importance. At inference, tokens are removed via hard thresholding on the learned scores. Across ten VLM benchmarks, DiffPrune retains 96.5% of full-model accuracy while accelerating LLM prefill by 2.85x, with only 0.69 ms of inference overhead.",
+    "date": "2026",
+    "venue": "arXiv",
+    "url": "https://doi.org/10.48550/arxiv.2605.28051",
+    "extra": {
+      "cited_by_count": 7,
+      "type": "preprint",
+      "authors": [
+        "Landi He",
+        "Mingde Yao",
+        "Shawn Young",
+        "Lijian Xu"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7225334770",
+    "title": "LACS: Distribution-Sensitive Label-Agnostic Confidence Selection for Dynamic Data Pruning",
+    "abstract": "Training on large datasets motivates selecting which examples receive expensive training computation. Fixed quotas determine the amount of pruning in advance, while absolute confidence cutoffs depend on the score scale. We study a population-relative alternative that adapts the threshold and retained count together. We introduce LACS (Label-Agnostic Confidence Selector), a training-time rule based on maximum predictive confidence, requiring neither labels at selection time nor per-example gradients. LACS removes examples at or above a log-mean-exp reference plus a margin. We characterize its sensitivity to score gaps and mass, and derive an exact no-pruning condition. For $0<ρ<1$, the removed fraction is at most $ρ$ and at least one example remains. The unsigned score permits both confidently correct and confidently wrong examples to be removed. Seven evaluation settings include neural training, language modeling, and boosting. Neural execution studies reduce backward-active rows by 10-35%; on CIFAR-10, 29% fewer backward rows accompany accuracy means of 89.77% versus 89.82% for full CE. At a matched backward budget and number of optimizer updates, LACS is 1.0 pp above small-batch training and 1.2 pp above random selection over five seeds. Across 14 tabular datasets, quadratic boosting reduces mean test error from 23.36% to 22.96%. Its full training replays use about 30% fewer fitting rows; these counters span a different horizon from validation-selected accuracy. In one RBF-SVM case study, elapsed time falls by 37% with slightly lower error. These findings separate selective-work reduction from realized acceleration: the current exact-current-score neural implementation uses an additional scoring forward, so its backward sparsity does not yet translate into wall-clock acceleration. This overhead is an execution choice rather than a requirement of the selection rule.",
+    "date": "2026",
+    "venue": "arXiv",
+    "url": "https://doi.org/10.48550/arxiv.2611.05616",
+    "extra": {
+      "cited_by_count": 0,
+      "type": "preprint",
+      "authors": [
+        "Heejin Choi"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W4408352000",
+    "title": "Pruning then Reweighting: Towards Data-Efficient Training of Diffusion Models",
+    "abstract": "Despite the remarkable generation capabilities of Diffusion Models (DMs), conducting training and inference remains computationally expensive. Previous works have been devoted to accelerating diffusion sampling, but achieving data-efficient diffusion training has often been overlooked. In this work, we investigate efficient diffusion training from the perspective of dataset pruning. Inspired by the principles of data-efficient training for generative models such as generative adversarial networks (GANs), we first extend the data selection scheme used in GANs to DM training, where data features are encoded by a surrogate model, and a score criterion is then applied to select the coreset. To further improve the generation performance, we employ a class-wise reweighting approach, which derives class weights through distributionally robust optimization (DRO) over a pre-trained reference DM. For a pixel-wise DM (DDPM) on CIFAR-10, experiments demonstrate the superiority of our methodology over existing approaches and its effectiveness in image synthesis comparable to that of the original full-data model while achieving the speed-up between 2.34× and 8.32×. Additionally, our method could be generalized to latent DMs (LDMs), e.g., Masked Diffusion Transformer (MDT) and Stable Diffusion (SD), and achieves competitive generation capability on ImageNet.",
+    "date": "2025",
+    "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
+    "url": "https://doi.org/10.1109/icassp49660.2025.10888554",
+    "extra": {
+      "cited_by_count": 34,
+      "type": "conference-paper",
+      "authors": [
+        "Yize Li",
+        "Yihua Zhang",
+        "Sijia Liu",
+        "Xue Lin"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W4415544795",
+    "title": "Artificial intelligence as a surrogate brain: bridging neural dynamical models and data",
+    "abstract": "Recent breakthroughs in artificial intelligence (AI) are reshaping the way we construct computational counterparts of the brain, giving rise to a new class of 'surrogate brains'. In contrast to conventional hypothesis-driven biophysical models, the AI-based surrogate brain encompasses a broad spectrum of data-driven approaches to solve the inverse problem, with the primary objective of accurately predicting future whole-brain dynamics with historical data. Here, we introduce a unified framework of constructing an AI-based surrogate brain that integrates forward modeling, inverse problem solving and model evaluation. Leveraging the expressive power of AI models and large-scale brain data, surrogate brains open a new window for decoding neural systems and forecasting complex dynamics with high dimensionality, non-linearity and adaptability. We highlight that the learned surrogate brain serves as a simulation platform for dynamical systems analysis, virtual perturbation and model-guided neurostimulation. We envision that the AI-based surrogate brain will provide a functional bridge between theoretical neuroscience and translational neuroengineering.",
+    "date": "2025",
+    "venue": "National Science Review",
+    "url": "https://doi.org/10.1093/nsr/nwaf457",
+    "extra": {
+      "cited_by_count": 7,
+      "type": "review",
+      "authors": [
+        "Yinuo Zhang",
+        "Demao Liu",
+        "Zhichao Liang",
+        "Jiani Cheng",
+        "Kexin Lou",
+        "Jinqiao Duan",
+        "Ting Gao",
+        "Bin Hu"
+      ]
+    }
+  }
+]

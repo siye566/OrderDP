@@ -1,0 +1,138 @@
+[
+  {
+    "source": "arxiv",
+    "id": "1907.02664v2",
+    "title": "Data Encoding for Byzantine-Resilient Distributed Optimization",
+    "abstract": "We study distributed optimization in the presence of Byzantine adversaries, where both data and computation are distributed among $m$ worker machines, $t$ of which may be corrupt. The compromised nodes may collaboratively and arbitrarily deviate from their pre-specified programs, and a designated (master) node iteratively computes the model/parameter vector for generalized linear models. In this work, we primarily focus on two iterative algorithms: Proximal Gradient Descent (PGD) and Coordinate Descent (CD). Gradient descent (GD) is a special case of these algorithms. PGD is typically used in the data-parallel setting, where data is partitioned across different samples, whereas, CD is used in the model-parallelism setting, where data is partitioned across the parameter space. In this paper, we propose a method based on data encoding and error correction over real numbers to combat adversarial attacks. We can tolerate up to $t\\leq \\lfloor\\frac{m-1}{2}\\rfloor$ corrupt worker nodes, which is information-theoretically optimal. We give deterministic guarantees, and our method does not assume any probability distribution on the data. We develop a {\\em sparse} encoding scheme which enables computationally efficient data encoding and decoding. We demonstrate a trade-off between the corruption threshold and the resource requirements (storage, computational, and communication complexity). As an example, for $t\\leq\\frac{m}{3}$, our scheme incurs only a {\\em constant} overhead on these resources, over that required by the plain distributed PGD/CD algorithms which provide no adversarial protection. To the best of our knowledge, ours is the first paper that makes CD secure against adversarial attacks. Our encoding scheme extends efficiently to the data streaming model and for stochastic gradient descent (SGD). We also give experimental results to show the efficacy of our proposed schemes.",
+    "date": "2019-07-05",
+    "venue": "",
+    "url": "https://arxiv.org/abs/1907.02664v2",
+    "extra": {
+      "comment": "38 pages, Accepted for publication in the IEEE Transactions on Information Theory",
+      "authors": [
+        "Deepesh Data",
+        "Linqi Song",
+        "Suhas Diggavi"
+      ],
+      "categories": [
+        "cs.DC",
+        "cs.CR",
+        "cs.LG"
+      ]
+    }
+  },
+  {
+    "source": "arxiv",
+    "id": "2005.07866v1",
+    "title": "Byzantine-Resilient SGD in High Dimensions on Heterogeneous Data",
+    "abstract": "We study distributed stochastic gradient descent (SGD) in the master-worker architecture under Byzantine attacks. We consider the heterogeneous data model, where different workers may have different local datasets, and we do not make any probabilistic assumptions on data generation. At the core of our algorithm, we use the polynomial-time outlier-filtering procedure for robust mean estimation proposed by Steinhardt et al. (ITCS 2018) to filter-out corrupt gradients. In order to be able to apply their filtering procedure in our {\\em heterogeneous} data setting where workers compute {\\em stochastic} gradients, we derive a new matrix concentration result, which may be of independent interest. We provide convergence analyses for smooth strongly-convex and non-convex objectives. We derive our results under the bounded variance assumption on local stochastic gradients and a {\\em deterministic} condition on datasets, namely, gradient dissimilarity; and for both these quantities, we provide concrete bounds in the statistical heterogeneous data model. We give a trade-off between the mini-batch size for stochastic gradients and the approximation error. Our algorithm can tolerate up to $\\frac{1}{4}$ fraction Byzantine workers. It can find approximate optimal parameters in the strongly-convex setting exponentially fast and reach to an approximate stationary point in the non-convex setting with a linear speed, thus, matching the convergence rates of vanilla SGD in the Byzantine-free setting. We also propose and analyze a Byzantine-resilient SGD algorithm with gradient compression, where workers send $k$ random coordinates of their gradients. Under mild conditions, we show a $\\frac{d}{k}$-factor saving in communication bits as well as decoding complexity over our compression-free algorithm without affecting its convergence rate (order-wise) and the approximation error.",
+    "date": "2020-05-16",
+    "venue": "",
+    "url": "https://arxiv.org/abs/2005.07866v1",
+    "extra": {
+      "comment": "57 pages, 2 figures",
+      "authors": [
+        "Deepesh Data",
+        "Suhas Diggavi"
+      ],
+      "categories": [
+        "stat.ML",
+        "cs.CR",
+        "cs.DC",
+        "cs.LG"
+      ]
+    }
+  },
+  {
+    "source": "arxiv",
+    "id": "2408.00483v1",
+    "title": "A Systematic Review on Long-Tailed Learning",
+    "abstract": "Long-tailed data is a special type of multi-class imbalanced data with a very large amount of minority/tail classes that have a very significant combined influence. Long-tailed learning aims to build high-performance models on datasets with long-tailed distributions, which can identify all the classes with high accuracy, in particular the minority/tail classes. It is a cutting-edge research direction that has attracted a remarkable amount of research effort in the past few years. In this paper, we present a comprehensive survey of latest advances in long-tailed visual learning. We first propose a new taxonomy for long-tailed learning, which consists of eight different dimensions, including data balancing, neural architecture, feature enrichment, logits adjustment, loss function, bells and whistles, network optimization, and post hoc processing techniques. Based on our proposed taxonomy, we present a systematic review of long-tailed learning methods, discussing their commonalities and alignable differences. We also analyze the differences between imbalance learning and long-tailed learning approaches. Finally, we discuss prospects and future directions in this field.",
+    "date": "2024-08-01",
+    "venue": "",
+    "url": "https://arxiv.org/abs/2408.00483v1",
+    "extra": {
+      "comment": "Current Under Revision at IEEE TNNLS. [This is the long/Full-length version of our Long-Tailed Learning Survey paper]",
+      "authors": [
+        "Chongsheng Zhang",
+        "George Almpanidis",
+        "Gaojuan Fan",
+        "Binquan Deng",
+        "Yanbo Zhang",
+        "Ji Liu",
+        "Aouaidjia Kamel",
+        "Paolo Soda",
+        "João Gama"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CV",
+        "cs.MM"
+      ]
+    }
+  },
+  {
+    "source": "arxiv",
+    "id": "2507.16946v1",
+    "title": "Toward Long-Tailed Online Anomaly Detection through Class-Agnostic Concepts",
+    "abstract": "Anomaly detection (AD) identifies the defect regions of a given image. Recent works have studied AD, focusing on learning AD without abnormal images, with long-tailed distributed training data, and using a unified model for all classes. In addition, online AD learning has also been explored. In this work, we expand in both directions to a realistic setting by considering the novel task of long-tailed online AD (LTOAD). We first identified that the offline state-of-the-art LTAD methods cannot be directly applied to the online setting. Specifically, LTAD is class-aware, requiring class labels that are not available in the online setting. To address this challenge, we propose a class-agnostic framework for LTAD and then adapt it to our online learning setting. Our method outperforms the SOTA baselines in most offline LTAD settings, including both the industrial manufacturing and the medical domain. In particular, we observe +4.63% image-AUROC on MVTec even compared to methods that have access to class labels and the number of classes. In the most challenging long-tailed online setting, we achieve +0.53% image-AUROC compared to baselines. Our LTOAD benchmark is released here: https://doi.org/10.5281/zenodo.16283852 .",
+    "date": "2025-07-22",
+    "venue": "",
+    "url": "https://arxiv.org/abs/2507.16946v1",
+    "extra": {
+      "comment": "This paper is accepted to ICCV 2025. The supplementary material is included. The long-tailed online anomaly detection dataset is available at https://doi.org/10.5281/zenodo.16283852",
+      "authors": [
+        "Chiao-An Yang",
+        "Kuan-Chuan Peng",
+        "Raymond A. Yeh"
+      ],
+      "categories": [
+        "cs.CV"
+      ]
+    }
+  },
+  {
+    "source": "arxiv",
+    "id": "1110.5626v1",
+    "title": "Constraints on dark energy from H II starburst galaxy apparent magnitude versus redshift data",
+    "abstract": "In this paper we use H II starburst galaxy apparent magnitude versus redshift data from Siegel et al. (2005) to constrain dark energy cosmological model parameters. These constraints are generally consistent with those derived using other data sets, but are not as restrictive as the tightest currently available constraints.",
+    "date": "2011-10-25",
+    "venue": "",
+    "url": "https://arxiv.org/abs/1110.5626v1",
+    "extra": {
+      "comment": "18 pages, 6 figures, 1 table",
+      "authors": [
+        "Data Mania",
+        "Bharat Ratra"
+      ],
+      "categories": [
+        "astro-ph.CO"
+      ]
+    }
+  },
+  {
+    "source": "arxiv",
+    "id": "2103.05861v1",
+    "title": "Manifold Regularized Dynamic Network Pruning",
+    "abstract": "Neural network pruning is an essential approach for reducing the computational complexity of deep models so that they can be well deployed on resource-limited devices. Compared with conventional methods, the recently developed dynamic pruning methods determine redundant filters variant to each input instance which achieves higher acceleration. Most of the existing methods discover effective sub-networks for each instance independently and do not utilize the relationship between different inputs. To maximally excavate redundancy in the given network architecture, this paper proposes a new paradigm that dynamically removes redundant filters by embedding the manifold information of all instances into the space of pruned networks (dubbed as ManiDP). We first investigate the recognition complexity and feature similarity between images in the training set. Then, the manifold relationship between instances and the pruned sub-networks will be aligned in the training procedure. The effectiveness of the proposed method is verified on several benchmarks, which shows better performance in terms of both accuracy and computational cost compared to the state-of-the-art methods. For example, our method can reduce 55.3% FLOPs of ResNet-34 with only 0.57% top-1 accuracy degradation on ImageNet.",
+    "date": "2021-03-10",
+    "venue": "",
+    "url": "https://arxiv.org/abs/2103.05861v1",
+    "extra": {
+      "comment": "This paper is accepted by CVPR 2021. Key words: Filter pruning, Dynamic network, Network compression, Manifold regularization",
+      "authors": [
+        "Yehui Tang",
+        "Yunhe Wang",
+        "Yixing Xu",
+        "Yiping Deng",
+        "Chao Xu",
+        "Dacheng Tao",
+        "Chang Xu"
+      ],
+      "categories": [
+        "cs.CV"
+      ]
+    }
+  }
+]

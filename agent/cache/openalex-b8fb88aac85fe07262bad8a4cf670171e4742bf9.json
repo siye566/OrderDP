@@ -1,0 +1,123 @@
+[
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7214710964",
+    "title": "Age of Learning: Temporal Persistence of Prediction Errors as a Learning Signal",
+    "abstract": "Current machine learning algorithms primarily rely on instantaneous signals such as loss, margin, and prediction confidence to characterize model behavior. These signals indicate how difficult a prediction is at the current optimization step, but they do not capture how long the model has remained incorrect. We study this temporal dimension of learning and introduce Age of Learning (AoL), a learning-state variable that measures the persistence of prediction errors over time. AoL increases while an error remains unresolved and resets when a correct prediction is achieved, thereby distinguishing persistent under-learning from transient mistakes. We develop AoL-based training strategies for both offline and streaming settings. In offline learning, sample-level AoL is accumulated over training and aggregated into class-level states that guide adaptive reweighting and resampling. In streaming learning, where full historical access is unavailable, we maintain lightweight class-level AoL states using current and buffered observations. Across long-tailed classification settings, AoL improves or matches standard training baselines, with larger benefits when learning difficulty persists over time. Multi-seed streaming experiments further show reproducible gains under temporally stable imbalance. Analysis of class frequency, loss, and margin shows that AoL is related to conventional difficulty measures but captures additional information about error duration. These results suggest that temporal persistence provides a useful complementary signal for characterizing and controlling learning dynamics in imbalanced and non-stationary environments.",
+    "date": "2026",
+    "venue": "arXiv",
+    "url": "https://doi.org/10.48550/arxiv.2609.32593",
+    "extra": {
+      "cited_by_count": 0,
+      "type": "preprint",
+      "authors": [
+        "Chenyang Wang",
+        "Stefan Forsström",
+        "Roger Olsson",
+        "Di Yuan",
+        "Qing He"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W4378838672",
+    "title": "Transfer learning enables predictions in network biology",
+    "abstract": "",
+    "date": "2023",
+    "venue": "Nature",
+    "url": "https://doi.org/10.1038/s41586-023-06139-9",
+    "extra": {
+      "cited_by_count": 1878,
+      "type": "article",
+      "authors": [
+        "Christina V. Theodoris",
+        "Ling Xiao",
+        "Anant Chopra",
+        "Mark D. Chaffin",
+        "Zeina Reda Al Sayed",
+        "Matthew C. Hill",
+        "Helene Mantineo",
+        "Elizabeth M. Brydon"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7168235557",
+    "title": "The unique value of zero prediction errors in reinforcement learning",
+    "abstract": "Updating beliefs when necessary is at the cornerstone of learning. A fundamental problem is to describe under which conditions humans update their internal models of the world. The general assumption across animal, human, and artificial learning models 1–3 has been that updates occur when outcomes deviate from expectations. Perfectly predicted outcomes cause no learning. As a result, no research has examined cases in which predictions are surprisingly perfect. Here, we empirically test this assumption and find that zero prediction errors are psychologically unique. We show that after zero prediction errors, momentary happiness is the highest, and belief updates do indeed occur in a pattern that cannot be reproduced by a benchmark model. We present a new model that captures this non-linear pattern in belief updating by postulating that zero prediction errors elicit a distinct latent belief state, guiding subsequent updating. This latent state then tracks neural activity patterns measured with EEG precisely when zero prediction errors occur, exactly as the model would predict. Crucially, the strength of the neural activity during this time window exhibits a dissociation in predicting the next belief update depending on whether feedback was a zero prediction error or a regular prediction error. Overall, we provide strong evidence that surprisingly perfect predictions are treated in a unique, non-linear fashion at affective, behavioral and neural levels. Being surprisingly accurate can function as a distinct belief updating signal, conforming trial-and-hit learning.",
+    "date": "2026",
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "url": "https://doi.org/10.64898/2026.07.13.738284",
+    "extra": {
+      "cited_by_count": 0,
+      "type": "preprint",
+      "authors": [
+        "Beth Lloyd",
+        "Atsushi Kikumoto",
+        "Franz Wurm",
+        "Marc–Lluís Vives"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W4386075916",
+    "title": "Learning to Exploit Temporal Structure for Biomedical Vision-Language Processing",
+    "abstract": "Self-supervised learning in vision-language processing (VLP) exploits semantic alignment between imaging and text modalities. Prior work in biomedical VLP has mostly relied on the alignment of single image and report pairs even though clinical notes commonly refer to prior images. This does not only introduce poor alignment between the modalities but also a missed opportunity to exploit rich self-supervision through existing temporal content in the data. In this work, we explicitly account for prior images and reports when available during both training and fine-tuning. Our approach, named BioViL-T, uses a CNN-Transformer hybrid multi-image encoder trained jointly with a text model. It is designed to be versatile to arising challenges such as pose variations and missing input images across time. The resulting model excels on downstream tasks both in single- and multi-image setups, achieving state-of-the-art (SOTA) performance on (I) progression classification, (II) phrase grounding, and (III) report generation, whilst offering consistent improvements on disease classification and sentence-similarity tasks. We release a novel multi-modal temporal benchmark dataset, MS-CXR-T, to quantify the quality of vision-language representations in terms of temporal semantics. Our experimental results show the advantages of incorporating prior images and reports to make most use of the data.",
+    "date": "2023",
+    "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+    "url": "https://doi.org/10.1109/cvpr52729.2023.01442",
+    "extra": {
+      "cited_by_count": 547,
+      "type": "conference-paper",
+      "authors": [
+        "Shruthi Bannur",
+        "Stephanie L. Hyland",
+        "Qianchu Liu",
+        "Fernando Pérez‐García",
+        "Maximilian Ilse",
+        "Daniel C. Castro",
+        "Benedikt Boecking",
+        "Harshita Sharma"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W4396580572",
+    "title": "Affective prediction errors in persistence and escalation of aggression.",
+    "abstract": "People generally empathize with others and find harm aversive. Yet aggression, for example, between groups, abounds. How do people learn to overcome this aversion in order to aggress? Many models of learning emphasize outcome prediction errors-deviations from expected outcomes in the environment-but aggression may also be fueled by affective prediction errors (affective PEs)-deviations from how we expect to feel. Across five preregistered online experiments that hold outcome prediction errors constant (N = 4,607), participants choosing aggressive or nonaggressive actions aggressed more against disliked group members and often escalated or persisted in taking actions that felt better than expected (positive affective PE), especially when those actions were aggressive. Crucially, inducing incidental empathy toward the group of the target rendered affective PE signals sensitive to group identification-participants escalated aggression that felt better than expected relatively less toward liked versus disliked group members. That said, affective PEs did not always add explanatory power beyond levels of postoutcome affect alone; we discuss the importance and implications of these results. In summary, we reveal affective PE integration as a candidate algorithm facilitating exceptions to harm aversion in intergroup conflict. More broadly, we highlight for affective science and decision-making researchers the necessity of appropriately testing separable components of affective signals in predicting subsequent behavior. (PsycInfo Database Record (c) 2024 APA, all rights reserved).",
+    "date": "2024",
+    "venue": "Journal of Experimental Psychology General",
+    "url": "https://doi.org/10.1037/xge0001570",
+    "extra": {
+      "cited_by_count": 13,
+      "type": "article",
+      "authors": [
+        "Marius C. Vollberg",
+        "Mina Cikara"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W4392222490",
+    "title": "Temporal Persistence and Intercorrelation of Embeddings Learned by an End-to-End Deep Learning Eye Movement-driven Biometrics Pipeline",
+    "abstract": "What qualities make a feature useful for biometric performance? In prior research, pre-dating the advent of deep learning (DL) approaches to biometric analysis, a strong relationship between temporal persistence, as indexed by the intraclass correlation coefficient (ICC), and biometric performance (Equal Error Rate, EER) was noted. More generally, the claim was made that good biometric performance resulted from a relatively large set of weakly intercorrelated features with high ICC. The present study aimed to determine whether the same relationships are found in a state-of-the-art DL-based eye movement biometric system (``Eye-Know-You-Too''), as applied to two publicly available eye movement datasets. To this end, we manipulate various aspects of eye-tracking signal quality, which produces variation in biometric performance, and relate that performance to the temporal persistence and intercorrelation of the resulting embeddings. Data quality indices were related to EER with either linear or logarithmic fits, and the resulting model R^2 was noted. As a general matter, we found that temporal persistence was an important predictor of DL-based biometric performance, and also that DL-learned embeddings were generally weakly intercorrelated.",
+    "date": "2024",
+    "venue": "arXiv",
+    "url": "https://doi.org/10.48550/arxiv.2402.16399",
+    "extra": {
+      "cited_by_count": 11,
+      "type": "preprint",
+      "authors": [
+        "Mehedi Hasan Raju",
+        "Lee Friedman",
+        "Dillon James Lohr",
+        "Oleg V. Komogortsev"
+      ]
+    }
+  }
+]

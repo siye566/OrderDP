@@ -1,0 +1,122 @@
+[
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W4388505416",
+    "title": "Adaptive Federated Pruning in Hierarchical Wireless Networks",
+    "abstract": "Federated Learning (FL) is a promising privacy-preserving distributed learning framework where a server aggregates models updated by multiple devices without accessing their private datasets. Hierarchical FL (HFL), as a device-edge-cloud aggregation hierarchy, can enjoy both the cloud server’s access to more datasets and the edge servers’ efficient communications with devices. However, the learning latency increases with the HFL network scale due to the increasing number of edge servers and devices with limited local computation capability and communication bandwidth. To address this issue, in this paper, we introduce model pruning for HFL in wireless networks to reduce the neural network scale. We present the convergence analysis of an upper on the l2-norm of gradients for HFL with model pruning, analyze the computation and communication latency of the proposed model pruning scheme, and formulate an optimization problem to maximize the convergence rate under a given latency threshold by jointly optimizing the pruning ratio and wireless resource allocation. By decoupling the optimization problem and using Karush–Kuhn–Tucker (KKT) conditions, closed-form solutions of pruning ratio and wireless resource allocation are derived. Simulation results show that our proposed HFL with model pruning achieves similar learning accuracy compared with the HFL without model pruning and reduces about 50% communication cost.",
+    "date": "2023",
+    "venue": "IEEE Transactions on Wireless Communications",
+    "url": "https://doi.org/10.1109/twc.2023.3329450",
+    "extra": {
+      "cited_by_count": 35,
+      "type": "article",
+      "authors": [
+        "Xiaonan Liu",
+        "Shiqiang Wang",
+        "Yansha Deng",
+        "Arumugam Nallanathan"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W4393148491",
+    "title": "Revisiting Gradient Pruning: A Dual Realization for Defending against Gradient Attacks",
+    "abstract": "Collaborative learning (CL) is a distributed learning framework that aims to protect user privacy by allowing users to jointly train a model by sharing their gradient updates only. However, gradient inversion attacks (GIAs), which recover users' training data from shared gradients, impose severe privacy threats to CL. Existing defense methods adopt different techniques, e.g., differential privacy, cryptography, and perturbation defenses, to defend against the GIAs. Nevertheless, all current defense methods suffer from a poor trade-off between privacy, utility, and efficiency. To mitigate the weaknesses of existing solutions, we propose a novel defense method, Dual Gradient Pruning (DGP), based on gradient pruning, which can improve communication efficiency while preserving the utility and privacy of CL. Specifically, DGP slightly changes gradient pruning with a stronger privacy guarantee. And DGP can also significantly improve communication efficiency with a theoretical analysis of its convergence and generalization. Our extensive experiments show that DGP can effectively defend against the most powerful GIAs and reduce the communication cost without sacrificing the model's utility.",
+    "date": "2024",
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "url": "https://doi.org/10.1609/aaai.v38i6.28460",
+    "extra": {
+      "cited_by_count": 18,
+      "type": "conference-paper",
+      "authors": [
+        "Lulu Xue",
+        "Shengshan Hu",
+        "Ruizhi Zhao",
+        "Leo Yu Zhang",
+        "Shengqing Hu",
+        "Lichao Sun",
+        "Dezhong Yao"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7216501774",
+    "title": "Integrated gradients for structured pruning in BERT",
+    "abstract": "Transformer models have revolutionized the field of Natural Language Processing (NLP), particularly in tasks like text classification. These models rely heavily on attention mechanisms to focus on different parts of the input, enhancing contextual understanding. However, there has been a growing debate on whether attention mechanisms can be considered reliable explanations for model decisions, as highlighted in the \"Attention is not Explanation\" debate. This thesis investigates structured pruning of attention heads as a method to optimize Transformer models like BERT for classification tasks in the GLUE benchmark, reducing model complexity while preserving performance and interpretability. Motivated by the debate on the explanatory power of attention mechanisms, this research introduces a novel correlation-based metric that leverages the relationship between attention scores and attributions to identify the most important attention heads. The proposed method builds on the Lottery Ticket Hypothesis and tests the Iterative Structured Pruning algorithm, first introduced by Achlatis. This approach aims to assess whether attention heads that are pruned using this correlation-based metric can still maintain the model's performance and explanatory value. The method was applied to BERT, and extensive experiments were conducted on various GLUE benchmark classification tasks. The results demonstrate that the performance is comparable to the work of Achlatis, with the proposed approach achieving competitive results in terms of both accuracy and model efficiency. The contributions of this research lie in the Structured Pruning field as well as in the ongoing debate about whether attention can serve as an explanation. By developing and evaluating this method, we contribute to model optimization and offer new insights into how attention mechanisms can be understood and utilized in NLP tasks.",
+    "date": "2025",
+    "venue": "DSpace - NTUA (National Technical University of Athens)",
+    "url": "https://doi.org/10.26240/heal.ntua.28893",
+    "extra": {
+      "cited_by_count": 0,
+      "type": "article",
+      "authors": [
+        "Μπεκρής Δημήτριος"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W4412945052",
+    "title": "Disentangling the Roles of Representation and Selection in Data Pruning",
+    "abstract": "Data pruning—selecting small but impactful subsets—offers a promising way to efficiently scale NLP model training. However, existing methods often involve many different design choices, which have not been systematically studied. This limits future developments. In this work, we decompose data pruning into two key components: data representation and selection algorithm, and systematically analyze their influence on selected instances. Our theoretical and empirical results highlight the crucial role of representations: better representations, e.g., training gradients, generally lead to better selected instances, regardless of the chosen selection algorithm. Furthermore, different selection algorithms excel in different settings, and none consistently outperform the others. Moreover, the selection algorithms do not always align with their intended objectives: for example, algorithms designed for the same objective can select drastically different instances, highlighting the need for careful evaluation.",
+    "date": "2025",
+    "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+    "url": "https://doi.org/10.18653/v1/2025.acl-long.821",
+    "extra": {
+      "cited_by_count": 5,
+      "type": "conference-paper",
+      "authors": [
+        "Yupei Du",
+        "Yingjin Song",
+        "Hugh Mee Wong",
+        "Daniil Ignatev",
+        "Albert Gatt",
+        "Dong Nguyen"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W4415798744",
+    "title": "Beyond Efficiency: Molecular Data Pruning for Enhanced Generalization",
+    "abstract": "With the emergence of various molecular tasks and massive datasets, how to perform efficient training has become an urgent yet under-explored issue in the area. Data pruning (DP), as an oft-stated approach to saving training burdens, filters out less influential samples to form a coreset for training. However, the increasing reliance on pretrained models for molecular tasks renders traditional in-domain DP methods incompatible. Therefore, we propose a Molecular data Pruning framework for enhanced Generalization (MolPeg), which focuses on the source-free data pruning scenario, where data pruning is applied with pretrained models. By maintaining two models with different updating paces during training, we introduce a novel scoring function to measure the informativeness of samples based on the loss discrepancy. As a plug-and-play framework, MolPeg realizes the perception of both source and target domain and consistently outperforms existing DP methods across four downstream tasks. Remarkably, it can surpass the performance obtained from full-dataset training, even when pruning up to 60-70% of the data on HIV and PCBA dataset. Our work suggests that the discovery of effective data-pruning metrics could provide a viable path to both enhanced efficiency and superior generalization in transfer learning.",
+    "date": "2024",
+    "venue": "neural information processing systems",
+    "url": "https://doi.org/10.52202/079017-0573",
+    "extra": {
+      "cited_by_count": 17,
+      "type": "conference-paper",
+      "authors": [
+        "Dingshuo Chen",
+        "Zhixun Li",
+        "Yuyan Ni",
+        "Guibin Zhang",
+        "Ding Wang",
+        "Qiang Liu",
+        "Shu Wu",
+        "Jeffrey Xu Yu"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W4406389051",
+    "title": "SymbolNet: neural symbolic regression with adaptive dynamic pruning for compression",
+    "abstract": "Compact symbolic expressions have been shown to be more efficient than neural network (NN) models in terms of resource consumption and inference speed when implemented on custom hardware such as field-programmable gate arrays (FPGAs), while maintaining comparable accuracy (Tsoi et al 2024 EPJ Web Conf. 295 09036). These capabilities are highly valuable in environments with stringent computational resource constraints, such as high-energy physics experiments at the CERN Large Hadron Collider. However, finding compact expressions for high-dimensional datasets remains challenging due to the inherent limitations of genetic programming (GP), the search algorithm of most symbolic regression (SR) methods. Contrary to GP, the NN approach to SR offers scalability to high-dimensional inputs and leverages gradient methods for faster equation searching. Common ways of constraining expression complexity often involve multistage pruning with fine-tuning, which can result in significant performance loss. In this work, we propose S y m b o l N e t, a NN approach to SR specifically designed as a model compression technique, aimed at enabling low-latency inference for high-dimensional inputs on custom hardware such as FPGAs. This framework allows dynamic pruning of model weights, input features, and mathematical operators in a single training process, where both training loss and expression complexity are optimized simultaneously. We introduce a sparsity regularization term for each pruning type, which can adaptively adjust its strength, leading to convergence at a target sparsity ratio. Unlike most existing SR methods that struggle with datasets containing more than O (10) inputs, we demonstrate the effectiveness of our model on the LHC jet tagging task (16 inputs), MNIST (784 inputs), and SVHN (3072 inputs).",
+    "date": "2025",
+    "venue": "Machine Learning Science and Technology",
+    "url": "https://doi.org/10.1088/2632-2153/adaad8",
+    "extra": {
+      "cited_by_count": 23,
+      "type": "article",
+      "authors": [
+        "Ho Fung Tsoi",
+        "Vladimir Lončar",
+        "S. Dasu",
+        "Philip Coleman Harris"
+      ]
+    }
+  }
+]

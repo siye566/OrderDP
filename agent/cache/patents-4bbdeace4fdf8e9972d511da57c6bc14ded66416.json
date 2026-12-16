@@ -1,0 +1,152 @@
+[
+  {
+    "source": "patent",
+    "id": "CN112418014A",
+    "title": "Modulation signal identification method based on wavelet transformation and …",
+    "abstract": "The invention discloses a modulation signal identification method based on wavelet transformation and a convolution long-short term memory neural network, which comprises the steps of firstly, acquiring wireless continuous time signals in advance through a wireless communication system to form a &hellip;",
+    "date": "2020-11-09",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/CN112418014A/en",
+    "extra": {
+      "assignee": "南京信息工程大学滨江学院",
+      "inventor": "郭业才",
+      "grant_date": "",
+      "publication_date": "2021-02-26"
+    }
+  },
+  {
+    "source": "patent",
+    "id": "JP2023522793A",
+    "title": "Heterogeneous Regularization in Artificial Neural Networks with Adaptive …",
+    "abstract": "TECHNICAL FIELD The present invention relates generally to artificial neural network systems and methods for designing neural networks, and more particularly to non-uniform neural networks applied to neural networks to achieve flexible regularization and adaptive dimensionality reduction.",
+    "date": "2020-05-05",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/JP2023522793A/en",
+    "extra": {
+      "assignee": "三菱電機株式会社",
+      "inventor": "ワン，イェ",
+      "grant_date": "",
+      "publication_date": "2023-05-31"
+    }
+  },
+  {
+    "source": "patent",
+    "id": "CN119577615B",
+    "title": "Mineral resource identification model training method based on unmanned aerial …",
+    "abstract": "The invention relates to the field of artificial intelligence, in particular to a mineral resource identification model training method based on unmanned aerial vehicle acquisition data. The training method comprises the steps of collecting real geological data, training a data generation model, &hellip;",
+    "date": "2024-11-18",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/CN119577615B/en",
+    "extra": {
+      "assignee": "广州百枝科技信息有限公司",
+      "inventor": "樊少丽",
+      "grant_date": "2025-07-15",
+      "publication_date": "2025-07-15"
+    }
+  },
+  {
+    "source": "patent",
+    "id": "CN114037844B",
+    "title": "Global rank-aware neural network model compression method based on filter …",
+    "abstract": "The present invention discloses a global rank-aware neural network model compression method based on filter feature graph, which solves the problems of high labor cost, low pruning efficiency and poor stability of filter pruning model compression method, and the implementation includes: obtaining &hellip;",
+    "date": "2021-11-18",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/CN114037844B/en",
+    "extra": {
+      "assignee": "西安电子科技大学",
+      "inventor": "谢卫莹",
+      "grant_date": "2024-09-06",
+      "publication_date": "2024-09-06"
+    }
+  },
+  {
+    "source": "patent",
+    "id": "CN108171319A",
+    "title": "The construction method of the adaptive depth convolution model of network …",
+    "abstract": "The construction method of the network connection self-adaptive deep convolution model provided by the present invention comprises the following steps: Step 1: Orthogonalize the weight vector in the convolutional neural network; Deletion of connections between layers; Step 3: Build an activation &hellip;",
+    "date": "2017-12-05",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/CN108171319A/en",
+    "extra": {
+      "assignee": "南京信息工程大学",
+      "inventor": "田青",
+      "grant_date": "",
+      "publication_date": "2018-06-15"
+    }
+  },
+  {
+    "source": "patent",
+    "id": "CN120471645A",
+    "title": "A method for analyzing customer needs based on AI artificial intelligence CRM …",
+    "abstract": "Data customer demand analysis method based on AI artificial intelligent CRM system Technical Field The invention relates to the technical field of customer relationship management, in particular to a method for analyzing data customer requirements based on an AI artificial intelligence CRM system.",
+    "date": "2025-05-07",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/CN120471645A/en",
+    "extra": {
+      "assignee": "微企之家科技有限公司",
+      "inventor": "王海宁",
+      "grant_date": "",
+      "publication_date": "2025-08-12"
+    }
+  },
+  {
+    "source": "patent",
+    "id": "JP7672588B2",
+    "title": "Systems and methods for automated transfer learning using domain …",
+    "abstract": "1. A system for automated construction of artificial neural network architectures, comprising: The system further comprises a set of interfaces and data links configured to transmit and receive signals, the signals including a data set of training data, validation data, and test data, the signals &hellip;",
+    "date": "2021-11-25",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/JP7672588B2/en",
+    "extra": {
+      "assignee": "三菱電機株式会社",
+      "inventor": "俊昭 秋濃",
+      "grant_date": "2025-05-07",
+      "publication_date": "2025-05-07"
+    }
+  },
+  {
+    "source": "patent",
+    "id": "US12743602B2",
+    "title": "Automated variational inference using stochastic models with irregular beliefs",
+    "abstract": "A system and method for automated construction of a stochastic deep neural network (DNN) architecture is provided. The framework of invention automatically searches for most relevant stochastic modes underlaying datasets for variational Bayesian inference. The invention provides a way to use &hellip;",
+    "date": "2022-06-24",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/US12743602B2/en",
+    "extra": {
+      "assignee": "Mitsubishi Electric Research Laboratories, Inc.",
+      "inventor": "Toshiaki Koike Akino",
+      "grant_date": "2026-09-22",
+      "publication_date": "2026-09-22"
+    }
+  },
+  {
+    "source": "patent",
+    "id": "CN120317294A",
+    "title": "Efficient neural network model compression system and method based on …",
+    "abstract": "The invention belongs to the technical field of artificial intelligence, and discloses a high-efficiency neural network model compression system and method based on differential release quantization; the method comprises the steps of 1, collecting a data set, dividing the data set into a training &hellip;",
+    "date": "2025-03-31",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/CN120317294A/en",
+    "extra": {
+      "assignee": "上海凌泽信息科技有限公司",
+      "inventor": "石兴",
+      "grant_date": "",
+      "publication_date": "2025-07-15"
+    }
+  },
+  {
+    "source": "patent",
+    "id": "CN116451586A",
+    "title": "Self-adaptive DNN compression method based on balance weight sparsity and Group …",
+    "abstract": "The invention discloses a self-adaptive DNN compression method based on balanced weight sparsity and GroupLasso regularization, and belongs to the field of model compression. According to the method, the adaptive model pruning of DNN is completed according to the model reasoning speed requirement &hellip;",
+    "date": "2023-04-25",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/CN116451586A/en",
+    "extra": {
+      "assignee": "南京航空航天大学",
+      "inventor": "张彤",
+      "grant_date": "",
+      "publication_date": "2023-07-18"
+    }
+  }
+]

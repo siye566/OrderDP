@@ -1,0 +1,14 @@
+True False
+[info] method=orderdp dataset=cifar10 params=94986 train=2000 test=500 epochs=10 batch=128
+[epoch 0] seen=600 acc=0.1700 worst=0.0000 loss=2.2152 grad_norm=1.006 time=0.8s
+[epoch 1] seen=600 acc=0.2440 worst=0.0000 loss=2.0628 grad_norm=0.932 time=0.8s
+[epoch 2] seen=600 acc=0.2700 worst=0.0000 loss=2.0286 grad_norm=0.874 time=0.8s
+[epoch 3] seen=600 acc=0.2600 worst=0.0000 loss=2.0619 grad_norm=1.017 time=0.8s
+[epoch 4] seen=600 acc=0.2300 worst=0.0000 loss=2.0213 grad_norm=1.176 time=0.8s
+[epoch 5] seen=600 acc=0.2660 worst=0.0000 loss=1.9920 grad_norm=0.986 time=0.8s
+[epoch 6] seen=600 acc=0.2360 worst=0.0000 loss=2.0109 grad_norm=1.102 time=0.8s
+[epoch 7] seen=600 acc=0.2840 worst=0.0000 loss=1.9314 grad_norm=1.247 time=0.8s
+[epoch 8] seen=600 acc=0.3080 worst=0.0000 loss=1.9958 grad_norm=1.163 time=0.8s
+[epoch 9] seen=600 acc=0.3520 worst=0.0200 loss=1.9581 grad_norm=1.224 time=0.9s
+saved: results/pytorch/cifar10_orderdp_s0.json
+FINAL method=orderdp dataset=cifar10 acc=0.3520 worst=0.0200 elapsed=12.2s

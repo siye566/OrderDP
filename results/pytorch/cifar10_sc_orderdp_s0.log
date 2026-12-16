@@ -1,0 +1,13 @@
+[info] method=sc_orderdp dataset=cifar10 params=94986 train=2000 test=500 epochs=10 batch=128
+[epoch 0] seen=600 acc=0.1540 worst=0.0000 loss=2.2565 grad_norm=1.048 time=0.8s prune=0.70
+[epoch 1] seen=600 acc=0.2740 worst=0.0000 loss=2.0367 grad_norm=0.839 time=0.8s prune=0.70
+[epoch 2] seen=578 acc=0.2900 worst=0.0000 loss=2.0385 grad_norm=0.929 time=0.9s prune=0.71
+[epoch 3] seen=556 acc=0.2500 worst=0.0000 loss=2.0654 grad_norm=1.055 time=0.9s prune=0.72
+[epoch 4] seen=535 acc=0.2260 worst=0.0000 loss=2.0249 grad_norm=1.073 time=0.9s prune=0.73
+[epoch 5] seen=515 acc=0.1180 worst=0.0000 loss=2.0194 grad_norm=2.700 time=0.9s prune=0.74
+[epoch 6] seen=555 acc=0.1440 worst=0.0000 loss=2.2800 grad_norm=2.254 time=0.9s prune=0.72
+[epoch 7] seen=534 acc=0.2220 worst=0.0000 loss=2.0752 grad_norm=1.118 time=0.9s prune=0.73
+[epoch 8] seen=574 acc=0.2460 worst=0.0000 loss=2.0848 grad_norm=1.020 time=1.0s prune=0.71
+[epoch 9] seen=553 acc=0.2420 worst=0.0000 loss=2.0424 grad_norm=1.089 time=0.9s prune=0.72
+saved: results/pytorch/cifar10_sc_orderdp_s0.json
+FINAL method=sc_orderdp dataset=cifar10 acc=0.2420 worst=0.0000 elapsed=12.9s

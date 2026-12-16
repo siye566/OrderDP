@@ -1,0 +1,112 @@
+[
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7160825214",
+    "title": "Rank-Variance Scores for Importance Sampling and Data Pruning under Label Contamination",
+    "abstract": "Variance-optimal importance sampling and magnitude-based pruning prioritize high-loss or large-gradient examples, which under label contamination are often the corrupted ones. Under Huber's $\\varepsilon$-contamination model, we characterize this failure exactly: a score sampler's share of visits to corrupted examples is set by their mean score relative to the dataset mean, and a pruned subset's contamination is tightly bounded by the score's corruption-detection AUROC; at every loss-based score we measure, pruning is provably no cleaner than random selection. A useful score must therefore be non-monotone in the loss. We build such a score from the loss ranks of $K$ independently trained proxies: a mislabelled example ranks consistently hardest, a near-boundary example unstably. Its total rank variance (TRV) splits into a between-proxy part, Disagreement-Regularized Importance Sampling (DR-IS), and a within-proxy part; the split predicts that DR-IS is the better sampler and TRV the better pruning rule, both checkable without labels before training. Experiments on CIFAR-10/100 under label noise confirm both roles: the rules substantially outperform random selection where magnitude-based rules collapse, at a proxy cost of 2-4% of training.",
+    "date": "2026",
+    "venue": "arXiv",
+    "url": "https://doi.org/10.48550/arxiv.2605.07551",
+    "extra": {
+      "cited_by_count": 0,
+      "type": "preprint",
+      "authors": [
+        "Csongor Horváth",
+        "Ida‐Maria Sintorn",
+        "Prashant Singh"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7148183230",
+    "title": "Functionally-Identical Pruning of Tree Ensembles",
+    "abstract": "",
+    "date": "2024",
+    "venue": "PolyPublie (École Polytechnique de Montréal)",
+    "url": "https://openalex.org/W7148183230",
+    "extra": {
+      "cited_by_count": 0,
+      "type": "conference-paper",
+      "authors": [
+        "Alexandre Forel",
+        "Youssouf Emine",
+        "Idriss Malek",
+        "Thibaut Vidal"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7134273872",
+    "title": "Bias In, Bias Out? Finding Unbiased Subnetworks in Vanilla Models",
+    "abstract": "The issue of algorithmic biases in deep learning has led to the development of various debiasing techniques, many of which perform complex training procedures or dataset manipulation. However, an intriguing question arises: is it possible to extract fair and bias-agnostic subnetworks from standard vanilla-trained models without relying on additional data, such as unbiased training set? In this work, we introduce Bias-Invariant Subnetwork Extraction (BISE), a learning strategy that identifies and isolates \"bias-free\" subnetworks that already exist within conventionally trained models, without retraining or finetuning the original parameters. Our approach demonstrates that such subnetworks can be extracted via pruning and can operate without modification, effectively relying less on biased features and maintaining robust performance. Our findings contribute towards efficient bias mitigation through structural adaptation of pre-trained neural networks via parameter removal, as opposed to costly strategies that are either data-centric or involve (re)training all model parameters. Extensive experiments on common benchmarks show the advantages of our approach in terms of the performance and computational efficiency of the resulting debiased model.",
+    "date": "2026",
+    "venue": "arXiv",
+    "url": "https://doi.org/10.48550/arxiv.2603.05582",
+    "extra": {
+      "cited_by_count": 0,
+      "type": "preprint",
+      "authors": [
+        "Ivan Luiz De Moura Matos",
+        "Abdel Djalil Sad Saoud",
+        "Ekaterina Iakovleva",
+        "Vito Paolo Pastore",
+        "Enzo Tartaglione"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7171751258",
+    "title": "Model selection procedure in multilevel cross-classified latent class models",
+    "abstract": "The availability of proper selection criteria is of fundamental importance in the definition of latent class analysis models. When the data structure is multilevel the selection procedure must be applied to each level of the model. In the case of the multilevel cross-classified extension, we propose to apply a three step procedure that takes into account the mutually dependence between the two levels of the structure in the selection. The performances of the method are investigated through simulation studies in which different information criteria are considered. The definition of these criteria are based on approximations of the log-likelihood, which is intractable in such a cross-classified structure.",
+    "date": "2024",
+    "venue": "UNICA IRIS Institutional Research Information System (University of Cagliari)",
+    "url": "https://openalex.org/W7171751258",
+    "extra": {
+      "cited_by_count": 2,
+      "type": "conference-paper",
+      "authors": [
+        "Nicola Piras",
+        "Silvia Columbu",
+        "Jeroen Kornelis Vermunt"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7170085577",
+    "title": "Algebraic Signatures for Structural Learning in Probability Tensors",
+    "abstract": "Algebraic statistics characterizes statistical models through polynomial constraints, but it has mainly been used for analytically specified model classes. This paper studies the inverse problem: identifying probabilistic structure from vanishing binomials observed in empirical probability tensors. We treat the vanishing binomials of a toric model as its algebraic signature, and turn the ideal-variety correspondence of algebraic statistics into an operational procedure for structural learning that identifies a model by signature matching without parameter estimation. By restricting attention to a computationally tractable class of configuration matrices, which we call {\\it the Kronecker-stack class}, we make these signatures explicitly enumerable. Within this class we define minimum invariant constraint (MIC) as the atomic unit characterizing each signature and generalizing the notion of independence. We tested this approach employing MICs on synthetic data as well as on corpus-scale real language data. The results suggested the utility of the method, revealing that the identified rank-one structures correspond to interpretable sets of words. These results open up a new avenue for applying algebraic statistics to computational linguistics.",
+    "date": "2026",
+    "venue": "arXiv",
+    "url": "https://doi.org/10.48550/arxiv.2607.18817",
+    "extra": {
+      "cited_by_count": 0,
+      "type": "preprint",
+      "authors": [
+        "Akihiro Maeda",
+        "Shohei Hidaka",
+        "Satoshi Aoki"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7124153120",
+    "title": "Perspective Chapter: Cross-Level Unbiased Prior Knowledge-Guided Deep Representation Learning",
+    "abstract": "The great success of deep representation learning largely depends on the large amount of data available for model training. However, labeling data that satisfies the assumption of independent and identical distribution brings unaffordable workloads, resulting in the connectionism-based data-driven learning paradigm encountering a development bottleneck. The essential reason is that the traditional deep representation learning paradigm aims to enable the model to perform supervised training on a specific data domain, so the model can only obtain the domain-biased discriminative information, and the insufficient supervised data directly incurs the model not to obtain sufficient discriminative information. To remedy such a deficiency, researchers focus on introducing unbiased prior knowledge to guide the training of deep representation learning models, to improve the model’s unbiased discriminative representation ability, thereby enhancing the performance of deep learning models on discriminative tasks.",
+    "date": "2026",
+    "venue": "IntechOpen eBooks",
+    "url": "https://doi.org/10.5772/intechopen.1013557",
+    "extra": {
+      "cited_by_count": 0,
+      "type": "book-chapter",
+      "authors": [
+        "Jiangmeng Li",
+        "Fei Song"
+      ]
+    }
+  }
+]

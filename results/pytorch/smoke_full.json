@@ -1,0 +1,83 @@
+{
+  "method": "full",
+  "dataset": "imbalanced",
+  "args": {
+    "dataset": "imbalanced",
+    "data_dir": "C:\\Users\\43874\\.zcode\\workspace\\draft-1dc41641-0b1a-4ed6-89f9-1e20fe202688\\course-work\\OrderDP-fork\\..\\data",
+    "method": "full",
+    "train_size": 1000,
+    "test_size": 1000,
+    "epochs": 3,
+    "batch_size": 64,
+    "lr": 0.05,
+    "random_len_ratio": 0.5,
+    "top_q_ratio": 0.6,
+    "delta": 0.875,
+    "seed": 0,
+    "stale_window": 3,
+    "staleness_beta": 0.5,
+    "adaptive": false,
+    "no_class": false,
+    "no_staleness": false,
+    "out": "results/pytorch/smoke_full.json"
+  },
+  "params": 21381,
+  "elapsed_sec": 1.8796250820159912,
+  "total_samples_processed": 2391,
+  "history": [
+    {
+      "epoch": 0,
+      "train_seen": 797,
+      "train_loss": 1.195586942444781,
+      "grad_norm": 0.8176302351713077,
+      "test_acc": 0.8,
+      "worst_class_acc": 0.0,
+      "per_class_acc": {
+        "0": 0.9908256880733946,
+        "1": 0.9811320754716981,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "refreshed_stale_samples": 0,
+      "time_sec": 0.09398555755615234
+    },
+    {
+      "epoch": 1,
+      "train_seen": 797,
+      "train_loss": 0.562235723026424,
+      "grad_norm": 0.631304305354356,
+      "test_acc": 0.94,
+      "worst_class_acc": 0.0,
+      "per_class_acc": {
+        "0": 0.9908256880733946,
+        "1": 0.9622641509433962,
+        "2": 0.9666666666666667,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "refreshed_stale_samples": 0,
+      "time_sec": 0.03599977493286133
+    },
+    {
+      "epoch": 2,
+      "train_seen": 797,
+      "train_loss": 0.3436010086925296,
+      "grad_norm": 0.4594108339090336,
+      "test_acc": 0.95,
+      "worst_class_acc": 0.0,
+      "per_class_acc": {
+        "0": 0.981651376146789,
+        "1": 1.0,
+        "2": 0.9666666666666667,
+        "3": 0.2,
+        "4": 0.0
+      },
+      "refreshed_stale_samples": 0,
+      "time_sec": 0.03399968147277832
+    }
+  ],
+  "final_test_acc": 0.95,
+  "final_worst_class_acc": 0.0,
+  "best_worst_class_acc": 0.0
+}

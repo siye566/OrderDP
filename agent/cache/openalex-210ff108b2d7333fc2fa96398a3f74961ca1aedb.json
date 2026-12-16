@@ -1,0 +1,126 @@
+[
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7242095659",
+    "title": "CoRe: Cooperative Refresh Games for Contact-Rich Visual Manipulation",
+    "abstract": "Reliable visual manipulation requires observations that remain consistent as the robot and scene change. Under tight computation budgets, independent refreshes can mix fresh and stale geometry, while refreshing all observations is costly. We present CoRe, which learns the control value of executable joint refresh interventions over a persistent cache, including their immediate effects and future reuse. Matched four-branch supervision identifies packet interactions; a cache-aware reference critic completes short rollouts from the resulting cache. A lightweight router selects packets before expensive encoding, and selected features commit together with capture times preserved. Under uniform advantage-error bounds, reference-relative selection guarantees expected discounted cost no greater than that of the reference. Across three visual-reaching settings and three contact-manipulation tasks, CoRe achieves 93.333% and 90.833% success, respectively, and leads all six success, return, and cost metrics across both groups. Its continuation configuration reduces gain-prediction MAE by 14.13% relative to direct long continuation. Matched-input measurements show 30.51% lower median latency, 29.77% lower p95 latency, and 40.13% less serialized payload than encoding all packets before selection. Temporal ablations show lower control costs when preserving capture times, joint commits, and deadline gating.",
+    "date": "2026",
+    "venue": "arXiv",
+    "url": "https://doi.org/10.48550/arxiv.2612.01459",
+    "extra": {
+      "cited_by_count": 0,
+      "type": "preprint",
+      "authors": [
+        "Mingyu Ma",
+        "Zejian Kang",
+        "Xiangru Huang",
+        "Wenzhong Li"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7169547002",
+    "title": "PReM: Learning What to Preserve and When to Refresh for Context Compression",
+    "abstract": "Efficient long-context inference is not only about reducing memory cost, but also about keeping useful contextual evidence accessible as generation proceeds. However, existing compression-oriented approaches, such as key-value (KV) cache compression and context compression, often either make an early decision about which contextual information to keep or rely on an external compressor. Such designs make it difficult to adapt the compressed context to the evidence needed by later reasoning steps. This paper introduces PReM (Preserve and Refresh Memory), a context-compression framework that maintains the long context as the model's internal layer-wise KV memory and learns what to preserve and when to refresh it. Specifically, PReM uses a dedicated memory layer to make memory-selection decisions, and a special memory token to trigger refreshes during generation. To train this behavior, PReM introduces Phase-Separated Refresh Training, aligning memory selection with memory-conditioned generation while preserving continuity across refreshes. Experiments with 32K-token contexts show that PReM outperforms strong baselines under both 16x and 32x compression, while maintaining a favorable balance between answer quality and inference efficiency.",
+    "date": "2026",
+    "venue": "arXiv",
+    "url": "https://doi.org/10.48550/arxiv.2607.14327",
+    "extra": {
+      "cited_by_count": 1,
+      "type": "preprint",
+      "authors": [
+        "Bohan Yu",
+        "Lei Shen",
+        "Chenxi Zhou",
+        "Chen Han",
+        "Junlin Liu",
+        "Wenbo Su",
+        "Yu Chin Cheng",
+        "Bo Zheng"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7225183037",
+    "title": "Step-dLLM: Adaptive Step-aware Sparse Attention for Efficient Diffusion LLM Inference",
+    "abstract": "Diffusion large language models (dLLMs) generate tokens in parallel via iterative denoising, but their bidirectional attention prevents the KV caching used by autoregressive models and recomputes the full attention map at every step, incurring quadratic per-step cost. Existing sparse attention methods for dLLMs construct a sparse mask after an initial full-attention warm-up and reuse it for the remaining steps, while allocating the sparsity budget uniformly across heads. We argue both choices ignore key structural properties of attention in dLLMs: empirically, attention patterns are only locally consistent across steps and shift abruptly at certain transitions, and different heads concentrate their attention mass to very different extents. To this end, we design Step-dLLM, which periodically refreshes a block-sparse mask at anchor steps along the denoising trajectory and reuses it within each locally consistent interval, while employing a head-adaptive global budget that more aggressively compresses heads with concentrated attention. Backed by a fused IO-aware Triton kernel for block-sparse attention, Step-dLLM applies to pre-trained LLaDA-1.5 and Dream-7B-Instruct without retraining, achieving a 2.78x end-to-end speedup over dense FlashAttention on LLaDA-1.5 at 8K context with 256 denoising steps and 90% sparsity, while improving the accuracy-latency trade-off over prior sparse-attention methods.",
+    "date": "2026",
+    "venue": "arXiv",
+    "url": "https://doi.org/10.48550/arxiv.2611.01320",
+    "extra": {
+      "cited_by_count": 0,
+      "type": "preprint",
+      "authors": [
+        "Zhichen Zeng",
+        "Xichong Zhang",
+        "Junpan Wu",
+        "Yifei Zuo",
+        "Chi-Chih Chang",
+        "Jiayi Wang",
+        "Maohua Nie",
+        "Ji Liu"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7233871957",
+    "title": "RACE: Ranking-Uncertainty Aware Capacity-Adaptive Customization for Efficient Sequential Recommendation",
+    "abstract": "Efficient sequential recommendation has emerged as a promising paradigm for providing real-time personalized service. To deploy models under resource-constrained environment, model compression becomes a necessity, yet existing methods typically apply uniform compression ratios, overlooking the heterogeneity in user intent complexity. This \"one-size-fits-all\" approach leads to a fundamental Capacity-Complexity Mismatch, where computational resources are either wasted on simple instances or insufficient for complex ones. To address this, we propose RACE (Ranking-uncertainty Aware Capacity-Adaptive Customization for Efficient Sequential Recommendation), a framework that dynamically adapts both model structures and input sequences with uncertainty-aware compression ratios. To ensure capacity-adaptive inference, RACE captures the model's intrinsic uncertainty of its predictions and transforms it into a proactive resource allocator. Specifically, we derive a list-wise ranking-uncertainty metric from the distributional stability of top-$K$ predictions, which serves as a measurable proxy for instance complexity. A lightweight predictor is then trained via self-supervision to anticipate this uncertainty from early-layer features. Guided by this signal, RACE performs instance-specific slimming in two dimensions: a hypernetwork-style channel sensitivity extractor identifies parameter redundancy, while importance-aware progressive sequence filtering mitigates data redundancy. Extensive experiments on four popular datasets demonstrate that RACE outperforms state-of-the-art baselines on accuracy, efficiency, and adaptability.",
+    "date": "2026",
+    "venue": "arXiv",
+    "url": "https://doi.org/10.48550/arxiv.2611.18244",
+    "extra": {
+      "cited_by_count": 1,
+      "type": "preprint",
+      "authors": [
+        "Tianqi Liu",
+        "Kaipu Sun",
+        "Kairui Fu",
+        "Wenkai Wang",
+        "Sihao Liu",
+        "Hui Zang",
+        "Ran Chen",
+        "Tao Wang"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7241624451",
+    "title": "FloatGate: Contact-Risk-Aware Visual Updates for Free-Floating Capture in Simulated Spacecraft Cabins",
+    "abstract": "A free-floating target can translate and tumble while a robot computes a grasp action. Updating more visual information can therefore improve perception while making the action less timely. We study this trade-off in simulated spacecraft cabins and introduce FloatGate, a contact-error-based visual budget selector. Offline candidate branches advance dynamics during budget-dependent computation and evaluate one committed action block. A lightweight head conditions on target, cache, and execution state to select one admissible budget before policy inference. The method reuses sparse encoding and caching; its contribution is the allocation objective. Across eight policy seeds and 10,240 paired episodes per method, FloatGate reaches 84.9% retention versus 76.1% for full event-assisted updates, while mean request time falls from 67.0 to 47.5 ms. A crossed supervision-clock study narrows the gain over execution-aligned action supervision to 0.89 points (95% interval -0.86 to 2.64). A separate matched-state audit examines action replacement, pre-consumption acquisition, and agreement with a local budget oracle. The point advantage over aligned action supervision and its interaction with the label clock remain statistically unresolved. These results concern fixed-base near-field capture with supplied CAD, not hardware or on-orbit capability.",
+    "date": "2026",
+    "venue": "arXiv",
+    "url": "https://doi.org/10.48550/arxiv.2611.35521",
+    "extra": {
+      "cited_by_count": 0,
+      "type": "preprint",
+      "authors": [
+        "Jia Deng",
+        "Zizhe Wang"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7166874247",
+    "title": "DELTA: Dynamic Layer-Aware Token Attention for Efficient Long-Context Reasoning",
+    "abstract": "Large reasoning models (LRMs) achieve state-of-the-art performance on challenging benchmarks by generating long chains of intermediate steps, but their inference cost is dominated by decoding, where each new token must attend to the entire growing sequence. One approach to reduce this latency is to evict entries from the key-value (KV) cache, thereby reducing the active context used in attention computation. However, such sparse attention methods suffer from severe accuracy degradation on reasoning tasks due to cumulative selection errors and the evolving importance of tokens over long derivations. We present DELTA, a training-free sparse attention mechanism that improves computational efficiency without sacrificing model accuracy. DELTA partitions transformer layers into three groups: initial layers that use full attention, a small set of Δ-layers that identify salient tokens via aggregated head-level attention scores, and subsequent sparse-attention layers that attend only to the selected subset. This design preserves the full KV cache in GPU memory for accuracy, while avoiding expensive full-attention computation over many layers. On reasoning benchmarks such as AIME and GPQA-Diamond, DELTA matches or surpasses full attention in accuracy, while reducing the number of attended tokens by up to 4.25× and delivering 1.54× end-to-end speedup. Our results show that selective reuse of intermediate attention maps offers a robust path toward efficient long-context reasoning. The code is available at https://github.com/hoenza/DELTA.",
+    "date": "2026",
+    "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+    "url": "https://doi.org/10.18653/v1/2026.findings-acl.558",
+    "extra": {
+      "cited_by_count": 6,
+      "type": "conference-paper",
+      "authors": [
+        "Hossein Entezari Zarch",
+        "Lei Gao",
+        "Chaoyi Jiang",
+        "Murali Annavaram"
+      ]
+    }
+  }
+]

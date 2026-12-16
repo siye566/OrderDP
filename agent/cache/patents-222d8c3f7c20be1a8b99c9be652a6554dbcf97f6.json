@@ -1,0 +1,152 @@
+[
+  {
+    "source": "patent",
+    "id": "CN110766138A",
+    "title": "Construction method and system of adaptive neural network model based on brain …",
+    "abstract": "The invention relates to a method and system for constructing an adaptive neural network model based on a brain development mechanism. The construction method includes: initializing a fully connected three-layer artificial neural network; and connection weights, prune neurons to obtain a pruned &hellip;",
+    "date": "2019-10-21",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/CN110766138A/en",
+    "extra": {
+      "assignee": "中国科学院自动化研究所",
+      "inventor": "赵菲菲",
+      "grant_date": "",
+      "publication_date": "2020-02-07"
+    }
+  },
+  {
+    "source": "patent",
+    "id": "CN116245162A",
+    "title": "Neural Network Pruning Method and System Based on Improved Adaptive Genetic …",
+    "abstract": "Neural Network Pruning Method and System Based on Improved Adaptive Genetic Algorithm technical field The invention belongs to the technical field of neural networks, and in particular relates to a neural network pruning method and system based on an improved self-adaptive genetic algorithm.",
+    "date": "2022-11-25",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/CN116245162A/en",
+    "extra": {
+      "assignee": "杭州电子科技大学",
+      "inventor": "袁沁",
+      "grant_date": "",
+      "publication_date": "2023-06-09"
+    }
+  },
+  {
+    "source": "patent",
+    "id": "US20210241112A1",
+    "title": "Neural network update method, classification method and electronic device",
+    "abstract": "A neural network update method, a classification method and an electronic device thereof are provided. The neural network update method includes obtaining input data of the neural network; identifying an active neuron and an inactive neuron from among at least one neuron included in the neural &hellip;",
+    "date": "2020-02-05",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/US20210241112A1/en",
+    "extra": {
+      "assignee": "Samsung Electronics Co., Ltd.",
+      "inventor": "Bin Dai",
+      "grant_date": "",
+      "publication_date": "2021-08-05"
+    }
+  },
+  {
+    "source": "patent",
+    "id": "CN106779084A",
+    "title": "Machine learning system and method",
+    "abstract": "This patent application discloses machine learning system, including the client and the cloud server that passes through network connection with client that rehabilitation data are treated for gathering；The client includes being provided with the first processor of improved intelligent algorithm； &hellip;",
+    "date": "2016-09-30",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/CN106779084A/en",
+    "extra": {
+      "assignee": "广州英康唯尔互联网服务有限公司",
+      "inventor": "李欣潼",
+      "grant_date": "",
+      "publication_date": "2017-05-31"
+    }
+  },
+  {
+    "source": "patent",
+    "id": "CN115688910A",
+    "title": "Model compression method based on coded super-surface frequency response rapid …",
+    "abstract": "The invention discloses a model compression method based on coded super-surface frequency response rapid prediction, which relates to the field of coded super-surface design and comprises the following steps: introducing an encoding matrix representing the surface structure of an encoding super- &hellip;",
+    "date": "2022-11-09",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/CN115688910A/en",
+    "extra": {
+      "assignee": "南京大学",
+      "inventor": "王琼",
+      "grant_date": "",
+      "publication_date": "2023-02-03"
+    }
+  },
+  {
+    "source": "patent",
+    "id": "CN119577615B",
+    "title": "Mineral resource identification model training method based on unmanned aerial …",
+    "abstract": "The invention relates to the field of artificial intelligence, in particular to a mineral resource identification model training method based on unmanned aerial vehicle acquisition data. The training method comprises the steps of collecting real geological data, training a data generation model, &hellip;",
+    "date": "2024-11-18",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/CN119577615B/en",
+    "extra": {
+      "assignee": "广州百枝科技信息有限公司",
+      "inventor": "樊少丽",
+      "grant_date": "2025-07-15",
+      "publication_date": "2025-07-15"
+    }
+  },
+  {
+    "source": "patent",
+    "id": "CN118657194A",
+    "title": "A federated learning method with adaptive evolutionary pruning strategy",
+    "abstract": "The application relates to the technical field of federal learning, in particular to a federal learning method of a self-adaptive evolution pruning strategy, which learns various private data distribution of all clients by ending a parameterized super-network at a server, and simultaneously each &hellip;",
+    "date": "2024-06-13",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/CN118657194A/en",
+    "extra": {
+      "assignee": "烟台工程职业技术学院(烟台市技师学院)",
+      "inventor": "刘伟",
+      "grant_date": "",
+      "publication_date": "2024-09-17"
+    }
+  },
+  {
+    "source": "patent",
+    "id": "US5588091A",
+    "title": "Dynamically stable associative learning neural network system",
+    "abstract": "A dynamically stable associative learning neural network system includes, in its basic architectural unit, at least one each of a conditioned signal input, an unconditioned signal input and an output. Interposed between input and output elements are &#34;patches,&#34; or storage areas of dynamic &hellip;",
+    "date": "1989-05-17",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/US5588091A/en",
+    "extra": {
+      "assignee": "Environmental Research Institute Of Michigan",
+      "inventor": "Daniel L. Alkon",
+      "grant_date": "1996-12-24",
+      "publication_date": "1996-12-24"
+    }
+  },
+  {
+    "source": "patent",
+    "id": "CN114821270A",
+    "title": "Non-parameter automatic self-adaption method of pre-training neural network …",
+    "abstract": "The present invention provides a parameter-free automatic self-adaptation method based on a re-parameterized pre-trained neural network, which enables the filter to achieve a soft balance between frozen pre-trained weights and fully fine-tuned weights based on the re-parameterized method , and can &hellip;",
+    "date": "2022-05-17",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/CN114821270A/en",
+    "extra": {
+      "assignee": "中山大学",
+      "inventor": "梁小丹",
+      "grant_date": "",
+      "publication_date": "2022-07-29"
+    }
+  },
+  {
+    "source": "patent",
+    "id": "CN119851673A",
+    "title": "Multichannel audio processing method and device for ultralow-power-consumption …",
+    "abstract": "The present invention relates to the technical field of multi-channel audio processing, and discloses a multi-channel audio processing method and device for an ultra-low power consumption end-side AI chip. The method comprises: performing ADC conversion on a multi-channel analog audio signal from &hellip;",
+    "date": "2025-03-20",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/CN119851673A/en",
+    "extra": {
+      "assignee": "深圳市优创亿科技有限公司",
+      "inventor": "杨其迁",
+      "grant_date": "",
+      "publication_date": "2025-04-18"
+    }
+  }
+]

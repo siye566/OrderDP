@@ -1,0 +1,113 @@
+[
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7133202265",
+    "title": "Robust Data Pruning under Label Noise via Maximizing Re-labeling Accuracy",
+    "abstract": "Data pruning, which aims to downsize a large training set into a small informative subset, is crucial for reducing the enormous computational costs of modern deep learning. Though large-scale data collections invariably contain annotation noise and numerous robust learning methods have been developed, data pruning for the noise-robust learning scenario has received little attention. With state-of-the-art Re-labeling methods that self-correct erroneous labels while training, it is challenging to identify which subset induces the most accurate re-labeling of erroneous labels in the entire training set. In this paper, we formalize the problem of data pruning with re-labeling. We first show that the likelihood of a training example being correctly re-labeled is proportional to the prediction confidence of its neighborhood in the subset. Therefore, we propose a novel data pruning algorithm, Prune4Rel, that finds a subset maximizing the total neighborhood confidence of all training examples, thereby maximizing the re-labeling accuracy and generalization performance. Extensive experiments on four real and one synthetic noisy datasets show that \\algname{} outperforms the baselines with Re-labeling models by up to 9.1% as well as those with a standard model by up to 21.6%.",
+    "date": "2023",
+    "venue": "neural information processing systems",
+    "url": "https://doi.org/10.52202/075280-3257",
+    "extra": {
+      "cited_by_count": 45,
+      "type": "conference-paper",
+      "authors": [
+        "Dongmin Park",
+        "Seola Choi",
+        "Doyoung Kim",
+        "Hwanjun Song",
+        "Jae-Gil Lee"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W4389523880",
+    "title": "Data Pruning for Efficient Model Pruning in Neural Machine Translation",
+    "abstract": "Model pruning methods reduce memory requirements and inference time of large-scale pre-trained language models after deployment. However, the actual pruning procedure is computationally intensive, involving repeated training and pruning until the required sparsity is achieved. This paper combines data pruning with movement pruning for Neural Machine Translation (NMT) to enable efficient fine-pruning. We design a dataset pruning strategy by leveraging cross-entropy scores of individual training instances. We conduct pruning experiments on the task of machine translation from Romanian-to-English and Turkish-to-English, and demonstrate that selecting hard-to-learn examples (top-k) based on training cross-entropy scores outperforms other dataset pruning methods. We empirically demonstrate that data pruning reduces the overall steps required for convergence and the training time of movement pruning. Finally, we perform a series of experiments to tease apart the role of training data during movement pruning and uncover new insights to understand the interplay between data and model pruning in the context of NMT.",
+    "date": "2023",
+    "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+    "url": "https://doi.org/10.18653/v1/2023.findings-emnlp.18",
+    "extra": {
+      "cited_by_count": 14,
+      "type": "conference-paper",
+      "authors": [
+        "Abdul Hameed Azeemi",
+        "Ihsan Ayyub Qazi",
+        "Agha Ali Raza"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W4394673344",
+    "title": "DRoP: Distributionally Robust Data Pruning",
+    "abstract": "In the era of exceptionally data-hungry models, careful selection of the training data is essential to mitigate the extensive costs of deep learning. Data pruning offers a solution by removing redundant or uninformative samples from the dataset, which yields faster convergence and improved neural scaling laws. However, little is known about its impact on classification bias of the trained models. We conduct the first systematic study of this effect and reveal that existing data pruning algorithms can produce highly biased classifiers. We present theoretical analysis of the classification risk in a mixture of Gaussians to argue that choosing appropriate class pruning ratios, coupled with random pruning within classes has potential to improve worst-class performance. We thus propose DRoP, a distributionally robust approach to pruning and empirically demonstrate its performance on standard computer vision benchmarks. In sharp contrast to existing algorithms, our proposed method continues improving distributional robustness at a tolerable drop of average performance as we prune more from the datasets.",
+    "date": "2025",
+    "venue": "International Conference on Learning Representations",
+    "url": "https://doi.org/10.48550/arxiv.2404.05579",
+    "extra": {
+      "cited_by_count": 14,
+      "type": "conference-paper",
+      "authors": [
+        "Artem Vysogorets",
+        "Kartik Ahuja",
+        "Julia Kempe"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7164349114",
+    "title": "RCAP: Robust, Class-Aware, Probabilistic Dynamic Dataset Pruning",
+    "abstract": "Dynamic data pruning techniques aim to reduce computational cost while minimizing information loss by periodically selecting representative subsets of input data during model training. However, existing methods often struggle to maintain strong worst-group accuracy, particularly at high pruning rates, across balanced and imbalanced datasets. To address this challenge, we propose RCAP, a Robust, Class-Aware, Probabilistic dynamic dataset pruning algorithm for classification tasks. RCAP applies a closed-form solution to estimate the fraction of samples to be included in the training subset for each individual class. This fraction is adaptively adjusted in every epoch using class-wise aggregated loss. Thereafter, it employs an adaptive sampling strategy that prioritizes samples having high loss for populating the class-wise subsets. We evaluate RCAP on six diverse datasets ranging from class-balanced to highly imbalanced using five distinct models across three training paradigms: training from scratch, transfer learning, and fine-tuning. Our approach consistently outperforms state-of-the-art dataset pruning methods, achieving superior worst-group accuracy at all pruning rates. Remarkably, with only $10\\%$ data, RCAP delivers $>1\\%$ improvement in performance on class-imbalanced datasets compared to full data training while providing an average $8.69\\times$ speedup. The code can be accessed at https://github.com/atif-hassan/RCAP-dynamic-dataset-pruning",
+    "date": "2025",
+    "venue": "Uncertainty in Artificial Intelligence",
+    "url": "https://doi.org/10.48550/arxiv.2606.11761",
+    "extra": {
+      "cited_by_count": 5,
+      "type": "conference-paper",
+      "authors": [
+        "Atif Hassan",
+        "Swanand Khare",
+        "Jiaul H. Paik"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W4408673482",
+    "title": "Clipper: An efficient cluster-based data pruning technique for biomedical data to increase the accuracy of machine learning model prediction",
+    "abstract": "The exponential rise in clinical research costs can potentially be mitigated by half through the implementation of machine learning-driven efficient data processing techniques. Traditional methods like data preprocessing and hyperparameter tuning, which are effective for model optimization, often introduce complexities that can diminish the benefits of machine learning integration. To overcome this issue, we present Clipper: a novel, cluster-based data pruning approach designed specifically for biomedical data , aiming to enhance the predictive accuracy of machine learning models. Clipper’s key advantage lies in its ability to automate the data pruning process, optimizing accuracy without the need for manual hyperparameter adjustments—a typically cumbersome aspect of machine learning tasks. Upon comprehensive comparative analysis, the proposed Clipper methodology demonstrates superior performance across various medical and biological datasets. Our experiments reveal Clipper’s consistent superiority over baseline models , with significant accuracy improvements: 44% for Heart Disease , 7% for Breast Cancer, 40% for Parkinson’s, and 20% for Raisin classification. Specifically, the model achieves remarkable predictive accuracy, with classification rates of 99.5% for Heart Disease, 99.64% for Breast Cancer, 99.47% for Parkinson’s Disease, and 93% for Raisin Classification, thereby substantially outperforming contemporary state-of-the-art computational techniques. The empirical evidence suggests that Clipper serves as an effective accuracy enhancer for baseline models, eliminating the need for parameter tuning or complex preprocessing steps . Furthermore, Clipper produces robust outputs even at very low split rates, where baseline models typically perform poorly.",
+    "date": "2025",
+    "venue": "Egyptian Informatics Journal",
+    "url": "https://doi.org/10.1016/j.eij.2025.100641",
+    "extra": {
+      "cited_by_count": 5,
+      "type": "article",
+      "authors": [
+        "Mahmut Burak Karadeniz",
+        "Ebru EFEOĞLU",
+        "Burak Çelik",
+        "Adem Koçyiğit",
+        "Bahattin Türetken"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W4408354817",
+    "title": "Unsupervised Domain Adaptation Via Data Pruning",
+    "abstract": "The removal of carefully-selected examples from training data has recently emerged as an effective way of improving the robustness of machine learning models. However, the best way to select these examples remains an open question. In this paper, we consider the problem from the perspective of unsupervised domain adaptation (UDA). We introduce AdaDataPrune, a method for UDA whereby training examples are removed to attempt to align the training distribution to that of the target data. By adopting the maximum mean discrepancy (MMD) as the criterion for alignment, the problem can be neatly formulated and solved as an integer quadratic program. We evaluate our approach on a real-world domain shift task of bioacoustic event detection. As a method for UDA, we show that AdaDataPrune outperforms related techniques, and is complementary to other UDA algorithms such as CORAL. Our analysis of the relationship between the MMD and model accuracy, along with t-SNE plots, validate the proposed method as a principled and well-founded way of performing data pruning.",
+    "date": "2025",
+    "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
+    "url": "https://doi.org/10.1109/icassp49660.2025.10890190",
+    "extra": {
+      "cited_by_count": 2,
+      "type": "conference-paper",
+      "authors": [
+        "Andrea Napoli",
+        "Paul Robert White"
+      ]
+    }
+  }
+]

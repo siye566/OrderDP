@@ -1,0 +1,152 @@
+[
+  {
+    "source": "patent",
+    "id": "CN112906298B",
+    "title": "Blueberry yield prediction method based on machine learning",
+    "abstract": "The invention relates to a method for predicting blueberry yield based on machine learning, and belongs to the technical field of crop yield forecasting. The method includes: S1: Generate a simulated data set: S2: Data preprocessing; S3: Use XGBoost to select the optimal feature subset; S4: Build &hellip;",
+    "date": "2021-02-05",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/CN112906298B/en",
+    "extra": {
+      "assignee": "重庆邮电大学",
+      "inventor": "屈洪春",
+      "grant_date": "2023-05-26",
+      "publication_date": "2023-05-26"
+    }
+  },
+  {
+    "source": "patent",
+    "id": "CN120316425A",
+    "title": "Variety phenotype prediction method, device, equipment, storage medium and …",
+    "abstract": "The present invention provides a variety phenotype prediction method, device, equipment, storage medium and program product, which are applied to the field of agricultural information processing technology. The method comprises: obtaining crop genetic environment data of a target variety, wherein &hellip;",
+    "date": "2025-03-10",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/CN120316425A/en",
+    "extra": {
+      "assignee": "北京市农林科学院信息技术研究中心",
+      "inventor": "韩焱云",
+      "grant_date": "",
+      "publication_date": "2025-07-15"
+    }
+  },
+  {
+    "source": "patent",
+    "id": "CN115883436B",
+    "title": "Method, device, equipment and medium for perceiving network quality of home …",
+    "abstract": "The invention discloses a home broadband user network quality perception method, a device, equipment and a medium, wherein the method comprises the steps of constructing an LDA theme model for the history complaint content of a complaint user, and positioning the complaint problem of the complaint &hellip;",
+    "date": "2022-11-17",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/CN115883436B/en",
+    "extra": {
+      "assignee": "广东宜通衡睿科技有限公司",
+      "inventor": "杨盛辉",
+      "grant_date": "2025-09-05",
+      "publication_date": "2025-09-05"
+    }
+  },
+  {
+    "source": "patent",
+    "id": "CN121256522A",
+    "title": "Forestry ecological environment monitoring system and method",
+    "abstract": "The invention discloses a forestry ecological environment monitoring system and method, which relate to the technical field of forestry environment monitoring, wherein the system comprises a forestry environment monitoring carding module, a monitoring module and a monitoring module, wherein the &hellip;",
+    "date": "2025-09-24",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/CN121256522A/en",
+    "extra": {
+      "assignee": "陕西创亿伟业互联网信息技术开发有限公司",
+      "inventor": "李雅妮",
+      "grant_date": "",
+      "publication_date": "2026-01-02"
+    }
+  },
+  {
+    "source": "patent",
+    "id": "CN109670104A",
+    "title": "Information-pushing method, unit and storage medium based on machine learning",
+    "abstract": "The invention discloses an information push method based on machine learning. The method includes: acquiring a data set for establishing a user behavior analysis model, wherein the data set is composed of multiple offline user behavior data; For training samples, a user behavior analysis model is &hellip;",
+    "date": "2018-11-12",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/CN109670104A/en",
+    "extra": {
+      "assignee": "深圳壹账通智能科技有限公司",
+      "inventor": "熊晓龙",
+      "grant_date": "",
+      "publication_date": "2019-04-23"
+    }
+  },
+  {
+    "source": "patent",
+    "id": "CN120688716A",
+    "title": "A method for dynamic optimization and control of environmental parameters for …",
+    "abstract": "The present invention discloses a method for dynamically optimizing and controlling graded environmental parameters of potato seedlings, which relates to the field of agricultural informatization technology. Based on Internet of Things sensors deployed in a target area, data on stem diameter, &hellip;",
+    "date": "2025-08-13",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/CN120688716A/en",
+    "extra": {
+      "assignee": "定西市农业科学研究院",
+      "inventor": "李亚杰",
+      "grant_date": "",
+      "publication_date": "2025-09-23"
+    }
+  },
+  {
+    "source": "patent",
+    "id": "CN118886915A",
+    "title": "Multi-channel, multi-language, fully automated, intelligent customer service …",
+    "abstract": "The invention discloses a multi-channel multi-language full-automatic intelligent customer service interaction management system, which relates to the field of service interaction management and provides a classification tool for obtaining the interaction satisfaction level of a customer from &hellip;",
+    "date": "2024-09-29",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/CN118886915A/en",
+    "extra": {
+      "assignee": "杭州辰链信息科技有限公司",
+      "inventor": "曹香娇",
+      "grant_date": "",
+      "publication_date": "2024-11-01"
+    }
+  },
+  {
+    "source": "patent",
+    "id": "CN121278272A",
+    "title": "Irrigation decision method based on climate time sequence analysis and crop …",
+    "abstract": "An irrigation decision-making method based on climate time sequence analysis and crop growth models comprises the steps of processing multi-scale meteorological data by adopting a climate perception prediction yield model based on a proxy-guided dual-attention mechanism in a first stage (yield &hellip;",
+    "date": "2025-09-11",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/CN121278272A/en",
+    "extra": {
+      "assignee": "新疆大学",
+      "inventor": "何亮",
+      "grant_date": "",
+      "publication_date": "2026-01-06"
+    }
+  },
+  {
+    "source": "patent",
+    "id": "CN120822662A",
+    "title": "Convolutional neural network platform for cotton phenotypic characterization …",
+    "abstract": "The invention relates to the field of plant phenotype identification and intelligent breeding, and discloses a multi-source data fusion cotton phenotype characterization and breeding decision convolutional neural network platform which comprises an image acquisition module, an environment sensing &hellip;",
+    "date": "2025-07-15",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/CN120822662A/en",
+    "extra": {
+      "assignee": "塔里木大学",
+      "inventor": "李旭",
+      "grant_date": "",
+      "publication_date": "2025-10-21"
+    }
+  },
+  {
+    "source": "patent",
+    "id": "CN117745148B",
+    "title": "Multi-source data-based rice stubble flue-cured tobacco planting quality …",
+    "abstract": "The invention discloses a multi-source data-based rice stubble flue-cured tobacco planting quality evaluation method and system, comprising the following steps: acquiring a growth process of a flue-cured tobacco planting area in rice stubble, reading environmental features, growth condition &hellip;",
+    "date": "2024-02-10",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/CN117745148B/en",
+    "extra": {
+      "assignee": "安徽省农业科学院烟草研究所",
+      "inventor": "崔权仁",
+      "grant_date": "2024-05-10",
+      "publication_date": "2024-05-10"
+    }
+  }
+]

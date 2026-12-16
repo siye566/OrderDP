@@ -1,0 +1,120 @@
+[
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7133258235",
+    "title": "Data Pruning via Moving-one-Sample-out",
+    "abstract": "In this paper, we propose a novel data-pruning approach called moving-one-sample-out (MoSo), which aims to identify and remove the least informative samples from the training set. The core insight behind MoSo is to determine the importance of each sample by assessing its impact on the optimal empirical risk. This is achieved by measuring the extent to which the empirical risk changes when a particular sample is excluded from the training set. Instead of using the computationally expensive leaving-one-out-retraining procedure, we propose an efficient first-order approximator that only requires gradient information from different training stages. The key idea behind our approximation is that samples with gradients that are consistently aligned with the average gradient of the training set are more informative and should receive higher scores, which could be intuitively understood as follows: if the gradient from a specific sample is consistent with the average gradient vector, it implies that optimizing the network using the sample will yield a similar effect on all remaining samples. Experimental results demonstrate that MoSo effectively mitigates severe performance degradation at high pruning ratios and achieves satisfactory performance across various settings.",
+    "date": "2023",
+    "venue": "neural information processing systems",
+    "url": "https://doi.org/10.52202/075280-0803",
+    "extra": {
+      "cited_by_count": 103,
+      "type": "conference-paper",
+      "authors": [
+        "Haoru Tan",
+        "Sitong Wu",
+        "Fei Du",
+        "Yukang Chen",
+        "Zhibin Wang",
+        "Fan Wang",
+        "Xiaojuan Qi"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7160825214",
+    "title": "Rank-Variance Scores for Importance Sampling and Data Pruning under Label Contamination",
+    "abstract": "Variance-optimal importance sampling and magnitude-based pruning prioritize high-loss or large-gradient examples, which under label contamination are often the corrupted ones. Under Huber's $\\varepsilon$-contamination model, we characterize this failure exactly: a score sampler's share of visits to corrupted examples is set by their mean score relative to the dataset mean, and a pruned subset's contamination is tightly bounded by the score's corruption-detection AUROC; at every loss-based score we measure, pruning is provably no cleaner than random selection. A useful score must therefore be non-monotone in the loss. We build such a score from the loss ranks of $K$ independently trained proxies: a mislabelled example ranks consistently hardest, a near-boundary example unstably. Its total rank variance (TRV) splits into a between-proxy part, Disagreement-Regularized Importance Sampling (DR-IS), and a within-proxy part; the split predicts that DR-IS is the better sampler and TRV the better pruning rule, both checkable without labels before training. Experiments on CIFAR-10/100 under label noise confirm both roles: the rules substantially outperform random selection where magnitude-based rules collapse, at a proxy cost of 2-4% of training.",
+    "date": "2026",
+    "venue": "arXiv",
+    "url": "https://doi.org/10.48550/arxiv.2605.07551",
+    "extra": {
+      "cited_by_count": 0,
+      "type": "preprint",
+      "authors": [
+        "Csongor Horváth",
+        "Ida‐Maria Sintorn",
+        "Prashant Singh"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W4392781454",
+    "title": "Distilling the Knowledge in Data Pruning",
+    "abstract": "With the increasing size of datasets used for training neural networks, data pruning becomes an attractive field of research. However, most current data pruning algorithms are limited in their ability to preserve accuracy compared to models trained on the full data, especially in high pruning regimes. In this paper we explore the application of data pruning while incorporating knowledge distillation (KD) when training on a pruned subset. That is, rather than relying solely on ground-truth labels, we also use the soft predictions from a teacher network pre-trained on the complete data. By integrating KD into training, we demonstrate significant improvement across datasets, pruning methods, and on all pruning fractions. We first establish a theoretical motivation for employing self-distillation to improve training on pruned data. Then, we empirically make a compelling and highly practical observation: using KD, simple random pruning is comparable or superior to sophisticated pruning methods across all pruning regimes. On ImageNet for example, we achieve superior accuracy despite training on a random subset of only 50% of the data. Additionally, we demonstrate a crucial connection between the pruning factor and the optimal knowledge distillation weight. This helps mitigate the impact of samples with noisy labels and low-quality images retained by typical pruning algorithms. Finally, we make an intriguing observation: when using lower pruning fractions, larger teachers lead to accuracy degradation, while surprisingly, employing teachers with a smaller capacity than the student's may improve results. Our code will be made available.",
+    "date": "2024",
+    "venue": "arXiv",
+    "url": "https://doi.org/10.48550/arxiv.2403.07854",
+    "extra": {
+      "cited_by_count": 15,
+      "type": "preprint",
+      "authors": [
+        "Emanuel Ben-Baruch",
+        "Adam Botach",
+        "Igor Kviatkovsky",
+        "Manoj Aggarwal",
+        "Gérard G. Medioni"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7138977405",
+    "title": "Dynamic Soft Data Pruning: Adaptive Selection and Scheduling for Data-Efficient Learning",
+    "abstract": "Training deep models on large-scale datasets is often inefficient due to redundant and uninformative samples. Data pruning offers a solution in improving training efficiency and model performance. However, most existing static selection methods cannot adapt to evolving training dynamics, or dynamic approaches may result in suboptimal model training due to cumulative errors and fixed pruning ratios. To address these issues, we propose dynamic soft data pruning, a principled framework that ensures optimization while adaptively adjusting the pruning ratio. Specifically, we minimize the expected squared loss error to derive optimal sample-level retention probabilities, estimated efficiently via an exponential moving average of loss statistics. In addition, a U-shaped pruning schedule dynamically adapts data volume with training progress: high retention early for robust representation learning, reduced mid-training for efficiency, and increased near convergence to prevent overfitting. Therefore, using the same amount of reduced training data achieves better performance. Experiment results across different datasets demonstrate that our method achieves better results, achieving comparable accuracy to full-data training with up to 50% fewer samples.",
+    "date": "2025",
+    "venue": "",
+    "url": "https://doi.org/10.1145/3788149.3788245",
+    "extra": {
+      "cited_by_count": 1,
+      "type": "conference-paper",
+      "authors": [
+        "Junda Yu",
+        "Bangyin Xiang"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7133233455",
+    "title": "Structural Pruning for Diffusion Models",
+    "abstract": "Generative modeling has recently undergone remarkable advancements, primarily propelled by the transformative implications of Diffusion Probabilistic Models (DPMs). The impressive capability of these models, however, often entails significant computational overhead during both training and inference. To tackle this challenge, we present Diff-Pruning, an efficient compression method tailored for learning lightweight diffusion models from pre-existing ones, without the need for extensive re-training. The essence of Diff-Pruning is encapsulated in a Taylor expansion over pruned timesteps, a process that disregards non-contributory diffusion steps and ensembles informative gradients to identify important weights. Our empirical assessment, undertaken across several datasets highlights two primary benefits of our proposed method: 1) Efficiency: it enables approximately a 50\\% reduction in FLOPs at a mere 10\\% to 20\\% of the original training expenditure; 2) Consistency: the pruned diffusion models inherently preserve generative behavior congruent with their pre-trained models. Code is available at \\url{https://github.com/VainF/Diff-Pruning}.",
+    "date": "2023",
+    "venue": "neural information processing systems",
+    "url": "https://doi.org/10.52202/075280-0731",
+    "extra": {
+      "cited_by_count": 325,
+      "type": "conference-paper",
+      "authors": [
+        "Gongfan Fang",
+        "Xinyin Ma",
+        "Xinchao Wang"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W4323921995",
+    "title": "InfoBatch: Lossless Training Speed Up by Unbiased Dynamic Data Pruning",
+    "abstract": "Data pruning aims to obtain lossless performances with less overall cost. A common approach is to filter out samples that make less contribution to the training. This could lead to gradient expectation bias compared to the original data. To solve this problem, we propose \\textbf{InfoBatch}, a novel framework aiming to achieve lossless training acceleration by unbiased dynamic data pruning. Specifically, InfoBatch randomly prunes a portion of less informative samples based on the loss distribution and rescales the gradients of the remaining samples to approximate the original gradient. As a plug-and-play and architecture-agnostic framework, InfoBatch consistently obtains lossless training results on classification, semantic segmentation, vision pertaining, and instruction fine-tuning tasks. On CIFAR10/100, ImageNet-1K, and ADE20K, InfoBatch losslessly saves 40\\% overall cost. For pertaining MAE and diffusion model, InfoBatch can respectively save 24.8\\% and 27\\% cost. For LLaMA instruction fine-tuning, InfoBatch is also able to save 20\\% cost and is compatible with coreset selection methods. The code is publicly available at \\href{https://github.com/henryqin1997/InfoBatch}{github.com/NUS-HPC-AI-Lab/InfoBatch}.",
+    "date": "2024",
+    "venue": "International Conference on Learning Representations",
+    "url": "https://doi.org/10.48550/arxiv.2303.04947",
+    "extra": {
+      "cited_by_count": 123,
+      "type": "conference-paper",
+      "authors": [
+        "Ziheng Qin",
+        "Kai Wang",
+        "Zangwei Zheng",
+        "Jianyang Gu",
+        "Xiangyu Peng",
+        "Xu, Zhaopan",
+        "Daquan Zhou",
+        "Shang, Lei"
+      ]
+    }
+  }
+]

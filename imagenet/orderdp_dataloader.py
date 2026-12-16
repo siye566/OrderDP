@@ -1,3 +1,13 @@
+"""ImageNet OrderDP dataloader (ICLR 2026, arXiv:2606.08574).
+
+Formula/code map (mirrors cifar/orderDP/orderDP.py and paper Algorithm 1):
+  Algorithm 1 L3 (uniform candidate pool S_t, |S_t|=s)  -> OrderDP.prune(): np.random.choice
+  Algorithm 1 L4-5 (Top-q selection Q_t)                -> OrderDP.prune(): torch.topk
+  Eq. (3) gamma_j = P((j) in Q_t)                       -> orderdp_gamma_weights() in cifar/orderDP/orderDP.py
+  Algorithm 1 L7/L11 (subgradient + score refresh)      -> OrderDP.__setscore__() / training script
+  Eq. (4) Theorem 1 unbiasedness for L_q                -> comment on OrderDP.__setscore__
+  Eq. (6) / Thm.4 convergence & generalization bounds   -> OrderDPSampler.stop_prune comment
+"""
 import os
 import torch
 import numpy as np
@@ -17,16 +27,23 @@ class OrderDP(Dataset):
         self.dataset = dataset
         self.ratio = ratio
         self.num_epoch = num_epoch
+        # Algorithm 1: exploration size s = |S_t| = random_len_ratio * |D|
+        #              exploitation size q = |Q_t| = top_q_ratio * s
+        # Exact pruning ratio = 1 - q/n (paper Sec. 2.1).
         self.random_len = int(random_len_ratio * len(self.dataset))
         print(len(self.dataset))
         self.top_q = int(top_q_ratio * self.random_len)
         self.delta = delta
+        # Paper Eq. (1) / Algorithm 1 L1: score H_1(theta_1, z_i) = per-sample loss.
         self.scores = torch.ones([len(self.dataset)])
         self.transform = dataset.transform
         self.weights = np.ones(len(self.dataset))
         self.save_num = 0
 
     def __setscore__(self, indices, values):
+        # Algorithm 1 L11: H_{t+1}(theta_{t+1}, z_i) = L_i(theta_t, z_i) for i in Q_t
+        # Only retained samples refresh scores; others keep H_t (Eq. 4 Theorem 1
+        # defines the surrogate loss L_q built from these order statistics).
         self.scores[indices] = torch.from_numpy(values)
 
     def __len__(self):
@@ -41,8 +58,13 @@ class OrderDP(Dataset):
         # prune samples that are well learned, rebalence the weight by scaling up remaining
         # well learned samples' learning rate to keep estimation about the same
         # for the next version, also consider new class balance
+        # Algorithm 1 L3: uniform exploration - draw candidate pool S_t, |S_t| = s,
+        # without replacement from D.
         selected_indices = np.random.choice(len(self.dataset), 
             self.random_len, replace=False)
+        # Algorithm 1 L4-5: Top-q exploitation by score (argmax_{|Q|=q} sum_{i in Q} H_t).
+        # The inclusion probability of rank j is gamma_j (Eq. 3), giving
+        # E[g_tilde] in partial L_q(theta) (Theorem 1 / Eq. 4).
         top_indices = torch.topk(self.scores[selected_indices],self.top_q, dim=0, largest=True, sorted=False)[1]
         result_indices = selected_indices[top_indices]
         print('Cut {} samples for next iteration'.format(len(self.dataset)-len(result_indices)))
@@ -119,6 +141,9 @@ class OrderDPSampler():
         return len(self.seq)
 
     def __iter__(self):
+        # NOTE(compat PyTorch >= 2.4): BatchSampler calls iter(sampler) per batch.
+        # Returning self would re-run iter(self.seq) without resetting, which is
+        # equivalent here (same seq); kept for backwards compatibility.
         self.ite = iter(self.seq)
         return self
 

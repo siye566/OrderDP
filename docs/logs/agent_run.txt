@@ -1,0 +1,15 @@
+[agent] topic='OrderDP dynamic data pruning' max_steps=30 per_query=6
+[agent] propose operator generated 3 candidate hypotheses: ['stale', 'class', 'controller']
+[agent] step 1: evaluated stale: score=0.907 max_cov=0.00 records=30 patents=19
+[agent] step 2: evaluated stale+类条件分层: score=0.942 max_cov=0.00 records=37 patents=29
+[agent] step 3: evaluated stale+类条件分层+梯度范数反馈的自适应剪枝比例控制器: score=0.938 max_cov=0.00 records=43 patents=39
+[agent] step 4: evaluated class: score=0.684 max_cov=0.50 records=34 patents=20
+[agent] step 5: evaluated class+陈旧度跟踪: score=0.860 max_cov=0.20 records=41 patents=20
+[agent] step 6: evaluated class+陈旧度跟踪+梯度范数反馈的自适应剪枝比例控制器: score=0.886 max_cov=0.14 records=47 patents=30
+[agent] step 7: evaluated controller: score=0.681 max_cov=0.50 records=24 patents=20
+[agent] step 8: evaluated controller+类条件分层: score=0.834 max_cov=0.25 records=29 patents=30
+[agent] step 9: evaluated controller+类条件分层+陈旧度跟踪: score=0.882 max_cov=0.14 records=35 patents=30
+[agent] audit score=0.859 max_cov=0.20 patent_cov=0.00
+[agent] review written to agent产生的相关进展综述.md (25232 chars), patent draft to agent产生的专利交底书草案.md
+[agent] journal written to agent/journal.json (21 nodes, 117 records, 76 patents)
+[agent] FINAL: stale+类条件分层 score=0.859 max_cov=0.20 novelty_gap=0.80

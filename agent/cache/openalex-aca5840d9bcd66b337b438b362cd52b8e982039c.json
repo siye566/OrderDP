@@ -1,0 +1,121 @@
+[
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7172076818",
+    "title": "Learning Dynamics of Logits Debiasing for Long-Tailed Semi-Supervised Learning",
+    "abstract": "Long-tailed distributions are prevalent in real-world semi-supervised learning (SSL), where pseudo-labels tend to favor majority classes, leading to degraded generalization. While many long-tailed semi-supervised learning (LTSSL) methods have been proposed, the mechanisms by which they implicitly debias logits remain poorly understood. In this work, we revisit LTSSL through the lens of learning dynamics and provide a theoretical characterization of logits debiasing. Specifically, we derive a step-wise decomposition of the logits updates, showing that predictions are dominated by class-imbalance bias that reliably reflects label priors. To expose this effect, we use the logits of a task-irrelevant baseline image as an indicator of accumulated bias and prove that they converge to the class prior. This provides a unified view where LTSSL remedies such as logit adjustment, reweighting, and resampling correspond to reshaping gradient dynamics. Based on this insight, we propose DyTrim, a principle-based dynamic pruning framework that reallocates gradient budget through class-aware pruning on labeled data and confidence-based soft pruning on unlabeled data. We provide theoretical guarantees that DyTrim reduces class bias and improves generalization. Extensive experiments on standard LTSSL benchmarks show consistent gains across architectures and methods. Code available at: https://jiajun0425.github.io/DyTrim",
+    "date": "2026",
+    "venue": "International Conference on Learning Representations",
+    "url": "https://doi.org/10.48550/arxiv.2608.30699",
+    "extra": {
+      "cited_by_count": 2,
+      "type": "conference-paper",
+      "authors": [
+        "Yue Cheng",
+        "Jiajun Zhang",
+        "Xiaohui Gao",
+        "Weiwei Xing",
+        "Zhanxing Zhu"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7159688438",
+    "title": "Dynamic Cluster Data Sampling for Efficient and Long-Tail-Aware Vision-Language Pre-training",
+    "abstract": "",
+    "date": "2026",
+    "venue": "Lecture notes in computer science",
+    "url": "https://doi.org/10.1007/978-3-032-37335-9_34",
+    "extra": {
+      "cited_by_count": 0,
+      "type": "conference-paper",
+      "authors": [
+        "Mingliang Liang",
+        "Zhuoran Liu",
+        "Arjen P. de Vries",
+        "Martha Larson"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W4414897679",
+    "title": "Data Pruning by Information Maximization",
+    "abstract": "In this paper, we present InfoMax, a novel data pruning method, also known as coreset selection, designed to maximize the information content of selected samples while minimizing redundancy. By doing so, InfoMax enhances the overall informativeness of the coreset. The information of individual samples is measured by importance scores, which capture their influence or difficulty in model learning. To quantify redundancy, we use pairwise sample similarities, based on the premise that similar samples contribute similarly to the learning process. We formalize the coreset selection problem as a discrete quadratic programming (DQP) task, with the objective of maximizing the total information content, represented as the sum of individual sample contributions minus the redundancies introduced by similar samples within the coreset. To ensure practical scalability, we introduce an efficient gradient-based solver, complemented by sparsification techniques applied to the similarity matrix and dataset partitioning strategies. This enables InfoMax to seamlessly scale to datasets with millions of samples. Extensive experiments demonstrate the superior performance of InfoMax in various data pruning tasks, including image classification, vision-language pre-training, and instruction tuning for large language models. Code is available at https://github.com/hrtan/InfoMax.",
+    "date": "2025",
+    "venue": "International Conference on Learning Representations",
+    "url": "https://doi.org/10.48550/arxiv.2506.01701",
+    "extra": {
+      "cited_by_count": 41,
+      "type": "conference-paper",
+      "authors": [
+        "Haoru Tan",
+        "Sitong Wu",
+        "Wei Hua Huang",
+        "Shizhen Zhao",
+        "Xiaojuan Qi"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W4403578864",
+    "title": "Long-Tailed Backdoor Attack Using Dynamic Data Augmentation Operations",
+    "abstract": "Recently, backdoor attack has become an increasing security threat to deep neural networks and drawn the attention of researchers. Backdoor attacks exploit vulnerabilities in third-party pretrained models during the training phase, enabling them to behave normally for clean samples and mispredict for samples with specific triggers. Existing backdoor attacks mainly focus on balanced datasets. However, real-world datasets often follow long-tailed distributions. In this paper, for the first time, we explore backdoor attack on such datasets. Specifically, we first analyze the influence of data imbalance on backdoor attack. Based on our analysis, we propose an effective backdoor attack named Dynamic Data Augmentation Operation (D$^2$AO). We design D$^2$AO selectors to select operations depending jointly on the class, sample type (clean vs. backdoored) and sample features. Meanwhile, we develop a trigger generator to generate sample-specific triggers. Through simultaneous optimization of the backdoored model and trigger generator, guided by dynamic data augmentation operation selectors, we achieve significant advancements. Extensive experiments demonstrate that our method can achieve the state-of-the-art attack performance while preserving the clean accuracy.",
+    "date": "2024",
+    "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)",
+    "url": "https://doi.org/10.48550/arxiv.2410.12955",
+    "extra": {
+      "cited_by_count": 2,
+      "type": "conference-paper",
+      "authors": [
+        "Lu Pang",
+        "Sun, Tao",
+        "Weimin Lyu",
+        "Haibin Ling",
+        "Chao Chen"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7133258235",
+    "title": "Data Pruning via Moving-one-Sample-out",
+    "abstract": "In this paper, we propose a novel data-pruning approach called moving-one-sample-out (MoSo), which aims to identify and remove the least informative samples from the training set. The core insight behind MoSo is to determine the importance of each sample by assessing its impact on the optimal empirical risk. This is achieved by measuring the extent to which the empirical risk changes when a particular sample is excluded from the training set. Instead of using the computationally expensive leaving-one-out-retraining procedure, we propose an efficient first-order approximator that only requires gradient information from different training stages. The key idea behind our approximation is that samples with gradients that are consistently aligned with the average gradient of the training set are more informative and should receive higher scores, which could be intuitively understood as follows: if the gradient from a specific sample is consistent with the average gradient vector, it implies that optimizing the network using the sample will yield a similar effect on all remaining samples. Experimental results demonstrate that MoSo effectively mitigates severe performance degradation at high pruning ratios and achieves satisfactory performance across various settings.",
+    "date": "2023",
+    "venue": "neural information processing systems",
+    "url": "https://doi.org/10.52202/075280-0803",
+    "extra": {
+      "cited_by_count": 103,
+      "type": "conference-paper",
+      "authors": [
+        "Haoru Tan",
+        "Sitong Wu",
+        "Fei Du",
+        "Yukang Chen",
+        "Zhibin Wang",
+        "Fan Wang",
+        "Xiaojuan Qi"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W4394673344",
+    "title": "DRoP: Distributionally Robust Data Pruning",
+    "abstract": "In the era of exceptionally data-hungry models, careful selection of the training data is essential to mitigate the extensive costs of deep learning. Data pruning offers a solution by removing redundant or uninformative samples from the dataset, which yields faster convergence and improved neural scaling laws. However, little is known about its impact on classification bias of the trained models. We conduct the first systematic study of this effect and reveal that existing data pruning algorithms can produce highly biased classifiers. We present theoretical analysis of the classification risk in a mixture of Gaussians to argue that choosing appropriate class pruning ratios, coupled with random pruning within classes has potential to improve worst-class performance. We thus propose DRoP, a distributionally robust approach to pruning and empirically demonstrate its performance on standard computer vision benchmarks. In sharp contrast to existing algorithms, our proposed method continues improving distributional robustness at a tolerable drop of average performance as we prune more from the datasets.",
+    "date": "2025",
+    "venue": "International Conference on Learning Representations",
+    "url": "https://doi.org/10.48550/arxiv.2404.05579",
+    "extra": {
+      "cited_by_count": 14,
+      "type": "conference-paper",
+      "authors": [
+        "Artem Vysogorets",
+        "Kartik Ahuja",
+        "Julia Kempe"
+      ]
+    }
+  }
+]

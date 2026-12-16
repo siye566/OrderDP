@@ -1,3 +1,20 @@
+# OrderDP Fork — 课程项目扩展（SC-OrderDP + 文献查新 Agent）
+
+> 本仓库是 [shengze-xu/OrderDP](https://github.com/shengze-xu/OrderDP) 的 fork，用于《人工智能开源软件开发与管理 2026》课程项目（魏子轩，2112635117）。
+> 完整报告见 **[report.md](./report.md)**；Agent 生成的创新点综述见 **[agent产生的相关进展综述.md](./agent产生的相关进展综述.md)**；专利技术交底书草案见 **[agent产生的专利交底书草案.md](./agent产生的专利交底书草案.md)**；公式-代码对照表见 **[docs/formula_code_map.md](./docs/formula_code_map.md)**。
+
+## 本 fork 新增内容速览
+
+- `cifar/orderDP/orderDP.py`：论文 Eq.(1)(3)(4)(6)/Algorithm 1 逐行中英文注释 + `orderdp_gamma_weights()` / `normalized_surrogate_weights()` 闭式实现 + PyTorch≥2.4 `BatchSampler` 兼容修复。
+- `cifar/orderDP/sc_orderdp.py`：课程扩展 **SC-OrderDP**（陈旧度校正 + 类条件分层无偏 + 梯度反馈自适应比例，创新点 I1–I6）。
+- `cifar/verify_formula.py`：Eq.(3) 归一化、蒙特卡洛入选概率、Theorem 1 无偏性数值验证。
+- `examples/run_orderdp_cpu.py`：CPU 可运行的三模式对比实验（full / OrderDP / SC-OrderDP）。
+- `agent/`：仿 HW2 AIDE 结构的文献调研与创新点查新 Agent（arXiv / OpenAlex / Patents 工具 + solution tree + best-first search + evaluator）。
+- `docs/`、`results/pytorch/`：方法流程图、公式对照表、实验结果 JSON/PNG、终端截图、汇报 PPT。
+- `report.md`：课程报告（论文总结、流程图与创新点标注、公式-代码对照、安装/数据/运行、测试结果截图、创新点寻找过程）。
+
+---
+
 <h1 align="center">
 <br>
 OrderDP: A Theoretically Guaranteed Lossless Dynamic Data Pruning Framework

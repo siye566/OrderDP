@@ -1,0 +1,103 @@
+[
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7203567074",
+    "title": "SPRINT: Sensitivity-guided pruning for inference-time adaptation of LLMs",
+    "abstract": "This thesis is submitted in partial fulfillment of the requirements for the degree of Bachelor of Science in Computer Science and Engineering, 2026.",
+    "date": "2026",
+    "venue": "BRAC University Institutional Repository (BRAC University)",
+    "url": "https://openalex.org/W7203567074",
+    "extra": {
+      "cited_by_count": 0,
+      "type": "dissertation",
+      "authors": [
+        "Asief Iqbal Dieyaz",
+        "Nahid Hassan",
+        "Faiyaz Bin Yousuf"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7225143295",
+    "title": "Reinforcement Learning in High-Energy Physics: A Survey from Accelerator Control to Theory Exploration",
+    "abstract": "Reinforcement learning (RL) is a machine learning paradigm in which an agent learns a decision-making policy by interacting with an environment, guided by a scalar reward rather than explicit supervision. Supervised and unsupervised learning have become indispensable tools in high-energy physics (HEP), but they learn from fixed datasets, whereas many HEP tasks are closed-loop decisions: the data an algorithm observes depend on its choices, the feedback is sparse or delayed, and the objective is often measured on a real machine or in a stochastic simulation, not by a differentiable model. This survey reviews the application of RL to such tasks: accelerator control and feedback, data quality monitoring, jet grooming, clustering, and representation, charged particle tracking, beyond-the-Standard-Model (BSM) and string model building, detector design, trigger control, analysis, and formal quantum field theory computation. It provides a self-contained introduction to the underlying RL methods, from model-free and model-based to multi-agent, offline, inverse, and bandit approaches, reviews each domain against its traditional methods, and summarizes the head-to-head comparisons. The applications range from policies deployed on real accelerators and evaluated on recorded collision data to exploratory studies in formal theory. RL is most advantageous for repeated tasks with a fast simulator, decisions inside fast control loops, operation under faults and corrupted measurements, physics-based rewards in place of labels, and sequential discrete constructions with a reusable policy, while Bayesian optimization, genetic algorithms, and differentiable methods remain competitive elsewhere. We conclude with the open challenges that recur across domains, including reward design, sim-to-real transfer, safety, the lack of shared benchmarks, and the statistical validity of policy-driven decisions.",
+    "date": "2026",
+    "venue": "arXiv",
+    "url": "https://doi.org/10.48550/arxiv.2611.02049",
+    "extra": {
+      "cited_by_count": 0,
+      "type": "preprint",
+      "authors": [
+        "Luca Anzalone"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7225173523",
+    "title": "Alignment Flywheel-Guided Suppression Patching for Interactionless Inverse Reinforcement Learning",
+    "abstract": "Learned reward models allow reinforcement-learning agents to use demonstrations, implicit feedback, safety constraints, social norms, or other sources that do not provide a complete hand-designed scalar reward. However, a learned reward model can assign high reward to unwanted behavior. A policy can exploit these errors during training. Later requirements can also identify additional regions where the deployed reward should change. We introduce \\emph{flywheel-guided patching}, a mechanism for making such localized corrections without retraining the learned evaluator. An Alignment Flywheel identifies overgeneralized or constraint-violating regions and compiles verified findings into suppression patches. We instantiate the mechanism for Interactionless Inverse Reinforcement Learning using MoE-GUIDE, placing patches in the model's latent space and retrieving only a small local subset during online reward evaluation. In the main MuJoCo benchmark, we evaluate patching without expert-state reset warm starts. We also test whether operator-specified norms absent from the demonstrations can be compiled into the same reward interface and compare this with enforcing the corresponding rules online. The results show that localized corrective information can modify an existing learned reward without providing a complete replacement reward. Compilation can reuse judgments that are expensive or unavailable during control. Cheap deterministic rules may be simpler to check directly at each step. Code for MoE-GUIDE, Alignment Flywheel, and flywheel patching is at https://github.com/decide-ugent/Alignment-Flywheel.",
+    "date": "2026",
+    "venue": "arXiv",
+    "url": "https://doi.org/10.48550/arxiv.2611.01322",
+    "extra": {
+      "cited_by_count": 0,
+      "type": "preprint",
+      "authors": [
+        "Elias Malomgré",
+        "Pieter Simoens"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7128443211",
+    "title": "Photonic-Aware Routing in Hybrid Networks-on-Chip via Decentralized Deep Reinforcement Learning",
+    "abstract": "Edge artificial intelligence (AI) workloads generate bursty, heterogeneous traffic on Networks-on-Chip (NoCs) under tight energy and latency constraints. Hybrid NoCs that overlay electronic meshes with silicon photonic express links can reduce long-path latency via wavelength-division multiplexing, but thermal drift and intermittent optical availability complicate routing. This study introduces a decentralized, photonic-aware controller based on Deep Reinforcement Learning (DRL) with Proximal Policy Optimization (PPO). The policy uses router-local observables—per-port buffer occupancy with short histories, hop distance, a local injection estimate, and a per-cycle optical validity signal—and applies action masking so chosen outputs are always feasible; the controller is co-designed with the router pipeline to retain single-cycle decisions and a modest memory footprint. Cycle-accurate simulations with synthetic traffic and benchmark-derived traces evaluate mean packet latency, throughput, and energy per delivered bit against deterministic, adaptive, and recent DRL baselines; ablation studies isolate the roles of optical validity cues and locality. The results show consistent improvements in congestion-forming regimes and on long electronic paths bridged by photonic links, with robustness across mesh sizes and wavelength concurrency. Overall, the evidence indicates that photonic-aware PPO provides a practical, thermally robust control plane for hybrid NoCs and a scalable routing solution for AI-centric manycore and edge systems.",
+    "date": "2026",
+    "venue": "AI",
+    "url": "https://doi.org/10.3390/ai7020065",
+    "extra": {
+      "cited_by_count": 2,
+      "type": "article",
+      "authors": [
+        "Elena Kakoulli"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7242389516",
+    "title": "Topology-aware computation offloading in UAV-assisted edge networks: a federated graph neural network approach",
+    "abstract": "Unmanned aerial vehicle (UAV)-assisted mobile edge computing (MEC) has emerged as a transformative paradigm for delivering elastic, low-latency computational capabilities to dynamic IoT environments. However, realizing seamless computation offloading under stringent quality-of-service (QoS) requirements is severely hampered by highly dynamic multi-agent topologies, intermittent wireless channels, UAV propulsion energy constraints, and user privacy imperatives. To address these interconnected challenges, this paper proposes Fed-TGNN (Topology-Aware Federated Graph Neural Network), a decentralized and privacy-preserving framework for joint computation offloading and resource allocation. Specifically, the dynamic network is modeled as a time-varying spatial-temporal graph, over which a Dynamic-Coupled Graph Neural Network (DC-GNN) incorporates a kinematic survival gating mechanism to capture multi-hop topological correlations and node trajectory dynamics without raw telemetry centralization. To optimize policy learning collaboratively, a Federated Proximal Policy Optimization (Fed-PPO) algorithm is introduced with a dynamic graph Laplacian regularizer that aligns global policy consensus with the physical network connectivity. Furthermore, the continuous resource allocation subproblem within the mixed-integer non-linear programming (MINLP) formulation is decoupled and solved analytically in closed-form via Karush-Kuhn-Tucker (KKT) conditions with \\(\\:\\mathcal{O}\\left(\\mid\\:\\mathcal{U}\\mid\\:\\right)\\) linear complexity. Extensive trace-driven simulations on large-scale real-world mobility datasets (Brightkite and Gowalla) demonstrate that Fed-TGNN significantly outperforms state-of-the-art baselines, achieving up to a 17.3% latency reduction, a 15.2% total energy saving, and a task success rate exceeding 95.6%. Moreover, under rigorous differential privacy ( \\(\\in = 1.5\\) ) and extreme mobility stresses ( \\(\\:v\\le\\:30\\text{\\:m/s}\\) ), the proposed framework retains over 92.4% of the unconstrained utility with deadline violation rates kept below 4.6%, confirming its robust operational scalability for next-generation 6G tactile IoT networks.",
+    "date": "2026",
+    "venue": "Scientific Reports",
+    "url": "https://doi.org/10.1038/s41598-026-82209-y",
+    "extra": {
+      "cited_by_count": 0,
+      "type": "article",
+      "authors": [
+        "Ali Asghari",
+        "Delaram Hosseinalizadeh",
+        "Abbas Barzegarinezhad"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7148194854",
+    "title": "Taming Complexity and Uncertainty: An Adaptive Approach to Resource Management in Cloud-Native Systems",
+    "abstract": "Modern cloud-native systems, built on technologies such as containers, serverless functions, and various large-scale data processing platforms, have fundamentally transformed how we build and deploy distributed applications. However, these systems operate in environments characterized by unprecedented complexity and uncertainty: workloads fluctuate unpredictably, resource costs vary across providers and geographic regions, compliance constraints limit placement decisions, and performance requirements demand fine-grained adaptation. Traditional resource management approaches, which rely on static configurations or simple reactive policies, are ill-equipped to handle this dynamic landscape. This dissertation argues that the next generation of cloud infrastructure requires a fundamentally different approach: adaptive, online, and data-driven resource management systems that learn from operational experience and make intelligent decisions in the face of complexity and uncertainty. This dissertation presents a set of novel adaptive resource management solutions, embodied in four complementary systems that address the core challenges of modern cloud-native computing. We begin with Drone, which tackles the fundamental problem of uncertainty in containerized cloud environments. Drone employs contextual multi-armed bandit techniques to dynamically orchestrate compute resources without requiring explicit workload profiling, achieving robust performance across diverse and unpredictable workloads while reducing operational overhead by eliminating the need for manual tuning. Building on this foundation, we introduce Krysha, which optimizes resource orchestration for the specific architectural constraints of geo-distributed serverless microservices. Krysha combines online learning with cost-aware placement to navigate the complex trade-offs between latency, data transfer costs, and compute expenses across cloud regions, demonstrating that adaptive techniques can simultaneously improve performance and reduce costs in multi-region deployments. As cloud systems evolve toward federated architectures, we present Mocha, which scales single-domain resource management to handle the additional complexity of policy compliance and cross-provider coordination. Mocha introduces a scalable policy-aware scheduling framework that efficiently enforces complex compliance constraints while maintaining low scheduling latency, enabling serverless platforms to span organizational and regulatory boundaries. Finally, we address one of the most emerging problems in cloud resource management: elasticity for stateful stream processing systems. Fugue provides online, fine-grained elasticity that adapts to workload changes without disrupting ongoing computations, using incremental migration strategies to achieve efficient scaling with minimal steady-state overhead. The common theme of these contributions is to design adaptive, data-driven techniques to make intelligent resource management decisions in dynamic and uncertain cloud environments. Rather than requiring extensive modeling or manualconfiguration, these systems learn from operational data, continuously adapt to changing conditions, and provide provable performance guarantees. Collectively, this dissertation strives to provide a foundation for the next generation of cloud resource management, enabling systems that are more performant, more cost-effective, and easier to operate.",
+    "date": "2026",
+    "venue": "TSpace (University of Toronto)",
+    "url": "https://openalex.org/W7148194854",
+    "extra": {
+      "cited_by_count": 0,
+      "type": "dissertation",
+      "authors": [
+        "Yuqiu Zhang"
+      ]
+    }
+  }
+]

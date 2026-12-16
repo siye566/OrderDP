@@ -1,0 +1,118 @@
+[
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W4402706451",
+    "title": "Revisit Micro-batch Clipping: Adaptive Data Pruning via Gradient Manipulation",
+    "abstract": "Micro-batch clipping, a gradient clipping method, has recently shown potential in enhancing auto-speech recognition (ASR) model performance. However, the underlying mechanism behind this improvement remains mysterious, particularly the observation that only certain micro-batch sizes are beneficial. In this paper, we make the first attempt to explain this phenomenon. Inspired by recent data pruning research, we assume that specific training samples may impede model convergence during certain training phases. Under this assumption, the convergence analysis shows that micro-batch clipping can improve the convergence rate asymptotically at the cost of an additional constant bias that does not diminish with more training iterations. The bias is dependent on a few factors and can be minimized at specific micro-batch size, thereby elucidating the existence of the sweet-spot micro-batch size observed previously. We also verify the effectiveness of micro-batch clipping beyond speech models on vision and language models, and show promising performance gains in these domains. An exploration of potential limitations shows that micro-batch clipping is less effective when training data originates from multiple distinct domains.",
+    "date": "2025",
+    "venue": "International Conference on Learning Representations",
+    "url": "https://doi.org/10.48550/arxiv.2408.16204",
+    "extra": {
+      "cited_by_count": 1,
+      "type": "conference-paper",
+      "authors": [
+        "Lun Wang"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W4383749603",
+    "title": "Heterogeneous Federated Learning using Dynamic Model Pruning and Adaptive Gradient",
+    "abstract": "Federated Learning (FL) has emerged as a new paradigm for training machine learning models distributively without sacrificing data security and privacy. Learning models on edge devices such as mobile phones is one of the most common use cases for FL. However, Non-identical independent distributed (non-IID) data in edge devices easily leads to training failures. Especially, over-parameterized machine learning models can easily be over-fitted on such data, hence, resulting in inefficient federated learning and poor model performance. To overcome the over-fitting issue, we proposed an adaptive dynamic pruning approach for FL, which can dynamically slim the model by dropping out unimportant parameters, hence, preventing over-fittings. Since the machine learning model's parameters react differently for different training samples, adaptive dynamic pruning will evaluate the salience of the model's parameter according to the input training sample, and only retain the salient parameter's gradients when doing back-propagation. We performed comprehensive experiments to evaluate our approach. The results show that our approach by removing the redundant parameters in neural networks can significantly reduce the over-fitting issue and greatly improves the training efficiency. In particular, when training the ResNet-32 on CIFAR-10, our approach reduces the communication cost by 57%. We further demonstrate the inference acceleration capability of the proposed algorithm. Our approach reduces up to 50% FLOPs inference of DNNs on edge devices while maintaining the model's quality.",
+    "date": "2023",
+    "venue": "IEEE/ACM International Symposium on Cluster, Cloud and Grid Computing (CCGrid)",
+    "url": "https://doi.org/10.1109/ccgrid57682.2023.00038",
+    "extra": {
+      "cited_by_count": 54,
+      "type": "conference-paper",
+      "authors": [
+        "Sixing Yu",
+        "Phương Nguyễn",
+        "Ali Anwar",
+        "Ali Jannesari"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W4414356745",
+    "title": "prunAdag: an adaptive pruning-aware gradient method",
+    "abstract": "A pruning-aware adaptive gradient method is proposed which classifies the variables in two sets before updating them using different strategies. This technique extends the “relevant/irrelevant\" approach of Ding et al. (Adv Neural Inf Process Syst 32, 2019) and Zimmer et al. (Mathematical optimization for machine learning: proceedings of the MATH+ thematic Einstein semester 2023, 2025) and allows a posteriori sparsification of the solution of model parameter fitting problems. The new method is proved to be convergent with a global rate of decrease of the averaged gradient’s norm of the form $$\\mathcal{O}(\\log (k)/\\sqrt{k+1})$$. Numerical experiments on several applications show that it is competitive with existing pruning-aware Frank-Wolfe algorithms, see e.g. Zimmer et al. (Mathematical optimization for machine learning: proceedings of the MATH+ thematic Einstein semester 2023, 2025).",
+    "date": "2025",
+    "venue": "Computational Optimization and Applications",
+    "url": "https://doi.org/10.1007/s10589-025-00723-7",
+    "extra": {
+      "cited_by_count": 2,
+      "type": "article",
+      "authors": [
+        "Margherita Porcelli",
+        "Giovanni Seraghiti",
+        "Philippe L. Toint"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W7133258235",
+    "title": "Data Pruning via Moving-one-Sample-out",
+    "abstract": "In this paper, we propose a novel data-pruning approach called moving-one-sample-out (MoSo), which aims to identify and remove the least informative samples from the training set. The core insight behind MoSo is to determine the importance of each sample by assessing its impact on the optimal empirical risk. This is achieved by measuring the extent to which the empirical risk changes when a particular sample is excluded from the training set. Instead of using the computationally expensive leaving-one-out-retraining procedure, we propose an efficient first-order approximator that only requires gradient information from different training stages. The key idea behind our approximation is that samples with gradients that are consistently aligned with the average gradient of the training set are more informative and should receive higher scores, which could be intuitively understood as follows: if the gradient from a specific sample is consistent with the average gradient vector, it implies that optimizing the network using the sample will yield a similar effect on all remaining samples. Experimental results demonstrate that MoSo effectively mitigates severe performance degradation at high pruning ratios and achieves satisfactory performance across various settings.",
+    "date": "2023",
+    "venue": "neural information processing systems",
+    "url": "https://doi.org/10.52202/075280-0803",
+    "extra": {
+      "cited_by_count": 103,
+      "type": "conference-paper",
+      "authors": [
+        "Haoru Tan",
+        "Sitong Wu",
+        "Fei Du",
+        "Yukang Chen",
+        "Zhibin Wang",
+        "Fan Wang",
+        "Xiaojuan Qi"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W4386644265",
+    "title": "When Less is More: Investigating Data Pruning for Pretraining LLMs at Scale",
+    "abstract": "Large volumes of text data have contributed significantly to the development of large language models (LLMs) in recent years. This data is typically acquired by scraping the internet, leading to pretraining datasets comprised of noisy web text. To date, efforts to prune these datasets down to a higher quality subset have relied on hand-crafted heuristics encoded as rule-based filters. In this work, we take a wider view and explore scalable estimates of data quality that can be used to systematically measure the quality of pretraining data. We perform a rigorous comparison at scale of the simple data quality estimator of perplexity, as well as more sophisticated and computationally intensive estimates of the Error L2-Norm and memorization. These metrics are used to rank and prune pretraining corpora, and we subsequently compare LLMs trained on these pruned datasets. Surprisingly, we find that the simple technique of perplexity outperforms our more computationally expensive scoring methods. We improve over our no-pruning baseline while training on as little as 30% of the original training dataset. Our work sets the foundation for unexplored strategies in automatically curating high quality corpora and suggests the majority of pretraining data can be removed while retaining performance.",
+    "date": "2023",
+    "venue": "arXiv",
+    "url": "https://doi.org/10.48550/arxiv.2309.04564",
+    "extra": {
+      "cited_by_count": 278,
+      "type": "preprint",
+      "authors": [
+        "Max Marion",
+        "Ahmet Üstün",
+        "Luiza Pozzobon",
+        "Alex Wang",
+        "Marzieh Fadaee",
+        "Sara Hooker"
+      ]
+    }
+  },
+  {
+    "source": "openalex",
+    "id": "https://openalex.org/W4393147854",
+    "title": "Fluctuation-Based Adaptive Structured Pruning for Large Language Models",
+    "abstract": "Network Pruning is a promising way to address the huge computing resource demands of the deployment and inference of Large Language Models (LLMs). Retraining-free is important for LLMs' pruning methods. However, almost all of the existing retraining-free pruning approaches for LLMs focus on unstructured pruning, which requires specific hardware support for acceleration. In this paper, we propose a novel retraining-free structured pruning framework for LLMs, named FLAP (FLuctuation-based Adaptive Structured Pruning). It is hardware-friendly by effectively reducing storage and enhancing inference speed. For effective structured pruning of LLMs, we highlight three critical elements that demand the utmost attention: formulating structured importance metrics, adaptively searching the global compressed model, and implementing compensation mechanisms to mitigate performance loss. First, FLAP determines whether the output feature map is easily recoverable when a column of weight is removed, based on the fluctuation pruning metric. Then it standardizes the importance scores to adaptively determine the global compressed model structure. At last, FLAP adds additional bias terms to recover the output feature maps using the baseline values. We thoroughly evaluate our approach on a variety of language benchmarks. Without any retraining, our method significantly outperforms the state-of-the-art methods, including LLM-Pruner and the extension of Wanda in structured pruning. The code is released at https://github.com/CASIA-IVA-Lab/FLAP.",
+    "date": "2024",
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "url": "https://doi.org/10.1609/aaai.v38i10.28960",
+    "extra": {
+      "cited_by_count": 298,
+      "type": "conference-paper",
+      "authors": [
+        "Yongqi An",
+        "Zhao Xu",
+        "Changyuan Yu",
+        "Ming Tang",
+        "Jinqiao Wang"
+      ]
+    }
+  }
+]

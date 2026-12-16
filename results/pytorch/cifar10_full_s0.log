@@ -1,0 +1,13 @@
+[info] method=full dataset=cifar10 params=94986 train=2000 test=500 epochs=10 batch=128
+[epoch 0] seen=2000 acc=0.2740 worst=0.0000 loss=2.0900 grad_norm=0.982 time=2.3s
+[epoch 1] seen=2000 acc=0.3080 worst=0.0400 loss=1.8411 grad_norm=1.135 time=2.3s
+[epoch 2] seen=2000 acc=0.3500 worst=0.0200 loss=1.6994 grad_norm=1.131 time=2.3s
+[epoch 3] seen=2000 acc=0.3320 worst=0.0800 loss=1.6241 grad_norm=1.240 time=2.3s
+[epoch 4] seen=2000 acc=0.4060 worst=0.0600 loss=1.5666 grad_norm=1.348 time=2.2s
+[epoch 5] seen=2000 acc=0.4000 worst=0.1600 loss=1.5049 grad_norm=1.424 time=2.3s
+[epoch 6] seen=2000 acc=0.4460 worst=0.2400 loss=1.4953 grad_norm=1.485 time=2.3s
+[epoch 7] seen=2000 acc=0.5080 worst=0.3000 loss=1.4346 grad_norm=1.243 time=2.1s
+[epoch 8] seen=2000 acc=0.5440 worst=0.2400 loss=1.3986 grad_norm=1.332 time=2.3s
+[epoch 9] seen=2000 acc=0.5340 worst=0.3400 loss=1.3686 grad_norm=1.300 time=2.3s
+saved: results/pytorch/cifar10_full_s0.json
+FINAL method=full dataset=cifar10 acc=0.5340 worst=0.3400 elapsed=26.7s

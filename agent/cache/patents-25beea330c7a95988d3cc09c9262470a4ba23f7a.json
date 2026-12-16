@@ -1,0 +1,152 @@
+[
+  {
+    "source": "patent",
+    "id": "US20230162023A1",
+    "title": "System and Method for Automated Transfer Learning with Domain Disentanglement",
+    "abstract": "A system and method for automated construction of an artificial neural network architecture are provided. The system includes a set of interfaces and data links configured to receive and send signals, wherein the signals include datasets of training data, validation data and testing data, wherein &hellip;",
+    "date": "2021-11-25",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/US20230162023A1/en",
+    "extra": {
+      "assignee": "Mitsubishi Electric Research Laboratories, Inc.",
+      "inventor": "Toshiaki Koike Akino",
+      "grant_date": "",
+      "publication_date": "2023-05-25"
+    }
+  },
+  {
+    "source": "patent",
+    "id": "US12175350B2",
+    "title": "Machine-learning-based architecture search method for a neural network",
+    "abstract": "In at least one embodiment, differentiable neural architecture search and reinforcement learning are combined under one framework to discover network architectures with desired properties such as high accuracy, low latency, or both. In at least one embodiment, an objective function for search &hellip;",
+    "date": "2019-09-10",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/US12175350B2/en",
+    "extra": {
+      "assignee": "Nvidia Corporation",
+      "inventor": "Arash Vahdat",
+      "grant_date": "2024-12-24",
+      "publication_date": "2024-12-24"
+    }
+  },
+  {
+    "source": "patent",
+    "id": "US12688434B1",
+    "title": "Generative AI system",
+    "abstract": "A method for running a multimodal generative artificial intelligence (AI) model includes transforming model parameters of a trained multimodal generative AI network from floating-point precision to selected bit-depth representations including 16-bit, 8-bit or 4-bit integers, wherein quantization &hellip;",
+    "date": "2025-09-11",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/US12688434B1/en",
+    "extra": {
+      "assignee": "Bao Tran",
+      "inventor": "Bao Tran",
+      "grant_date": "2026-07-21",
+      "publication_date": "2026-07-21"
+    }
+  },
+  {
+    "source": "patent",
+    "id": "US12711312B2",
+    "title": "Tuning generative models using latent-variable inference",
+    "abstract": "Systems and methods for generative language model tuning can include training the generative language model to generate sets of output text tokens with set of intermediary text tokens with training examples that include input and output pairs. The training can include processing the input with the &hellip;",
+    "date": "2023-05-17",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/US12711312B2/en",
+    "extra": {
+      "assignee": "Google Llc",
+      "inventor": "Matthew Douglas Hoffman",
+      "grant_date": "2026-08-18",
+      "publication_date": "2026-08-18"
+    }
+  },
+  {
+    "source": "patent",
+    "id": "US20250371424A1",
+    "title": "Systems and methods for enhancing autoencoder performance and interpretability …",
+    "abstract": "A method for structuring the latent space of an autoencoder is provided. The method includes analyzing natural language descriptions related to input data; creating language-guided libraries that categorize and abstract data features based on the analyzed descriptions; mapping input data into the &hellip;",
+    "date": "2024-05-28",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/US20250371424A1/en",
+    "extra": {
+      "assignee": "Leptude, Inc.",
+      "inventor": "John A. Fortkort",
+      "grant_date": "",
+      "publication_date": "2025-12-04"
+    }
+  },
+  {
+    "source": "patent",
+    "id": "US11136548B2",
+    "title": "Culture medium for generating microglia from pluripotent stem cells and related …",
+    "abstract": "Described herein are cell culture media useful for the differentiation of human pluripotent stem cells into microglia. The methods described herein relate to in vitro generation of expandable, bankable, microglial cells by directed differentiation from human pluripotent stem cells (induced or &hellip;",
+    "date": "2015-06-24",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/US11136548B2/en",
+    "extra": {
+      "assignee": "Whitehead Institute For Biomedical Research",
+      "inventor": "Julien MUFFAT",
+      "grant_date": "2021-10-05",
+      "publication_date": "2021-10-05"
+    }
+  },
+  {
+    "source": "patent",
+    "id": "US20230012186A1",
+    "title": "System and method for vibroacoustic diagnostic and condition monitoring a …",
+    "abstract": "A method for diagnostic and condition monitoring of a system includes receiving data from one or more sensors, the data associated with the system; generating an audio feature based on the data; inputting the audio feature into a neural network model; and receiving one or more attribute &hellip;",
+    "date": "2021-07-01",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/US20230012186A1/en",
+    "extra": {
+      "assignee": "Board Of Trustees Of Michigan State University",
+      "inventor": "Joshua Siegel",
+      "grant_date": "",
+      "publication_date": "2023-01-12"
+    }
+  },
+  {
+    "source": "patent",
+    "id": "US20240417684A1",
+    "title": "Differentiation and use of human microglia-like cells from pluripotent stem …",
+    "abstract": "Disclosed herein are various embodiments relating to methods of producing iMGLs, for example, from pluripotent stem cells (PSCs), methods of using iMGLs, and compositions of iMGLs. Also disclosed herein are methods to study various neurological disorders, such as for studying Alzheimer&#39;s disease.",
+    "date": "2017-02-28",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/US20240417684A1/en",
+    "extra": {
+      "assignee": "The Regents Of The University Of California",
+      "inventor": "Mathew BLURTON-JONES",
+      "grant_date": "",
+      "publication_date": "2024-12-19"
+    }
+  },
+  {
+    "source": "patent",
+    "id": "US20230237649A1",
+    "title": "Systems and Methods for Quantification of Liver Fibrosis with MRI and Deep …",
+    "abstract": "Embodiments provide a deep learning framework to accurately segment liver and spleen using a convolutional neural network with both short and long residual connections to extract their radiomic and deep features from multiparametric MRI. Embodiments will provide an “ensemble” deep learning model &hellip;",
+    "date": "2020-04-15",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/US20230237649A1/en",
+    "extra": {
+      "assignee": "Children's Hospital Medical Center",
+      "inventor": "Jonathan Dillman",
+      "grant_date": "",
+      "publication_date": "2023-07-27"
+    }
+  },
+  {
+    "source": "patent",
+    "id": "US20250259082A1",
+    "title": "Ai agent decision platform with deontic reasoning and quantum-inspired token …",
+    "abstract": "A system and method for extending AI-enhanced decision platforms with deontic and normative reasoning capabilities that enhance adjustably autonomous decision-making through a novel integration of symbolic and neural approaches alongside quantum-inspired token management. The invention uses &hellip;",
+    "date": "2024-02-08",
+    "venue": "Google Patents",
+    "url": "https://patents.google.com/patent/US20250259082A1/en",
+    "extra": {
+      "assignee": "Qomplx Llc",
+      "inventor": "Jason Crabtree",
+      "grant_date": "",
+      "publication_date": "2025-08-14"
+    }
+  }
+]
